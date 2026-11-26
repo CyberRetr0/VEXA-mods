@@ -1,0 +1,1405 @@
+{
+  "format": 1,
+  "game": "nfsu2",
+  "name": "Need for Speed: Underground 2",
+  "match": {
+    "files": [
+      "speed2.exe"
+    ]
+  },
+  "versions": [
+    {
+      "id": "us-1.2",
+      "name": "PC v1.2 North America (SPEED2.EXE, 4,800,512 bytes)",
+      "detect": [
+        {
+          "file": "speed2.exe",
+          "sha256": "e17c8f060bae797beaf61395c6e2f1a23bcde8c4666a412c92274aa411066214"
+        }
+      ]
+    },
+    {
+      "id": "us-1.2-lod",
+      "name": "PC v1.2 North America, car-detail patched (always full-detail models)",
+      "detect": [
+        {
+          "file": "speed2.exe",
+          "sha256": "ab24762b9f85b04824a9e49358925df88941073eedfdef8274a6462d8898612a"
+        }
+      ]
+    }
+  ],
+  "unsupported_help": "These mods are made for the PC v1.2 North America SPEED2.EXE. The European and other builds are not supported. Install the v1.2 patch for the US version first.",
+  "mods": [
+    {
+      "id": "asi-loader",
+      "name": "Ultimate ASI Loader",
+      "version": "9.7.4",
+      "description": "Lets the game load .asi plugins from the scripts folder. Every plugin below needs it.",
+      "author": "ThirteenAG",
+      "credit": "ThirteenAG and contributors",
+      "license": "MIT",
+      "homepage": "https://github.com/ThirteenAG/Ultimate-ASI-Loader",
+      "category": "Other",
+      "game_versions": [
+        "us-1.2",
+        "us-1.2-lod"
+      ],
+      "requires": [],
+      "conflicts": [],
+      "overrides": [],
+      "order": 1,
+      "source": {
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/nfsu2-asi-loader-9.7.4/nfsu2-asi-loader-9.7.4.zip",
+        "sha256": "41c6dc2bc11995a8c3af75f9548f824a76f8762b13f2b272978fbd4e6d986585",
+        "size": 951996
+      },
+      "files": [
+        {
+          "to": "dinput8.dll",
+          "sha256": "ec2f4824eca58dd40f425756a4a7cec77b8e381f21d11d7c846ec4b339b617ab"
+        },
+        {
+          "to": "scripts/Ultimate-ASI-Loader-LICENSE.txt",
+          "sha256": "ceca73c504e39084b0b80d2a437aea9988313d1915418d3c629c3e4a8313f5a1"
+        }
+      ],
+      "notes": "If you already have an ASI loader (dinput8.dll), VEXA backs it up and puts it back when you uninstall."
+    },
+    {
+      "id": "coop-freeroam",
+      "name": "Co-op free roam",
+      "version": "1.4.0",
+      "description": "Drive free roam together over LAN or Radmin VPN: see each other's cars and names, bump each other, head-to-head outruns, drift battles, sprint races to a GPS point, jump to your friend (J), an F8 menu, and a group sprint lobby (G). Both players need this mod.",
+      "author": "NFSU2 Next-Gen build (based on nfsu2-web by th0mk)",
+      "credit": "th0mk (nfsu2-web, MIT) - Windows plugin with outruns, drift mode, sprint races, group sprint and F8 menu added for this build",
+      "license": "MIT",
+      "homepage": "https://github.com/th0mk/nfsu2-web",
+      "category": "Gameplay",
+      "game_versions": [
+        "us-1.2",
+        "us-1.2-lod"
+      ],
+      "requires": [
+        "asi-loader"
+      ],
+      "conflicts": [],
+      "overrides": [],
+      "order": 20,
+      "source": {
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/nfsu2-coop-freeroam-1.4.0/nfsu2-coop-freeroam-1.4.0.zip",
+        "sha256": "bc0fb4904fb128961d5335ebbec972a4bb9c9e26d44d10feec526560fad92f04",
+        "size": 164771
+      },
+      "files": [
+        {
+          "to": "scripts/NFSU2FreeRoam-LICENSE.txt",
+          "sha256": "fa1d4119a350fbc045ecc0d445bd1ef54c12a79623b3f7fa96dbd4ee84421fca"
+        },
+        {
+          "to": "scripts/NFSU2FreeRoam.asi",
+          "sha256": "a2960beaad782fd396eea5cbf255bc293414ea32b11e02e34a678e80e14b2362"
+        },
+        {
+          "to": "scripts/NFSU2FreeRoam.ini",
+          "sha256": "79e993ac87dc1bf1cf5dc9cf6c3964c13b6eba6df3690da9469a81eb13c39680"
+        }
+      ],
+      "notes": "Join the same Radmin VPN or LAN as your friend, then put their address in scripts/NFSU2FreeRoam.ini (Peers = ...). UDP port 47210 must be allowed. Turns itself off (see scripts/NFSU2FreeRoam.log) if another mod patches game code it checks, for example Extra Options or the Clutch script."
+    },
+    {
+      "id": "nfsu2-fixes",
+      "name": "NFSU2 Fixes",
+      "version": "1.0.0",
+      "description": "Small fixes: skid sparks, brake-light flare, LAN race traffic setting and more, each switchable in the ini.",
+      "author": "NFSU2 Next-Gen build",
+      "credit": "NFSU2 Next-Gen build",
+      "license": "free to redistribute",
+      "category": "Fixes",
+      "game_versions": [
+        "us-1.2",
+        "us-1.2-lod"
+      ],
+      "requires": [
+        "asi-loader"
+      ],
+      "conflicts": [],
+      "overrides": [],
+      "order": 10,
+      "source": {
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/nfsu2-nfsu2-fixes-1.0.0/nfsu2-nfsu2-fixes-1.0.0.zip",
+        "sha256": "1dad498dc949a0ca508800e100702a1ae4691fa9f1eb667b440c15236b84c3bd",
+        "size": 48004
+      },
+      "files": [
+        {
+          "to": "scripts/NFSU2Fixes.asi",
+          "sha256": "11c080645d331da33131eaaa99775557fff88a488413c1158ed36b36a162e010"
+        },
+        {
+          "to": "scripts/NFSU2Fixes.ini",
+          "sha256": "6abfbd3db0a07b30c047256c91e0038573bf015d3f3172d903ef39e03c0b889b"
+        }
+      ]
+    },
+    {
+      "id": "cockpit",
+      "name": "Cockpit (first-person interiors)",
+      "version": "0.2.2-beta",
+      "description": "Real car interiors for 25 cars with a working steering wheel, the driver's hands, mirrors and gauges. Press C until you are inside the car. F5 opens the settings.",
+      "author": "FRS Mods (Chrystian Farias)",
+      "credit": "Cockpit by FRS Mods (Chrystian Farias). Interiors from Juiced 2, driver from GTA V, accessories from Midnight Club LA, wiper sounds from American Truck Simulator.",
+      "license": "author's own download only (no redistribution licence)",
+      "homepage": "https://github.com/chrystianfarias",
+      "category": "Graphics",
+      "game_versions": [
+        "us-1.2",
+        "us-1.2-lod"
+      ],
+      "requires": [
+        "asi-loader"
+      ],
+      "conflicts": [],
+      "overrides": [],
+      "order": 30,
+      "source": {
+        "type": "external",
+        "page": "https://discord.gg/jTKwQXYQkb",
+        "file_name": "Cockpit-NFSU2-0.2.2-beta.zip",
+        "sha256": "02c8d6a3b3ca2f0ec5a850d566413a94dfbc80fa869149048c911a56e38d93d3",
+        "size": 61598659
+      },
+      "files": [
+        {
+          "from": "scripts/Cockpit.asi",
+          "to": "scripts/Cockpit.asi",
+          "sha256": "f2f62447a59c39a099395a1a01bf8b23812c01dcde83655ea1ada171841b4ad5"
+        },
+        {
+          "from": "scripts/Cockpit.ini",
+          "to": "scripts/Cockpit.ini",
+          "sha256": "0cbeb6bdc9db9e4a4cdb19f34903b2116dce1c1edd9ccbd96734ba5f193e0350"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_240SX.BIN",
+          "to": "scripts/Cockpit/COCKPIT_240SX.BIN",
+          "sha256": "9ff1026f6c59eb09cb5d7d80f2bfdc7de1b71bb4f547fb2d4962529de45759a6"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_240SX.glass",
+          "to": "scripts/Cockpit/COCKPIT_240SX.glass",
+          "sha256": "5325bf04dff6623d2eae1bb9da4d1772bfb5801bd7a9ca723b9be08e27b6997c"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_240SX.ini",
+          "to": "scripts/Cockpit/COCKPIT_240SX.ini",
+          "sha256": "2ad87eef31f1528fab6e9f606599e7fb3f78f54a7771dac68d9dffb13374c615"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_240SX_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_240SX_KNOB.BIN",
+          "sha256": "b99690b14bf6a67ec7c10cd6d2ed42f42e440c028a7038af6d4bb947faedab27"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_240SX_LAMP.bin",
+          "to": "scripts/Cockpit/COCKPIT_240SX_LAMP.bin",
+          "sha256": "e8ae0d7e72bd157be1f7eedb99d6e0bcc1a844b1b84bc1f9650d0aca8f695718"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_3000GT.BIN",
+          "to": "scripts/Cockpit/COCKPIT_3000GT.BIN",
+          "sha256": "1106ffff66445312fec81faaf7146d0470cfc58b8da340c30460532c07cc4bc8"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_3000GT.glass",
+          "to": "scripts/Cockpit/COCKPIT_3000GT.glass",
+          "sha256": "724b3ab660c2d6053cceadd3215ea1c30f925ffaa4e804b9b1d10c3543d9aa7f"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_3000GT.ini",
+          "to": "scripts/Cockpit/COCKPIT_3000GT.ini",
+          "sha256": "adfe7ab5512ae72a18c59f2c74442255c9e2510ca48ce2cbdcb4d0634102b940"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_3000GT_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_3000GT_KNOB.BIN",
+          "sha256": "8e3b01e8afcfa642f2414f0d45a8ac3d29c7eb4dcc40c471ceea31596db31ac7"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_3000GT_LAMP.bin",
+          "to": "scripts/Cockpit/COCKPIT_3000GT_LAMP.bin",
+          "sha256": "26c68e6eff1a4dcb794f30a720828ad0bd960e2c398efe750febc0d96b281fd8"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_350Z.BIN",
+          "to": "scripts/Cockpit/COCKPIT_350Z.BIN",
+          "sha256": "358f94330f55ce4b7d15b59e026060cd3a292c1686d8e6ab630a32d830bac891"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_350Z.glass",
+          "to": "scripts/Cockpit/COCKPIT_350Z.glass",
+          "sha256": "87f448e21c9c80e9af1ab8316d9a61b7bc86165c2d8eb60bb678774896012cb7"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_350Z.ini",
+          "to": "scripts/Cockpit/COCKPIT_350Z.ini",
+          "sha256": "618bb8887ced0560d046f17441ece5afb8c4dd57d036448386559a453338aaae"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_350Z_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_350Z_KNOB.BIN",
+          "sha256": "3330dcfb40124b9e0f21bd5f7be94fa81763085bf27f43ad42dcb4462da4f88a"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_350Z_LAMP.bin",
+          "to": "scripts/Cockpit/COCKPIT_350Z_LAMP.bin",
+          "sha256": "b75c81f6742a514387fd24778f1611c9f186d02c7ddb7de8c1f3e8a4cd48fa09"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_A3.BIN",
+          "to": "scripts/Cockpit/COCKPIT_A3.BIN",
+          "sha256": "3db9b55e50f45a8ae7e3993f9277dec1ba5d7bab290ae23e3797fd8d2a8ecfdc"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_A3.glass",
+          "to": "scripts/Cockpit/COCKPIT_A3.glass",
+          "sha256": "26b58cc4700be7bda1e4ef82c5c97e07c1799b731b98a2fab1d8076b80a9c1b1"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_A3.ini",
+          "to": "scripts/Cockpit/COCKPIT_A3.ini",
+          "sha256": "2b274919a573ef80c879e58f1e53d4d0589928b6f8a5ad60b70f412746d3247b"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_A3_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_A3_KNOB.BIN",
+          "sha256": "0f0a940b793398bb185022e30a9c96dccac340319e7fb45288ac63e3c503018d"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_A3_LAMP.bin",
+          "to": "scripts/Cockpit/COCKPIT_A3_LAMP.bin",
+          "sha256": "6b75fb671f9f2cb7b608a02ed824ce5cd26e927e545c35ccd3e55dd356fcb479"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_CELICA.BIN",
+          "to": "scripts/Cockpit/COCKPIT_CELICA.BIN",
+          "sha256": "ae128eb7d5e6628c5ffc3f34f5c16c37b8e739c186934a2bd132a3c1f932e1fc"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_CELICA.glass",
+          "to": "scripts/Cockpit/COCKPIT_CELICA.glass",
+          "sha256": "9718c6ba26ada80dade9e0bf6b523d5280b8d5224b0600e9de673664ed514ad1"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_CELICA.ini",
+          "to": "scripts/Cockpit/COCKPIT_CELICA.ini",
+          "sha256": "6eedffab8619cfeef792d945d5199f22e65b0c12e85430cf07b5ce4447f6aed9"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_CELICA_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_CELICA_KNOB.BIN",
+          "sha256": "008410cd6d684c639ba8b2460000b54b95cd66e3b164af311347e07f203f1287"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_CELICA_LAMP.bin",
+          "to": "scripts/Cockpit/COCKPIT_CELICA_LAMP.bin",
+          "sha256": "19717f8137640a87a5445fd2222574f016905d1fef1a677efa07793a132f7a63"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_CIVIC.BIN",
+          "to": "scripts/Cockpit/COCKPIT_CIVIC.BIN",
+          "sha256": "9b36685070ab758542efb8f4639009de6667caa09974c5b81d9173f157b2c28b"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_CIVIC.glass",
+          "to": "scripts/Cockpit/COCKPIT_CIVIC.glass",
+          "sha256": "ca91bdf6acfc47345bddb0711634e15ca54d793b62580cd0ad1af53f866f2ccf"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_CIVIC.ini",
+          "to": "scripts/Cockpit/COCKPIT_CIVIC.ini",
+          "sha256": "378843550d09c5b1b9829bebd4139c780b87de307a9502bc44440755572214c1"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_CIVIC_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_CIVIC_KNOB.BIN",
+          "sha256": "edae6855a881130b475994d8ed88d11dfb263e8a0362843676266ab670776f34"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_CIVIC_LAMP.bin",
+          "to": "scripts/Cockpit/COCKPIT_CIVIC_LAMP.bin",
+          "sha256": "a48265cd5abfed49725a2d5987dc4124bd12e12caa85ba28b6c062ba65b9c518"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_COROLLA.BIN",
+          "to": "scripts/Cockpit/COCKPIT_COROLLA.BIN",
+          "sha256": "318ddd135dbf95dd22a8600092e9dcc28b5fa7d3f51a5162932ffb3022713747"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_COROLLA.glass",
+          "to": "scripts/Cockpit/COCKPIT_COROLLA.glass",
+          "sha256": "e5aee5923cf97f3b72a9988bc965f1c907d41b420c9e0b50da6f4356fe2c07d7"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_COROLLA.ini",
+          "to": "scripts/Cockpit/COCKPIT_COROLLA.ini",
+          "sha256": "915b1037db0cab601d9d12529e2b8c74bf53d694102137867d5ac0f8ce5607f0"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_COROLLA_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_COROLLA_KNOB.BIN",
+          "sha256": "7800eac95782c25fac1abfa5bab72018d35296b421bd8e3483b6b9faf9be42ce"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_COROLLA_LAMP.bin",
+          "to": "scripts/Cockpit/COCKPIT_COROLLA_LAMP.bin",
+          "sha256": "1c5f4af332abc25119d4b01745b12cdfa5164a5801a658997a6c444d3f46bbda"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_ECLIPSE.BIN",
+          "to": "scripts/Cockpit/COCKPIT_ECLIPSE.BIN",
+          "sha256": "0c3ef8a95f492539ed5ef925d6ae092ca62dde30bda315360eeb987ae0baae31"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_ECLIPSE.glass",
+          "to": "scripts/Cockpit/COCKPIT_ECLIPSE.glass",
+          "sha256": "87c77b16365386abcd9f711b5b297eb5cdfc6b64b96e1442c761f15ecdc6a236"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_ECLIPSE.ini",
+          "to": "scripts/Cockpit/COCKPIT_ECLIPSE.ini",
+          "sha256": "fc944b53125220f62c282482f4b72a1769db1d7908ff20aa8ee370a7341fb2a3"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_ECLIPSE_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_ECLIPSE_KNOB.BIN",
+          "sha256": "66ac76214d58375bc42862215a10981bf301eb3f074d5a8152c57bb18495b730"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_ECLIPSE_LAMP.bin",
+          "to": "scripts/Cockpit/COCKPIT_ECLIPSE_LAMP.bin",
+          "sha256": "78b1cd32009afdbcd82b0a21e94ace54c88f3e7b7d71162db301c6984a6bd07e"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_FOCUS.BIN",
+          "to": "scripts/Cockpit/COCKPIT_FOCUS.BIN",
+          "sha256": "03a52267bb97cc0bb53dbe4afeacdfba718a41398eef2397fc50a8a6b6823008"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_FOCUS.glass",
+          "to": "scripts/Cockpit/COCKPIT_FOCUS.glass",
+          "sha256": "a4b9fd3b4f664e86c076e33a4a7f63f85f6283391a8573e5fd41d0eaf2355252"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_FOCUS.ini",
+          "to": "scripts/Cockpit/COCKPIT_FOCUS.ini",
+          "sha256": "56d146054c8577efadbba860246bd58c2ec00d3b22b4254a582ae3d764524690"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_FOCUS_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_FOCUS_KNOB.BIN",
+          "sha256": "006c6442152d2125b446d66882e6569d624b00afc86fde6b9e95bfe0e641d895"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_FOCUS_LAMP.bin",
+          "to": "scripts/Cockpit/COCKPIT_FOCUS_LAMP.bin",
+          "sha256": "fc72d4c20407a97c4445b1265eb132f88090eaded5622041a0ec63f7f955d21d"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_G35.BIN",
+          "to": "scripts/Cockpit/COCKPIT_G35.BIN",
+          "sha256": "630f4e90e242d2e50abc983777c4bca7075e27fba6ff08a05161763f634b6b26"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_G35.glass",
+          "to": "scripts/Cockpit/COCKPIT_G35.glass",
+          "sha256": "b2e556dc838e90be4218c161a06be4d27c0d8795b7f2edcd7697497f3a8414f8"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_G35.ini",
+          "to": "scripts/Cockpit/COCKPIT_G35.ini",
+          "sha256": "177782737a834e5d49b24cf983d561504f08827eae899903f3aac0d2c0651d8c"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_G35_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_G35_KNOB.BIN",
+          "sha256": "d0efb5dd0b0cbc9127fa1e8bf7ad3724795fa4f4da45a4f466ce683b087cfe05"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_G35_LAMP.bin",
+          "to": "scripts/Cockpit/COCKPIT_G35_LAMP.bin",
+          "sha256": "8e4465cf3013cbc0aa0a563d62b1f34f31dd3a631077487b09cdea8c21e2d10d"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_GOLF.BIN",
+          "to": "scripts/Cockpit/COCKPIT_GOLF.BIN",
+          "sha256": "4068c9dfcb0b1f764184d5f403b1b776964ea1afbfc89adedc81ea0c4c114456"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_GOLF.glass",
+          "to": "scripts/Cockpit/COCKPIT_GOLF.glass",
+          "sha256": "c5a9f37b3fecc194985c2123682adccd183b36291d7d3afec416e05c325db8ac"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_GOLF.ini",
+          "to": "scripts/Cockpit/COCKPIT_GOLF.ini",
+          "sha256": "081596f067818251caf99f2e9d9fc64784ac5a01bd9cb26a24a0ab072198c915"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_GOLF_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_GOLF_KNOB.BIN",
+          "sha256": "eadc33ba091e6031ab80339d9e84bb3163a19f100919f18862a0ddef6f890325"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_GOLF_LAMP.bin",
+          "to": "scripts/Cockpit/COCKPIT_GOLF_LAMP.bin",
+          "sha256": "d4f38bcd8db6959fb6fec86578c3ef524af8ee5410a7efa80ed9c953436b3a70"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_GTO.BIN",
+          "to": "scripts/Cockpit/COCKPIT_GTO.BIN",
+          "sha256": "07ab10d42f8f786a55bad1cb4ea8703525d27e54c165ce6def818903b1e54fec"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_GTO.glass",
+          "to": "scripts/Cockpit/COCKPIT_GTO.glass",
+          "sha256": "1522b1a1da494c7585e168c094976894f2ef40e6158eeb98acc46c6c825b8830"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_GTO.ini",
+          "to": "scripts/Cockpit/COCKPIT_GTO.ini",
+          "sha256": "1611a23e1466c481b8e205f5ec7d120f3bf6e61d9c8e25fd6ddbba83bc5dbd2e"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_GTO_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_GTO_KNOB.BIN",
+          "sha256": "6854ca257834594ba72b67eeda45203bc8e4df71e5f9d922be9fded0f748c84f"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_GTO_LAMP.bin",
+          "to": "scripts/Cockpit/COCKPIT_GTO_LAMP.bin",
+          "sha256": "872217bb5cb58de2fba96730946130b3b4cb2ce4e52395a0c9bfb30009874acc"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_IMPREZAWRX.BIN",
+          "to": "scripts/Cockpit/COCKPIT_IMPREZAWRX.BIN",
+          "sha256": "d14d71d585b9dae367487a5b3a151854276e7c59f6892652ea9d23c986c9456e"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_IMPREZAWRX.glass",
+          "to": "scripts/Cockpit/COCKPIT_IMPREZAWRX.glass",
+          "sha256": "7c8459d5002fd72bf8c4a168f4dda9dfef4cb15b6ef624a6817b4246495aa0df"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_IMPREZAWRX.ini",
+          "to": "scripts/Cockpit/COCKPIT_IMPREZAWRX.ini",
+          "sha256": "94c68504d42a7a2a6362030e513be9473fbe728f07e8763e088f5db410e22bfa"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_IMPREZAWRX_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_IMPREZAWRX_KNOB.BIN",
+          "sha256": "de4ac60291c35bc4c45a2255c301af56b36f3c5b0e401a578389145fa66f9948"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_IMPREZAWRX_LAMP.bin",
+          "to": "scripts/Cockpit/COCKPIT_IMPREZAWRX_LAMP.bin",
+          "sha256": "18dc178df6d218701febf7ff1f3814a26ce027e1936ee4743136f6f5a4bfee50"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_IS300.BIN",
+          "to": "scripts/Cockpit/COCKPIT_IS300.BIN",
+          "sha256": "e17a6865cb9c6f75a91c743505f4ab40c3cec811570ba1998caa63784b21ea62"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_IS300.glass",
+          "to": "scripts/Cockpit/COCKPIT_IS300.glass",
+          "sha256": "2d33dfd8bb84e748448526b95f9a411326df009a67dfcdadec6247ef624384b4"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_IS300.ini",
+          "to": "scripts/Cockpit/COCKPIT_IS300.ini",
+          "sha256": "5f1e5eb6720ec0af661e53230f0f6114bc5c445b786082502b02cf37c3d945e5"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_IS300_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_IS300_KNOB.BIN",
+          "sha256": "8ff25a24cf087c38b1c552fd84a13157500f7f238e0bbf1c01451c10cdc39916"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_IS300_LAMP.bin",
+          "to": "scripts/Cockpit/COCKPIT_IS300_LAMP.bin",
+          "sha256": "e59aca90eddf34aafdba2bbcbc10e59b31d0c6613b78590eb93f335cd2a44fc6"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_LANCEREVO8.BIN",
+          "to": "scripts/Cockpit/COCKPIT_LANCEREVO8.BIN",
+          "sha256": "6e125aabcfb89d2d8ec7234f5c384a391afeb9bf3d55076a6def483158d87da4"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_LANCEREVO8.glass",
+          "to": "scripts/Cockpit/COCKPIT_LANCEREVO8.glass",
+          "sha256": "acaae94d86775d5ba74ae566a3a514b2fdb8ff775ed1fbeee4996bec4c54d603"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_LANCEREVO8.ini",
+          "to": "scripts/Cockpit/COCKPIT_LANCEREVO8.ini",
+          "sha256": "0d5032cbaad31532d921b97e3047905163edc6f8811a6a934297b2e4791f0100"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_LANCEREVO8_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_LANCEREVO8_KNOB.BIN",
+          "sha256": "dddd93c4c8a87e0ef2aa49823d9750fe7906157a0e56e53217b5a4e8b095975b"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_LANCEREVO8_LAMP.bin",
+          "to": "scripts/Cockpit/COCKPIT_LANCEREVO8_LAMP.bin",
+          "sha256": "c3bf7584c313ad9287c01433e65a0aadd245341ddeba5d90b5386ee7e7d8ba42"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_M3_GTR.BIN",
+          "to": "scripts/Cockpit/COCKPIT_M3_GTR.BIN",
+          "sha256": "34209e17256a41a9fceb26c4ebbcaf3727085906542e8dd95c3722f1bf6447ff"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_M3_GTR.glass",
+          "to": "scripts/Cockpit/COCKPIT_M3_GTR.glass",
+          "sha256": "f67d12f052969da3deb55e8399925e8d033d9e8b9c77098989b063341c3f38f6"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_M3_GTR.ini",
+          "to": "scripts/Cockpit/COCKPIT_M3_GTR.ini",
+          "sha256": "40c94531e3560b1632ae097878b3f145084cc114e950324317b18efcfe04cad8"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_M3_GTR_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_M3_GTR_KNOB.BIN",
+          "sha256": "f082ee68557a541620e7aa08b54d7f826abf48c9b178d71f1b2bc9290eb42c9d"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_MIATA.BIN",
+          "to": "scripts/Cockpit/COCKPIT_MIATA.BIN",
+          "sha256": "d4e2ba1e43dca9521208242813eece74a0d9a2e7d1d4363826b2365fa9bd9a40"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_MIATA.glass",
+          "to": "scripts/Cockpit/COCKPIT_MIATA.glass",
+          "sha256": "91bb2a8f6d9dfe3f0a4cfc06bac0f4cc61015832e53e12a9318dc6cceaf0cfa0"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_MIATA.ini",
+          "to": "scripts/Cockpit/COCKPIT_MIATA.ini",
+          "sha256": "ab31d5733614f6444fc16eb6ae354a2eae72ee83b9f96960bc9bf3b764fa4f9b"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_MIATA_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_MIATA_KNOB.BIN",
+          "sha256": "d5df82aced26d56bdcd511991c2317169ad12fa5a888a4e51e6744e41ed54903"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_MIATA_LAMP.bin",
+          "to": "scripts/Cockpit/COCKPIT_MIATA_LAMP.bin",
+          "sha256": "83f740b765037f65966d927e1a32bdc57489e436fac6fbf6a34317c73d23c08b"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_MUSTANGGT.BIN",
+          "to": "scripts/Cockpit/COCKPIT_MUSTANGGT.BIN",
+          "sha256": "d94df6fb93cc753fa86511d2bc412543b34a521fa973fe6b057e59238a30fa34"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_MUSTANGGT.glass",
+          "to": "scripts/Cockpit/COCKPIT_MUSTANGGT.glass",
+          "sha256": "fe98a6ae1be55035a3e23cbc9aa53f449721eefea9045a368fa99957965772a1"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_MUSTANGGT.ini",
+          "to": "scripts/Cockpit/COCKPIT_MUSTANGGT.ini",
+          "sha256": "eb680517575932f91b9cdde896f9a540a67b5fa3ac5ed2c0313c103a10eabdd8"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_MUSTANGGT_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_MUSTANGGT_KNOB.BIN",
+          "sha256": "e2103db0bcceafd7cfd6782390db41f30698160ed4c9dea14939d445c301c4c0"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_MUSTANGGT_LAMP.bin",
+          "to": "scripts/Cockpit/COCKPIT_MUSTANGGT_LAMP.bin",
+          "sha256": "0fa82ab6fd08acf74edc773afd63c28671b1897a2ccae9764c2e5d2532c876bb"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_PEUGOT.BIN",
+          "to": "scripts/Cockpit/COCKPIT_PEUGOT.BIN",
+          "sha256": "bec9214f2765de21e3ef11f4926b15f56bc63d0403d417493e2e1f345adc3649"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_PEUGOT.glass",
+          "to": "scripts/Cockpit/COCKPIT_PEUGOT.glass",
+          "sha256": "53f321b2422432d6f456747d875180a881308637dfe498ef945683c36570b921"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_PEUGOT.ini",
+          "to": "scripts/Cockpit/COCKPIT_PEUGOT.ini",
+          "sha256": "d107aaefd6e3a53d94203cc842ed3435e4e2bf58c63a8c7ffc42e8d9b350f52c"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_PEUGOT_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_PEUGOT_KNOB.BIN",
+          "sha256": "d1b55fd3e4ffc8a9c74901c1bcdacaf3b12d32f9e3e60cffaaffb96355e41ab5"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_PEUGOT_LAMP.bin",
+          "to": "scripts/Cockpit/COCKPIT_PEUGOT_LAMP.bin",
+          "sha256": "fb157388edc0e222b5ee4704f78155bc50034e78a6d7b9d56a9738a77c0115ac"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_RSX.BIN",
+          "to": "scripts/Cockpit/COCKPIT_RSX.BIN",
+          "sha256": "4d97d864f9d62e5de69ab66645787ee59e180ac7052070db0283e38f2ec7e8c8"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_RSX.glass",
+          "to": "scripts/Cockpit/COCKPIT_RSX.glass",
+          "sha256": "a6d4cdbd3cd42d4aef137e59c4fb664dd37342b51190432fffba5b5d4388511f"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_RSX.ini",
+          "to": "scripts/Cockpit/COCKPIT_RSX.ini",
+          "sha256": "c378aedb5f9ddf4a85b49423bc69650bdc65a96a5d5dfd5c75f9e4f1eb5a8b5f"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_RSX_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_RSX_KNOB.BIN",
+          "sha256": "dea2eec73420e080fd29ab5e7796e132161320f70de6eef2974924af8e6daf06"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_RSX_LAMP.bin",
+          "to": "scripts/Cockpit/COCKPIT_RSX_LAMP.bin",
+          "sha256": "ffd9dd3ec95df7b033d264540eb88c6012a272d774eeb851c925148e1b908b2b"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_RX7.BIN",
+          "to": "scripts/Cockpit/COCKPIT_RX7.BIN",
+          "sha256": "a5a7db90981d842b1a3772cdce07fa76c4d0d65c9fdf711c077c5178a3c143ba"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_RX7.glass",
+          "to": "scripts/Cockpit/COCKPIT_RX7.glass",
+          "sha256": "ccf929992a2df9568ab0dd30e896942d7a3f0f45c4dd20e8bb6f289c0bd3f870"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_RX7.ini",
+          "to": "scripts/Cockpit/COCKPIT_RX7.ini",
+          "sha256": "bbe81ab009b35ed81cd5ed6f30904f13e26444005bdb4eade289feec0aa44a2c"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_RX7_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_RX7_KNOB.BIN",
+          "sha256": "94e822c1e7c51654e390d6c493e2611c5e66862f9dd0efffaab7e829d2cbc3d5"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_RX7_LAMP.bin",
+          "to": "scripts/Cockpit/COCKPIT_RX7_LAMP.bin",
+          "sha256": "1af1c10a6e1d1eb76eb408cf80ea69530ba7c474e867fd826c5be4876efeb546"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_RX8.BIN",
+          "to": "scripts/Cockpit/COCKPIT_RX8.BIN",
+          "sha256": "5cee0e1bc9fb4b46c763b0f97680cd82ba45d98f337f74d66002a0797ac3fbfd"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_RX8.glass",
+          "to": "scripts/Cockpit/COCKPIT_RX8.glass",
+          "sha256": "396ae3d80aec9b48c028aae3fd4867954e6efdaa9bc97522d53aa4a84c4d642b"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_RX8.ini",
+          "to": "scripts/Cockpit/COCKPIT_RX8.ini",
+          "sha256": "8dc83b05bc6a7487d073feebcc183267b490e901976139a9f3146118189882f5"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_RX8_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_RX8_KNOB.BIN",
+          "sha256": "53465b504fbb18e62e97164c52889f21af4be13bda6125b22ff10e1c2c175568"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_RX8_LAMP.bin",
+          "to": "scripts/Cockpit/COCKPIT_RX8_LAMP.bin",
+          "sha256": "b22453748cc93deb9985b4823109a93446359d008691d612541118fd75acc59b"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_SHOP_ICONS.BIN",
+          "to": "scripts/Cockpit/COCKPIT_SHOP_ICONS.BIN",
+          "sha256": "d8d76a85c60fc7bd53a6f2de180b51595f6908b35f7b2bc7fbfd007efcb6e2b5"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_SKYLINE.BIN",
+          "to": "scripts/Cockpit/COCKPIT_SKYLINE.BIN",
+          "sha256": "5b24ef2d4f5ad5bad7eec9d9355d4e975f50313e7e9c3599c99c5277746289fd"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_SKYLINE.glass",
+          "to": "scripts/Cockpit/COCKPIT_SKYLINE.glass",
+          "sha256": "564561f5bf1057eaf77a9cc01f116551bdd0e91bec2fb7687d8650c07506b7a3"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_SKYLINE.ini",
+          "to": "scripts/Cockpit/COCKPIT_SKYLINE.ini",
+          "sha256": "9faada410984eddd630e7c57cce2ff66ece59277ac9c0aa5b8b843dfaa5bbb11"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_SKYLINE_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_SKYLINE_KNOB.BIN",
+          "sha256": "0c4062ce29426e1eb94820db19e78d5e00acfe7d3b91a88eb2ff8a02ed431497"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_SKYLINE_LAMP.bin",
+          "to": "scripts/Cockpit/COCKPIT_SKYLINE_LAMP.bin",
+          "sha256": "2e40a48a8f3eed2d020510a43a7576a65ff9f87a073e70e3c91edfd11ac5c73c"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_SUPRA.BIN",
+          "to": "scripts/Cockpit/COCKPIT_SUPRA.BIN",
+          "sha256": "9e775c5a5688f0e65eb8d58759f533d3870c51eb5047b22d4b79abe656a51676"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_SUPRA.glass",
+          "to": "scripts/Cockpit/COCKPIT_SUPRA.glass",
+          "sha256": "01520edbd01b954621383c76a07f7addbbec8e6199fef954df5cef3e693d84f7"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_SUPRA.ini",
+          "to": "scripts/Cockpit/COCKPIT_SUPRA.ini",
+          "sha256": "7e0cbe123ebdd5012389d79210d8703ff0164aa62c9d75caab60c1bc4f42b924"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_SUPRA_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_SUPRA_KNOB.BIN",
+          "sha256": "75036c475e4e2192500c4376126fa5c9d54f4ef24e626d85b56ac753781c9a03"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_SUPRA_LAMP.bin",
+          "to": "scripts/Cockpit/COCKPIT_SUPRA_LAMP.bin",
+          "sha256": "7fad8f12d393475e749e25236706d132e5d544481736262430f2e72544bb55d2"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_TIBURON.BIN",
+          "to": "scripts/Cockpit/COCKPIT_TIBURON.BIN",
+          "sha256": "e1a7ded586374fb7a28ea0b4281e52bcd6c909c77efcf8ff80e702f049c48d59"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_TIBURON.glass",
+          "to": "scripts/Cockpit/COCKPIT_TIBURON.glass",
+          "sha256": "9d03facf698308e3ba00b51b23f9c92d7abdebd4d4cc4e8ddd7cec722bea5594"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_TIBURON.ini",
+          "to": "scripts/Cockpit/COCKPIT_TIBURON.ini",
+          "sha256": "5e741e0f99bbb08a6ce4237b74420c16716f9001bb0de0f1eb02aa379fe55566"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_TIBURON_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_TIBURON_KNOB.BIN",
+          "sha256": "2e47695b7931819a848c35deb31846589b4108e8e33d4ad008a85f0b68cf29e1"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_TIBURON_LAMP.bin",
+          "to": "scripts/Cockpit/COCKPIT_TIBURON_LAMP.bin",
+          "sha256": "484475cabc74416dffbec9ba7594616fcf092801425b1e18b1f6c9c797d69fde"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_TT.BIN",
+          "to": "scripts/Cockpit/COCKPIT_TT.BIN",
+          "sha256": "99826d4d4856487342192e8a68a09bdf2ec890d5620cfc59803591d6d8969ff3"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_TT.glass",
+          "to": "scripts/Cockpit/COCKPIT_TT.glass",
+          "sha256": "87dd08e0558c61fefff08afdf9a45b88c0600eaecb5ec3df395dd14136caf179"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_TT.ini",
+          "to": "scripts/Cockpit/COCKPIT_TT.ini",
+          "sha256": "c5715a0984f6c37bd9c05f258fb72b493a729980ed4ec5b2241b6dacafeea304"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_TT_KNOB.BIN",
+          "to": "scripts/Cockpit/COCKPIT_TT_KNOB.BIN",
+          "sha256": "0f51b101cb8a8fdc99d972e4643608a7508fa254d3bad0f2075cbaae38949bc1"
+        },
+        {
+          "from": "scripts/Cockpit/COCKPIT_TT_LAMP.bin",
+          "to": "scripts/Cockpit/COCKPIT_TT_LAMP.bin",
+          "sha256": "876de07fcb25e94d9b1fd1bc533326c42157564b001077bf9590f7b7659be32a"
+        },
+        {
+          "from": "scripts/Cockpit/SOUNDS.BIN",
+          "to": "scripts/Cockpit/SOUNDS.BIN",
+          "sha256": "75a6bcb5dae6352d803bd1157d92ef0dc3e045b2947027fe8b401c820a584ddf"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/DIGI_SPEED_KMH.BIN",
+          "to": "scripts/Cockpit/Accessories/DIGI_SPEED_KMH.BIN",
+          "sha256": "4f57bdc20d70c98ab7424c0c29abc94b5ba713b820c09648205754ee390c3938"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/DIGI_SPEED_KMH.ini",
+          "to": "scripts/Cockpit/Accessories/DIGI_SPEED_KMH.ini",
+          "sha256": "8e7679046a11a8bdbea1cded9de29dc8027ac51cb16ad77fb1b5b5ba61bc8f11"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/DIGI_SPEED_MPH.BIN",
+          "to": "scripts/Cockpit/Accessories/DIGI_SPEED_MPH.BIN",
+          "sha256": "8ed113c8d8d278c3c4caccacb94b8c5337257d9802191d01a7d16c3d8ae10f4f"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/DIGI_SPEED_MPH.ini",
+          "to": "scripts/Cockpit/Accessories/DIGI_SPEED_MPH.ini",
+          "sha256": "d6358d1da3f872f81568419c421a094d72972113c12e252f210de1c2c55f1bac"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/LITTLE_TREE.BIN",
+          "to": "scripts/Cockpit/Accessories/LITTLE_TREE.BIN",
+          "sha256": "228bee8654df1853242fb5fd66ae0078371d99c511ebc2399b8f554a7a8eb8ec"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/LITTLE_TREE.ini",
+          "to": "scripts/Cockpit/Accessories/LITTLE_TREE.ini",
+          "sha256": "f52833a106a26f197d2a636b730d0f40a5861e0f0b9508abda8a16719a6ac626"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/MCLA_TACH.BIN",
+          "to": "scripts/Cockpit/Accessories/MCLA_TACH.BIN",
+          "sha256": "7c1181d0c5050751366c0539abc5280aa557ef1d56dcb898658d2a70c93b0b0f"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/MCLA_TACH.ini",
+          "to": "scripts/Cockpit/Accessories/MCLA_TACH.ini",
+          "sha256": "2ebc584e2461c30098b01e4b99e59d6ae2dd028d4f1005f2ba001e02c19cdefa"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/MOMO_MILLEN.BIN",
+          "to": "scripts/Cockpit/Accessories/MOMO_MILLEN.BIN",
+          "sha256": "a73f64dbae7505bab91666eb6cb7026eea0d4d30abd366bcc48f784df668d560"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/MOMO_MILLEN.ini",
+          "to": "scripts/Cockpit/Accessories/MOMO_MILLEN.ini",
+          "sha256": "0b710409325e535bbb3fede8363395cfe8369c9052d3237890b04d2e71612522"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/MOMO_PILOTA2.BIN",
+          "to": "scripts/Cockpit/Accessories/MOMO_PILOTA2.BIN",
+          "sha256": "6d06abd0301cc076f3049feaad5d77e6511373860c033fdfa4a1d0067b7cfc15"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/MOMO_PILOTA2.ini",
+          "to": "scripts/Cockpit/Accessories/MOMO_PILOTA2.ini",
+          "sha256": "9d2d7c354e04880fdbca39bbc16cf58287879477fc78b02c507506750ac8f2fd"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/NOS_BUTTON.BIN",
+          "to": "scripts/Cockpit/Accessories/NOS_BUTTON.BIN",
+          "sha256": "d4a8d92bfc9d5365f4f2ba75ab45732fee03545de2e6cef8dad081470e343660"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/NOS_BUTTON.ini",
+          "to": "scripts/Cockpit/Accessories/NOS_BUTTON.ini",
+          "sha256": "d992a6b700f6913ba6ccadafb3f40d89c3308f54082da0572570396e3c1bda0e"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/NOS_GAUGE.BIN",
+          "to": "scripts/Cockpit/Accessories/NOS_GAUGE.BIN",
+          "sha256": "9cd9bd037170f66e27d9c2404cbdd874d08476bda3859dfb511575117cb43f84"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/NOS_GAUGE.ini",
+          "to": "scripts/Cockpit/Accessories/NOS_GAUGE.ini",
+          "sha256": "1b1191f94b0943b78a4fb400198c9b5d342fc2873664aece34ac07225e9b4baf"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/POD_DASH1.BIN",
+          "to": "scripts/Cockpit/Accessories/POD_DASH1.BIN",
+          "sha256": "9da59259d491feb92860e6c78e8c8c634369c452f060dc36f3b9b5f6a2241e36"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/POD_DASH1.ini",
+          "to": "scripts/Cockpit/Accessories/POD_DASH1.ini",
+          "sha256": "4ea8ba8bc37e6d8c791da363bcbddcbbd1b6b2bf3651861df13575b0c2fdd320"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/POD_DASH2.BIN",
+          "to": "scripts/Cockpit/Accessories/POD_DASH2.BIN",
+          "sha256": "340a6a92edefcd944b957482fc0da46a852a83ad7ee9e56eac97a2a3b2ac5a5a"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/POD_DASH2.ini",
+          "to": "scripts/Cockpit/Accessories/POD_DASH2.ini",
+          "sha256": "92ba3a3aeaa3792751a3ede7f5abe9f4132faf06180e0512ae20e1a8f72704fc"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/POD_DASH3.BIN",
+          "to": "scripts/Cockpit/Accessories/POD_DASH3.BIN",
+          "sha256": "7c22a226c105bda83d5baca51af8e5c2f1274d7b6f7765779f59c2c997a2541e"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/POD_DASH3.ini",
+          "to": "scripts/Cockpit/Accessories/POD_DASH3.ini",
+          "sha256": "3c019c32eb20a74c8dffea8cb8368eb471ba527459e2f893fd6c448b4f8c66fd"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/SEAT_MOMO_RSGT.BIN",
+          "to": "scripts/Cockpit/Accessories/SEAT_MOMO_RSGT.BIN",
+          "sha256": "99dd87adefabdc8f6016afbf382e3b425e6897a48c845886d6f1b62fc86f253d"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/SEAT_MOMO_RSGT.ini",
+          "to": "scripts/Cockpit/Accessories/SEAT_MOMO_RSGT.ini",
+          "sha256": "108ac4bab88fa52846e368e6c09386023e0dd4b0a828fc2ae5b4d9b2ba349981"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/SEAT_MOMO_SRGT.BIN",
+          "to": "scripts/Cockpit/Accessories/SEAT_MOMO_SRGT.BIN",
+          "sha256": "52bcd4de3287abc2cbb94d5af173e148a9f21889b8984c945914414523056a1e"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/SEAT_MOMO_SRGT.ini",
+          "to": "scripts/Cockpit/Accessories/SEAT_MOMO_SRGT.ini",
+          "sha256": "4f4780462665425d481dd666e8c6482675be140a27bfc5b3ed534e365b48b872"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/SEAT_RTEC_RT1K.BIN",
+          "to": "scripts/Cockpit/Accessories/SEAT_RTEC_RT1K.BIN",
+          "sha256": "c8d8f95d4812bdf89e79bea390388e1d0ac8ce8f8e94712ba60b69e155ddfb10"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/SEAT_RTEC_RT1K.ini",
+          "to": "scripts/Cockpit/Accessories/SEAT_RTEC_RT1K.ini",
+          "sha256": "ed45bd2a8254756607692932cd1d29488aa020c69f878d56d41b63e862bc9040"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/SEAT_SBON_KR.BIN",
+          "to": "scripts/Cockpit/Accessories/SEAT_SBON_KR.BIN",
+          "sha256": "ece36ab9665ca4c47573a9944efbe0c2319b9fedc9e7aa3c85edb11b37481e72"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/SEAT_SBON_KR.ini",
+          "to": "scripts/Cockpit/Accessories/SEAT_SBON_KR.ini",
+          "sha256": "267a4ca09cb130362245b70e076e12a2a42e12ff3ffe3fe6db3844a4fade9c8f"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/SEAT_SPARCO_M2.BIN",
+          "to": "scripts/Cockpit/Accessories/SEAT_SPARCO_M2.BIN",
+          "sha256": "ecb4bc695c77f673ae54e886f7507e890c650ee3637fa1bb032684a4fa114ba5"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/SEAT_SPARCO_M2.ini",
+          "to": "scripts/Cockpit/Accessories/SEAT_SPARCO_M2.ini",
+          "sha256": "c89285a892ce5dfe59ccb7d01ccc09ac455db29b7577527fa117ad977df1797d"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/SPARCO_215.BIN",
+          "to": "scripts/Cockpit/Accessories/SPARCO_215.BIN",
+          "sha256": "de4e6ad2ea482e9cf396481f6a24e03dbad0d0e767c79c707ba99380d9fe1bbb"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/SPARCO_215.ini",
+          "to": "scripts/Cockpit/Accessories/SPARCO_215.ini",
+          "sha256": "49cc799a96fb37e0481f2aebe48f3d50aee408de6dc5c233e16bbdac1ace01e8"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/SPARCO_325.BIN",
+          "to": "scripts/Cockpit/Accessories/SPARCO_325.BIN",
+          "sha256": "fc463f509ea287952ba91f245b057c04f4536725f43eb36561be247609d75f63"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/SPARCO_325.ini",
+          "to": "scripts/Cockpit/Accessories/SPARCO_325.ini",
+          "sha256": "4cdc6b3095a23e408833d4aed009b221396219bb4f73a080fc4f6700a7f01cf8"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/SPARCO_FLSH5.BIN",
+          "to": "scripts/Cockpit/Accessories/SPARCO_FLSH5.BIN",
+          "sha256": "71faa4d1892c1b018922b9adbcbafc3a00f335e3012edc92c4348f219d335fd3"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/SPARCO_FLSH5.ini",
+          "to": "scripts/Cockpit/Accessories/SPARCO_FLSH5.ini",
+          "sha256": "031e9fdda2b31bd9bcf6df46258ee1c1c04ff9767bed4f6a8a544026a204c671"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/STEREO_1DIN.BIN",
+          "to": "scripts/Cockpit/Accessories/STEREO_1DIN.BIN",
+          "sha256": "f8cd99f9f29f0744d776128264f2d7ebbd3ccefcea3826beadc6e1278c66d4c6"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/STEREO_1DIN.ini",
+          "to": "scripts/Cockpit/Accessories/STEREO_1DIN.ini",
+          "sha256": "35ffb58f7336f758fe92d092018d436d8a18d5d03a20965ceb8bc073736b94fd"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/STEREO_2DIN.BIN",
+          "to": "scripts/Cockpit/Accessories/STEREO_2DIN.BIN",
+          "sha256": "43953c75b63fb568085ce7fd2db813aeff9b57f444c9704347ae0555352fa51a"
+        },
+        {
+          "from": "scripts/Cockpit/Accessories/STEREO_2DIN.ini",
+          "to": "scripts/Cockpit/Accessories/STEREO_2DIN.ini",
+          "sha256": "b2ec97fc25280ae7b1572793594ed35a33f166a6960ef7d22676c47cce270c04"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/catalog.ini",
+          "to": "scripts/Cockpit/Driver/catalog.ini",
+          "sha256": "3a799f18da9bbfb0e78e6523eefd19317552ccdbe174cc1726543aad01c68390"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/DRIVER_F.BIN",
+          "to": "scripts/Cockpit/Driver/DRIVER_F.BIN",
+          "sha256": "385c90f39668b0246f24f46a4422d0cfeaba0381ad4a824b890525074671812a"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/DRIVER_F.rig",
+          "to": "scripts/Cockpit/Driver/DRIVER_F.rig",
+          "sha256": "6d30f6b1e7d817c1b8cd0c1c693047603c0940011130435ac9755dffc8aecd53"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/DRIVER_F_MENU.anim",
+          "to": "scripts/Cockpit/Driver/DRIVER_F_MENU.anim",
+          "sha256": "3fafb79d80ebe19703fdf899fb53370e1c64c38f0f106f740723324e10085cc1"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/DRIVER_F_MENU.rig",
+          "to": "scripts/Cockpit/Driver/DRIVER_F_MENU.rig",
+          "sha256": "bc0150b4bbf84252ffc4859ff5c89d3a32813b891413575264a69f066efef6bf"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/DRIVER_M.BIN",
+          "to": "scripts/Cockpit/Driver/DRIVER_M.BIN",
+          "sha256": "438e360ee1ffa55b5147f9f85e46d5f3098b2044f6be7a671fa11b734588e0be"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/DRIVER_M.rig",
+          "to": "scripts/Cockpit/Driver/DRIVER_M.rig",
+          "sha256": "ecc0bebd3836c4d33f7a8f893201f08a5480d2b0d38b491ae42f8b4daf80af85"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/DRIVER_M_MENU.anim",
+          "to": "scripts/Cockpit/Driver/DRIVER_M_MENU.anim",
+          "sha256": "79e9a8d2bc8a6ebc558a81c17a322ea23651ba78549774ff7f37b831f35a8d21"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/DRIVER_M_MENU.rig",
+          "to": "scripts/Cockpit/Driver/DRIVER_M_MENU.rig",
+          "sha256": "e4905759f4d6f0e1ff0152a93f77a551157824210fe298b8242cf138ade06180"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVF_BRACELET014.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVF_BRACELET014.png",
+          "sha256": "5abd9587d45da0714d81a69f811f881906761923c736a6f1834d3389381e6823"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVF_BRACELET015.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVF_BRACELET015.png",
+          "sha256": "bdb62ef68ad75cc580a061923f0fdf6a52c85769987cf938f9bb46755f6bb0d9"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVF_BRACELET016.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVF_BRACELET016.png",
+          "sha256": "83536d57092f63d247007eac953a51189f0b8592a116856a5b7a83a0675e3c99"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVF_BRACELET017.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVF_BRACELET017.png",
+          "sha256": "43f54564dbcf9f3ea41c6662f7adc8a3411dd21f58ac9eb34a1bc83a80bc3359"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVF_FEET1.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVF_FEET1.png",
+          "sha256": "0fea84262431d270d48cb6152e07b9d92992b7ae0f59f508c563f9a68efd73f7"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVF_FEET11.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVF_FEET11.png",
+          "sha256": "2f45ca89cf9c4df111408a7b6d8be6fc5fe5e14db11f772f65722286c7bf8df3"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVF_FEET3.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVF_FEET3.png",
+          "sha256": "12321fb46a13697b9e1ad951cd3515f36c392150e41ada9cad876459eb9d11e9"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVF_FEET4.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVF_FEET4.png",
+          "sha256": "c679306e69f33bccfa530961100333939ecdb61e0ea7b22e897a4b4f6b047937"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVF_GLOVE127.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVF_GLOVE127.png",
+          "sha256": "ec31158ea8cf8030cbc9a7992c8e4679f36b905e74f8594339db546cafc84341"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVF_GLOVE240.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVF_GLOVE240.png",
+          "sha256": "abc625bf3da70602a2f33c85dd4f120362ef36e13c6d21457341c580e515b3f3"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVF_HEAD0.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVF_HEAD0.png",
+          "sha256": "56b75bd993edea1cb8a7d1df1635b699930531644cd13f81bcb77101c1d43f5e"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVF_JBIB0.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVF_JBIB0.png",
+          "sha256": "bc77acb0e8d1ad770dd7dc5d18d561c0d86f25b8d7099e7dcc15982724bd1280"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVF_LOWR0.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVF_LOWR0.png",
+          "sha256": "779b0121bce8d77aad514892e43065dc36ca2f344a423b778c4e0c1bc9a1f539"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVF_TJBIB11.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVF_TJBIB11.png",
+          "sha256": "6a911b901ba487a8e7adbc5e672566544828983c5d9486942a65df3c87d7451a"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVF_TJBIB13.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVF_TJBIB13.png",
+          "sha256": "ffc636adc56bb847018b0cefeb7c6ac4846bdf4d2398697e927660287570d6c1"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVF_TJBIB14.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVF_TJBIB14.png",
+          "sha256": "304abfe98af053723b8337bc28bc241c33ad716e122d587d4e3096a4f3ae954d"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVF_TJBIB15.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVF_TJBIB15.png",
+          "sha256": "153c524092fa51744b8428290258c2d0549388d85b2df810331c4ab4b1c103e7"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVF_TJBIB9.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVF_TJBIB9.png",
+          "sha256": "09d41974c862afc8802310676699e95225f5fcdfbe6503bdfc7f33ba4f418a75"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVF_UPPR0.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVF_UPPR0.png",
+          "sha256": "245de5c54e413af75404a90d2cdda631e8a8315e2d0c6cc02bb3fbfc67fe59bb"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVF_WATCH003.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVF_WATCH003.png",
+          "sha256": "284058a8cfa6ef0b0e33bcc2518d6bbed08efead3945977ce8125a59341591b5"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVF_WATCH019.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVF_WATCH019.png",
+          "sha256": "eefb8d111e488525a20b40841ed711e06b6e75740bf40317f0bf8f305697411b"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVF_WATCH030.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVF_WATCH030.png",
+          "sha256": "0d4875271634a2d2fc4dacbd971922e8bb513f32fcb2d010d9c6097e37547631"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVF_WATCH038.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVF_WATCH038.png",
+          "sha256": "63d79c11dca6b82afcf21d338f3f02842ca2c8cd79389f039f659657c67bb285"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVM_BRACELET007.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVM_BRACELET007.png",
+          "sha256": "19075ac2326bf47abfe1431a76f0e2e78354b3ea3a72e432b11d519c291668f6"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVM_BRACELET015.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVM_BRACELET015.png",
+          "sha256": "961c83345b45f6f72c088c46c89ccc275a02cdee19da58efbf1a488ae27d9fd7"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVM_BRACELET016.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVM_BRACELET016.png",
+          "sha256": "e02fe752f208dda5456b15f622dec2cf8c705f5ff263904594cc1175859bfe64"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVM_FEET1.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVM_FEET1.png",
+          "sha256": "04128f51848e18de4b6b2bf297deb99c52feab2e85bb881f73c86f0f200c196e"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVM_FEET2.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVM_FEET2.png",
+          "sha256": "b2bd7cc3128ea5e24a5e05e74da92fd5274312ec56609ddf5c76b083e37bd69f"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVM_FEET4.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVM_FEET4.png",
+          "sha256": "b505f80e20d18d6e4d455e65656c22680bf48a0a10c7914f53770b135c0092d1"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVM_FEET9.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVM_FEET9.png",
+          "sha256": "19536cc7f895458bab1acac7e75b6c80096c770156f102e7029f7a81fc75f090"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVM_GLOVE110.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVM_GLOVE110.png",
+          "sha256": "b6774a3737b608e805a9a0c2486953485d14a1e73090f7a1a5e5f3c7ead1aeb1"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVM_GLOVE195.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVM_GLOVE195.png",
+          "sha256": "0ecbd521c24cfaaf9a7df36411a045f4b3edaf4d52b555206cfa2312bf8ca44f"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVM_HEAD0.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVM_HEAD0.png",
+          "sha256": "9277ff842542800090ae327a6ca056da4a56e62a4e03bd4e16787ad43b1b1734"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVM_JBIB0.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVM_JBIB0.png",
+          "sha256": "ad60b4efa09b33fead0c53f27d95f6285ec8caad7fa50e4f9d20de8b10892dc6"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVM_JBIB1.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVM_JBIB1.png",
+          "sha256": "ec7722f9c6994206a74c8b1cbbc451a21c90ab781d6915c1acfcc234a0211cc6"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVM_JBIB14.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVM_JBIB14.png",
+          "sha256": "4a8ef17f684975eff8ffea5123ddd30d6149ef05eafd860fd1ed7ad132eeed55"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVM_LOWR0.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVM_LOWR0.png",
+          "sha256": "8d4f5de901b8b75e753f5e0e77e7e288e7ccc431a6517ca0a6c8c6c3619d2d97"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVM_TJBIB12.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVM_TJBIB12.png",
+          "sha256": "838c90abca3ec8f42716895771661d9bd1cbfbe651f3d5684d42b870c5bcab42"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVM_TJBIB13.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVM_TJBIB13.png",
+          "sha256": "386e11263c0d96055bbf261fc0716347b984d4a9ef8c18bfc75af4191e9b1741"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVM_TJBIB15.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVM_TJBIB15.png",
+          "sha256": "d06e2da30e097175e1d4fdb8e2a651d0147431a56677c43501da36be1d13672a"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVM_TJBIB16.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVM_TJBIB16.png",
+          "sha256": "85fca5dc85c9771be2804201c715373680034ee4b49b251a055d443ff9ebd0f7"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVM_TJBIB9.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVM_TJBIB9.png",
+          "sha256": "f6001643edab75c1d06b0937dfdbea67a3a168357da79ebba49af6b0ce7f9319"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVM_UPPR0.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVM_UPPR0.png",
+          "sha256": "be4be918615107373a42b43fa92a2a5f8a18de673c73db60075b897c986b5701"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVM_WATCH000.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVM_WATCH000.png",
+          "sha256": "83d6a80ffa9f5e9ff327b505c4a5f70c1792aebf2801746a9efef85191fa171a"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVM_WATCH006.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVM_WATCH006.png",
+          "sha256": "ef14892bc59f7021365645d7a43df7a32ad9bf4ca47dd9e9176a7baf62c37874"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVM_WATCH030.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVM_WATCH030.png",
+          "sha256": "a4201df74f47cf37e68b2dc442666ef583b1f5ed0f0c8e6b590fee0260f08d9d"
+        },
+        {
+          "from": "scripts/Cockpit/Driver/thumbs/DRVM_WATCH049.png",
+          "to": "scripts/Cockpit/Driver/thumbs/DRVM_WATCH049.png",
+          "sha256": "bde17e84c62656df97fb32cf0bfa52c3df2d50563f8f3a66c6d3ea43369711ab"
+        },
+        {
+          "from": "README.txt",
+          "to": "README.txt",
+          "sha256": "544b6bc202ea1b7f40caa06d02095aa7fc815d4098380332f30ebe4ce3803182"
+        }
+      ],
+      "notes": "Download it from the author in the FRS Mods Discord (invite: discord.gg/jTKwQXYQkb), channel #downloads: Cockpit-NFSU2-0.2.2-beta.zip. The author's source and tools: github.com/chrystianfarias. Works together with the co-op mod in this catalog."
+    },
+    {
+      "id": "nosrefill",
+      "name": "NosRefill (nitrous refills)",
+      "version": "0.1.0",
+      "description": "The nitrous bottle fills up again by itself while you drive fast, as in Most Wanted.",
+      "author": "FRS Mods (Chrystian Farias)",
+      "credit": "NosRefill by FRS Mods (Chrystian Farias)",
+      "license": "author's own download only (no redistribution licence)",
+      "homepage": "https://github.com/chrystianfarias",
+      "category": "Gameplay",
+      "game_versions": [
+        "us-1.2",
+        "us-1.2-lod"
+      ],
+      "requires": [
+        "asi-loader"
+      ],
+      "conflicts": [],
+      "overrides": [],
+      "order": 31,
+      "source": {
+        "type": "external",
+        "page": "https://discord.gg/jTKwQXYQkb",
+        "file_name": "NosRefill-NFSU-0.1.0.zip",
+        "sha256": "f3b34c421980885784a2f670a99a08b973ff1637d44ebf67352539a820334f78",
+        "size": 86169
+      },
+      "files": [
+        {
+          "from": "scripts/NosRefill.asi",
+          "to": "scripts/NosRefill.asi",
+          "sha256": "32aeaa2dbb57c194511093ae2937de79bd9aca0f5acfdf3bcff38692e990fa7a"
+        },
+        {
+          "from": "scripts/NosRefill.ini",
+          "to": "scripts/NosRefill.ini",
+          "sha256": "c1f7fbd818d7373e9574010c94a8c8fa945de9c5c7d56efeb66a3ed8035f4c57"
+        }
+      ],
+      "notes": "Download it from the author in the FRS Mods Discord (invite: discord.gg/jTKwQXYQkb), channel #downloads: NosRefill-NFSU-0.1.0.zip."
+    }
+  ],
+  "packs": [
+    {
+      "id": "coop",
+      "name": "Co-op pack",
+      "description": "Everything to drive free roam with a friend: ASI loader, co-op free roam and the fixes.",
+      "mods": [
+        "asi-loader",
+        "nfsu2-fixes",
+        "coop-freeroam"
+      ]
+    },
+    {
+      "id": "full",
+      "name": "Full pack (tested together)",
+      "description": "The co-op pack plus the first-person Cockpit and NosRefill (those two you download from their author).",
+      "mods": [
+        "asi-loader",
+        "nfsu2-fixes",
+        "coop-freeroam",
+        "cockpit",
+        "nosrefill"
+      ]
+    }
+  ]
+}

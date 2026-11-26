@@ -1,0 +1,919 @@
+{
+  "format": 1,
+  "game": "gta4",
+  "name": "Grand Theft Auto IV",
+  "match": {
+    "files": [
+      "GTAIV.exe"
+    ]
+  },
+  "versions": [
+    {
+      "id": "1.2.0.59",
+      "name": "Complete Edition 1.2.0.59",
+      "detect": [
+        {
+          "file": "GTAIV.exe",
+          "file_version": "1.2.0.59"
+        },
+        {
+          "file": "TLAD/common/data/EpisodeVersion.txt",
+          "exists": true
+        }
+      ]
+    }
+  ],
+  "unsupported_help": "Only GTA IV The Complete Edition, version 1.2.0.59 (the current Steam and Rockstar version, with TLAD and TBoGT in the game folder), is supported.",
+  "mods": [
+    {
+      "id": "fusionfix",
+      "name": "FusionFix",
+      "version": "4.0.5",
+      "description": "Big fix and improvement mod for the PC version: shaders, shadows, frame limiter, widescreen, the update folder for other mods, and DXVK.",
+      "author": "ThirteenAG",
+      "credit": "ThirteenAG and the FusionFix contributors. Includes Ultimate ASI Loader (ThirteenAG, MIT) and DXVK (doitsujin, Zlib).",
+      "license": "GPL-3.0",
+      "homepage": "https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix",
+      "category": "Fixes",
+      "game_versions": [
+        "1.2.0.59"
+      ],
+      "order": 10,
+      "source": {
+        "type": "external",
+        "page": "https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix/releases/tag/v4.0.5",
+        "file_name": "GTAIV.EFLC.FusionFix.zip",
+        "sha256": "d78abf54aaf86a8193278a77bafc33dbc7767bd57d80968a8ed42edd75ba06bd",
+        "size": 171577761
+      },
+      "files": [
+        {
+          "from": "d3d9.dll",
+          "to": "d3d9.dll",
+          "sha256": "f87f4d37a4cd2ed19aedb286e6bc4710bb5f9996ce51f5b29f58c2d78c05da9e"
+        },
+        {
+          "from": "dinput8.dll",
+          "to": "dinput8.dll",
+          "sha256": "cb6b411a7827c16f6299b0da8df36652d39dd4c8d8f9c9d9c35ab3c0ddd2b0f5"
+        },
+        {
+          "from": "plugins/GTAIV.EFLC.FusionFix.asi",
+          "to": "plugins/GTAIV.EFLC.FusionFix.asi",
+          "sha256": "937c9df941a475295e7e943cd577b00a851fe7773647cc91a48dc9f1cc31c83a"
+        },
+        {
+          "from": "plugins/GTAIV.EFLC.FusionFix.ini",
+          "to": "plugins/GTAIV.EFLC.FusionFix.ini",
+          "sha256": "dd83f87060891e5b489564d2608b0842bf472e102eeb78a9802d171bd547f2c2"
+        },
+        {
+          "from": "update/common/data/frontend_menus.xml",
+          "to": "update/common/data/frontend_menus.xml",
+          "sha256": "d2977740d92176068b845e64993ddb25c46c6ac4e492fabad6459e624b260bba"
+        },
+        {
+          "from": "update/common/data/frontend_pc.dat",
+          "to": "update/common/data/frontend_pc.dat",
+          "sha256": "3644ba9cf0faee8d5b7022a2406302995ed073804fbcc3921223d21aea4c4adc"
+        },
+        {
+          "from": "update/common/data/visualSettings.dat",
+          "to": "update/common/data/visualSettings.dat",
+          "sha256": "f8f89f3f7a14c2be93bfc24ec45e7bc2c77730197dbb9251cd21525a2960cd42"
+        },
+        {
+          "from": "update/common/shaders/db/gta_trees_extended.sps",
+          "to": "update/common/shaders/db/gta_trees_extended.sps",
+          "sha256": "ee1b18c380f90faf32b2de7f61cbc1209f980202f43ec34f1b79997d775652e4"
+        },
+        {
+          "from": "update/common/shaders/dcl/gta_trees_extended.dcl",
+          "to": "update/common/shaders/dcl/gta_trees_extended.dcl",
+          "sha256": "9be82418600c70b73508b2c2317742a884acaac8f97d0acd6a9a77fac538a42e"
+        },
+        {
+          "from": "update/common/shaders/preload.list",
+          "to": "update/common/shaders/preload.list",
+          "sha256": "4ea7938d29fd876d4b153cb02caa9479abdcdb69e7fe8bd927c5a67f60540517"
+        },
+        {
+          "from": "update/common/shaders/win32_30/cascadeConvert.fxc",
+          "to": "update/common/shaders/win32_30/cascadeConvert.fxc",
+          "sha256": "1e958d6dbe8e238f6e24a582d3b3ae61ef0d93786e7fefcad2410287c434a5f4"
+        },
+        {
+          "from": "update/common/shaders/win32_30/cascadeGen.fxc",
+          "to": "update/common/shaders/win32_30/cascadeGen.fxc",
+          "sha256": "b6fbcb3e2022586170ca5f0d7188aecae7ea99221b3a936446bdd58ced5501e1"
+        },
+        {
+          "from": "update/common/shaders/win32_30/deferred_lighting.fxc",
+          "to": "update/common/shaders/win32_30/deferred_lighting.fxc",
+          "sha256": "534e1f863ef9555b591afd205556b2fc40506c14ec86634a7b7df14b1ce7277b"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gpuptfx_simplerender.fxc",
+          "to": "update/common/shaders/win32_30/gpuptfx_simplerender.fxc",
+          "sha256": "291ec39f5ddc869fcc259c3ae349045c943faafc5b77f83e7c75cb75bebb1c3e"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gpuptfx_update.fxc",
+          "to": "update/common/shaders/win32_30/gpuptfx_update.fxc",
+          "sha256": "4384112cd3396e2cbec0f0b028417173dc36b0869b9450db72c90c5fa26d4489"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_atmoscatt_clouds.fxc",
+          "to": "update/common/shaders/win32_30/gta_atmoscatt_clouds.fxc",
+          "sha256": "66a49ed308e23c19e4062238aceb64c654b977ac32f2c2a38431c1c488a35076"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_cubemap_reflect.fxc",
+          "to": "update/common/shaders/win32_30/gta_cubemap_reflect.fxc",
+          "sha256": "7e1e4fc2073d48e929a9197d1e251d7556eb860d04ecee5e391c0ab732158ee8"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_cutout_fence.fxc",
+          "to": "update/common/shaders/win32_30/gta_cutout_fence.fxc",
+          "sha256": "ce975028445693bad5605cc45d67af49f61d6d706eae6df7a0380f60d6bffa26"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_decal.fxc",
+          "to": "update/common/shaders/win32_30/gta_decal.fxc",
+          "sha256": "c3bbd5f193bf879f2984c5da87581e426d020c6b8f83eecfc2374a5ecaa789cc"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_decal_amb_only.fxc",
+          "to": "update/common/shaders/win32_30/gta_decal_amb_only.fxc",
+          "sha256": "39f0b99672d989b3de775d31ddf009998942a3699b499eb15fb6ce2861aa2ebf"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_decal_dirt.fxc",
+          "to": "update/common/shaders/win32_30/gta_decal_dirt.fxc",
+          "sha256": "a182fd4f594ad858d07246c96510b3265d6b205c918c4100ceee7bb619b606fa"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_decal_glue.fxc",
+          "to": "update/common/shaders/win32_30/gta_decal_glue.fxc",
+          "sha256": "9a95e5575e86ca41ad0afa716c5a15856482ffcc33e2479affeaa5da6b30472b"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_decal_normal_only.fxc",
+          "to": "update/common/shaders/win32_30/gta_decal_normal_only.fxc",
+          "sha256": "9c7452aedb0d77094fa0aad45ba4d4efeae10dbf82b7b9da924804b5cf9cc89d"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_default.fxc",
+          "to": "update/common/shaders/win32_30/gta_default.fxc",
+          "sha256": "916aff4324c540858289f399b597d45fbe23f6de0ba33f830e501153e5880678"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_diffuse_instance.fxc",
+          "to": "update/common/shaders/win32_30/gta_diffuse_instance.fxc",
+          "sha256": "2e7640743ffea61cf5017fc0b8b03f94c2c1a5cb9ea95c7e629f6850ac68e6c2"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_emissive.fxc",
+          "to": "update/common/shaders/win32_30/gta_emissive.fxc",
+          "sha256": "937712ec8b2590c7bca66848930d9b04827e1245424035e2505f8cbba9224644"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_emissivenight.fxc",
+          "to": "update/common/shaders/win32_30/gta_emissivenight.fxc",
+          "sha256": "a182fa7b780c4fba74c047ad52ee59a7441784e71e2dcda686f5ffeb3c977b87"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_emissivestrong.fxc",
+          "to": "update/common/shaders/win32_30/gta_emissivestrong.fxc",
+          "sha256": "33dfcc3fb43062f79faefcd038774a7f1a01e0eaab4cb60c681823335191d7d3"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_glass.fxc",
+          "to": "update/common/shaders/win32_30/gta_glass.fxc",
+          "sha256": "e013bb82f1975de7f61f5f7fbccf84e71236fa5867411fad8ff4117d822bf4fd"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_glass_emissive.fxc",
+          "to": "update/common/shaders/win32_30/gta_glass_emissive.fxc",
+          "sha256": "58ffc4b6350b7ecb0193b02bdd60ae7fa58bb52ad09a10abf920300042aecba7"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_glass_emissivenight.fxc",
+          "to": "update/common/shaders/win32_30/gta_glass_emissivenight.fxc",
+          "sha256": "a02aa02e32673568f91b02e437242e177949c37202ade36d351c96b7ee8c8747"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_glass_normal_spec_reflect.fxc",
+          "to": "update/common/shaders/win32_30/gta_glass_normal_spec_reflect.fxc",
+          "sha256": "d6fbe76579069d8b01acd6a37be7bbc9325edb145d8a07286831fcb3b4955fc8"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_glass_reflect.fxc",
+          "to": "update/common/shaders/win32_30/gta_glass_reflect.fxc",
+          "sha256": "99f43db26c03b520dbe387f9a78117feb7ed2bd777dfe8ba8d2b4ffe7ed2d71b"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_glass_spec.fxc",
+          "to": "update/common/shaders/win32_30/gta_glass_spec.fxc",
+          "sha256": "f9d190509558b0a3f8e76480d6a5a02776c3dc4c8f3344153038aa2a5f5a3f9b"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_grass.fxc",
+          "to": "update/common/shaders/win32_30/gta_grass.fxc",
+          "sha256": "7f536a39de763c96bdb61227c734b3b071029cf05255009c751df60413b1916b"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_hair_sorted_alpha.fxc",
+          "to": "update/common/shaders/win32_30/gta_hair_sorted_alpha.fxc",
+          "sha256": "9a7ba65b3c88f07194e589ee8f8ecb6285552322fbec318b1be365c3fdbef068"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_hair_sorted_alpha_exp.fxc",
+          "to": "update/common/shaders/win32_30/gta_hair_sorted_alpha_exp.fxc",
+          "sha256": "ee62746091a52fff88f3548f14ab53cfcf75a196678b9a4dea8c02054618943b"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_im.fxc",
+          "to": "update/common/shaders/win32_30/gta_im.fxc",
+          "sha256": "76289d3c4ccba4db5babd6cf61b1b73d7a8b7f2e6c618c15c29fce8068991202"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_normal.fxc",
+          "to": "update/common/shaders/win32_30/gta_normal.fxc",
+          "sha256": "6cc04eb5a02db08e4e0b3355682d875ab381773b699d6f39c7f039317379f710"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_normal_cubemap_reflect.fxc",
+          "to": "update/common/shaders/win32_30/gta_normal_cubemap_reflect.fxc",
+          "sha256": "f3e55adf2bba1cb0b0e30c79ea76eca5146800105fdd1f0c0c6d544c3b1d8295"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_normal_decal.fxc",
+          "to": "update/common/shaders/win32_30/gta_normal_decal.fxc",
+          "sha256": "3fbee20ad7cde54d6b9f819d51aba3efe4f2733bbc869c237445da239d155592"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_normal_reflect.fxc",
+          "to": "update/common/shaders/win32_30/gta_normal_reflect.fxc",
+          "sha256": "3bac69216449ca2345ec834171ae89a26952d39011ef33ff7a480a10e0aceaf2"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_normal_reflect_alpha.fxc",
+          "to": "update/common/shaders/win32_30/gta_normal_reflect_alpha.fxc",
+          "sha256": "0825f026814053a52833b046d058a09893f43d2b93240a8beb19e7081c6f8b2b"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_normal_reflect_decal.fxc",
+          "to": "update/common/shaders/win32_30/gta_normal_reflect_decal.fxc",
+          "sha256": "3f358d1062d6190f3e543c76d8254d4657aec4849a812ebc6fd97eb499869995"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_normal_spec.fxc",
+          "to": "update/common/shaders/win32_30/gta_normal_spec.fxc",
+          "sha256": "56b1313e278fa67e3ccc5e09dca70a96e29c3821d7a5ec4ee82c088c03c6021e"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_normal_spec_cubemap_reflect.fxc",
+          "to": "update/common/shaders/win32_30/gta_normal_spec_cubemap_reflect.fxc",
+          "sha256": "e42e5176c8530a91e58ae95d30ff75bed43affc4793e004dae1ae3a426886d37"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_normal_spec_decal.fxc",
+          "to": "update/common/shaders/win32_30/gta_normal_spec_decal.fxc",
+          "sha256": "2ffa45e7fa7dc4480474dd9937a17b52ba2032e8de3510116141f2634d977c3c"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_normal_spec_reflect.fxc",
+          "to": "update/common/shaders/win32_30/gta_normal_spec_reflect.fxc",
+          "sha256": "65356da3be4d0511712eee0a8c386c0e2f4582ba24f5572a34aa4abd8644ebb1"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_normal_spec_reflect_decal.fxc",
+          "to": "update/common/shaders/win32_30/gta_normal_spec_reflect_decal.fxc",
+          "sha256": "e0ea2da8958ea1665977abc11dba4ac1ba0178b850e42c120a00786025ec87f8"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_normal_spec_reflect_emissive.fxc",
+          "to": "update/common/shaders/win32_30/gta_normal_spec_reflect_emissive.fxc",
+          "sha256": "03b4d8ba3ecc61ad3d630b81b20280ed89f5f4ca97cf11d7ab7eb078ba9170e5"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_normal_spec_reflect_emissivenight.fxc",
+          "to": "update/common/shaders/win32_30/gta_normal_spec_reflect_emissivenight.fxc",
+          "sha256": "4061d463624b94fa5ffe24ccebf95134531bc4f14f795fd0bcd04e63eaa956d5"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_parallax.fxc",
+          "to": "update/common/shaders/win32_30/gta_parallax.fxc",
+          "sha256": "f08105509d8ef84f08caf9ecfff1cd84bdb88269217909495925445aaa040c0c"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_parallax_specmap.fxc",
+          "to": "update/common/shaders/win32_30/gta_parallax_specmap.fxc",
+          "sha256": "c75d2eb440a7a110819120b3f7fd5c4dcb4193481b0d9a0d9c1a57c5c41d861b"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_parallax_steep.fxc",
+          "to": "update/common/shaders/win32_30/gta_parallax_steep.fxc",
+          "sha256": "da0b25b104665ff10070b441dcda0d866d621979e3a8a1ebaf7f39971c0c0ae6"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_ped.fxc",
+          "to": "update/common/shaders/win32_30/gta_ped.fxc",
+          "sha256": "ef201fd018543d346b9cb1014c41c4d82d4beba0eeccdbf20b0364cc39d53a90"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_ped_face.fxc",
+          "to": "update/common/shaders/win32_30/gta_ped_face.fxc",
+          "sha256": "94f8a962a42dc28610ebf18140823def7c4d8428ec4332cb506302f9e98b9232"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_ped_reflect.fxc",
+          "to": "update/common/shaders/win32_30/gta_ped_reflect.fxc",
+          "sha256": "11fed5921073343a6f998c05b6c58f235cf4d5fc2219b222bde1e1fa2e6fb447"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_ped_skin.fxc",
+          "to": "update/common/shaders/win32_30/gta_ped_skin.fxc",
+          "sha256": "37c0b452acf2e72eb1a8eece49051e811b8aed8a3bcb98767dd002e34095d31e"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_ped_skin_blendshape.fxc",
+          "to": "update/common/shaders/win32_30/gta_ped_skin_blendshape.fxc",
+          "sha256": "336b9eadd9d9fa2911694de998980f9dcb412ae4ab6bbc87b28318cbb6640c01"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_projtex.fxc",
+          "to": "update/common/shaders/win32_30/gta_projtex.fxc",
+          "sha256": "2b49e32cdc4c6bbe2d05a906ae09857869021959a63ba2a546aee930feed33f1"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_projtex_steep.fxc",
+          "to": "update/common/shaders/win32_30/gta_projtex_steep.fxc",
+          "sha256": "592dc27460eaca2af70d2ad18d5e1f1e602875dc4fffee01beedd04ef99bcbfc"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_radar.fxc",
+          "to": "update/common/shaders/win32_30/gta_radar.fxc",
+          "sha256": "f5d9430f5f001b2b7620a0cdcdab5fbe21b6ae0f1807d6d2d2fb9205f0a2a5b1"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_reflect.fxc",
+          "to": "update/common/shaders/win32_30/gta_reflect.fxc",
+          "sha256": "d326f1103bb35159507fc6f52bfc7d3f679c482898b03e05ca48a2c3b2703b3c"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_reflect_decal.fxc",
+          "to": "update/common/shaders/win32_30/gta_reflect_decal.fxc",
+          "sha256": "3bcfddb72515f395e84e6ede78506e8195c638608e41fd72a5577619c08550eb"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_rmptfx_gpurender.fxc",
+          "to": "update/common/shaders/win32_30/gta_rmptfx_gpurender.fxc",
+          "sha256": "75c8bcc4533a27518cbfc710cc0c3404769ad30e8190aaf9f01539793adcd746"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_rmptfx_litsprite.fxc",
+          "to": "update/common/shaders/win32_30/gta_rmptfx_litsprite.fxc",
+          "sha256": "32a43391f36a0bfaa3ad5152a169d049ed8afbf68a582cbdaa5cece26a63f8d3"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_rmptfx_mesh.fxc",
+          "to": "update/common/shaders/win32_30/gta_rmptfx_mesh.fxc",
+          "sha256": "647a08f250d1843bc4040017f58f342a400b99356d1f0c29bb47696dad855615"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_rmptfx_raindrops.fxc",
+          "to": "update/common/shaders/win32_30/gta_rmptfx_raindrops.fxc",
+          "sha256": "925cba70714bca6201ef8b92c23cad90774eb108bda263015b268595219dce60"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_spec.fxc",
+          "to": "update/common/shaders/win32_30/gta_spec.fxc",
+          "sha256": "ced9521c6c1454a2ded76900c3317a54a4ba91da4e9de7496d625afc8adb01bf"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_spec_decal.fxc",
+          "to": "update/common/shaders/win32_30/gta_spec_decal.fxc",
+          "sha256": "4a4a3d7c4190aa710d82d014bcdd26f5dadf411702ef5d52f113bfc56534d1be"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_spec_reflect.fxc",
+          "to": "update/common/shaders/win32_30/gta_spec_reflect.fxc",
+          "sha256": "b0294afec44a8c1c07613d67694d2b544fa565f945233afad3697404030fc76a"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_spec_reflect_decal.fxc",
+          "to": "update/common/shaders/win32_30/gta_spec_reflect_decal.fxc",
+          "sha256": "e177f9bd5408028750990e00ead9f80f2d399e085e2829a75520f4e64015b300"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_terrain_va_2lyr.fxc",
+          "to": "update/common/shaders/win32_30/gta_terrain_va_2lyr.fxc",
+          "sha256": "bd1d33b67375f8410de4a0b8b8d0292deeea6db7a9e4d42c56ac9b732243cf00"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_terrain_va_3lyr.fxc",
+          "to": "update/common/shaders/win32_30/gta_terrain_va_3lyr.fxc",
+          "sha256": "2a1ad953bb996e10fcec46c4d4d28e00f9f0a72dc337dafc8336976220f0a441"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_terrain_va_4lyr.fxc",
+          "to": "update/common/shaders/win32_30/gta_terrain_va_4lyr.fxc",
+          "sha256": "cb42d15efc5da52a97488114ee23ffdcc826ceb61c8029aeedfed904940d21a6"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_trees.fxc",
+          "to": "update/common/shaders/win32_30/gta_trees.fxc",
+          "sha256": "3ba661ffe1a913bd789b6ac65be493a90a2fc869c90f49bcff7ea7abe26f0f2a"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_trees_extended.fxc",
+          "to": "update/common/shaders/win32_30/gta_trees_extended.fxc",
+          "sha256": "ee6a564b8d06b9d27cf0beaf6df30d196ef9ca40c3d77fe31aa55be779abc6e2"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_vehicle_badges.fxc",
+          "to": "update/common/shaders/win32_30/gta_vehicle_badges.fxc",
+          "sha256": "cbf33a1957e7bd437044bdf63429a7975251b2a859824653c06c56473a8df1b1"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_vehicle_basic.fxc",
+          "to": "update/common/shaders/win32_30/gta_vehicle_basic.fxc",
+          "sha256": "719436b1501bc3f5893180732bc60e113caf3864466b2126df9502999e305a7a"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_vehicle_chrome.fxc",
+          "to": "update/common/shaders/win32_30/gta_vehicle_chrome.fxc",
+          "sha256": "a8b8b8a0f8892eae7e3d028f292b1cef1252bb3ad3f9e7a4121a7affd637da43"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_vehicle_disc.fxc",
+          "to": "update/common/shaders/win32_30/gta_vehicle_disc.fxc",
+          "sha256": "9f2da1f2100034eca806e0485f77196212fbdc5b19b3bd2828d99c1f3055c041"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_vehicle_generic.fxc",
+          "to": "update/common/shaders/win32_30/gta_vehicle_generic.fxc",
+          "sha256": "f241b5f220db5fcd163e1cec673fe9ac6dd9ff517498c96ab557330a2b3b14ae"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_vehicle_interior.fxc",
+          "to": "update/common/shaders/win32_30/gta_vehicle_interior.fxc",
+          "sha256": "4b66d158ac3fc7ca144e2a267e9c75d8f11eaf66bdff54bf6c8f2f29280a9395"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_vehicle_interior2.fxc",
+          "to": "update/common/shaders/win32_30/gta_vehicle_interior2.fxc",
+          "sha256": "fb713c1df168f009e07945bf7a0b39ed2cbde2f76ecd8731865b317ba98dd782"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_vehicle_lightsemissive.fxc",
+          "to": "update/common/shaders/win32_30/gta_vehicle_lightsemissive.fxc",
+          "sha256": "eb028393a1c2260f7a426a0dfa76eec1978b7475ce8edf7a75b8952fe509b1ee"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_vehicle_mesh.fxc",
+          "to": "update/common/shaders/win32_30/gta_vehicle_mesh.fxc",
+          "sha256": "fca7f094fc1a0c7d45b1b5a723371227c444ab226843c2d97adff18153211e98"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_vehicle_paint1.fxc",
+          "to": "update/common/shaders/win32_30/gta_vehicle_paint1.fxc",
+          "sha256": "452ba62beb83bd6df7c807bfd2554b6d280567233e7c53899f3de6920a8c7c6a"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_vehicle_paint2.fxc",
+          "to": "update/common/shaders/win32_30/gta_vehicle_paint2.fxc",
+          "sha256": "9c0b9435041c5361318b0326a9cbf5983ad8362ba30e4980727df2b14a0f4a98"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_vehicle_paint3.fxc",
+          "to": "update/common/shaders/win32_30/gta_vehicle_paint3.fxc",
+          "sha256": "9c432420675cb3deeb233eb5f8e3df1d578151a7a0198adbd6a75691af374404"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_vehicle_rims1.fxc",
+          "to": "update/common/shaders/win32_30/gta_vehicle_rims1.fxc",
+          "sha256": "f103d31caf8db2a46e2cf5d54cef11dda4f52622f0685b6c083649e62f72854b"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_vehicle_rims2.fxc",
+          "to": "update/common/shaders/win32_30/gta_vehicle_rims2.fxc",
+          "sha256": "4335bacece9b198aa7c10615a5f18539d741df682923168d47938f1f41ee4d56"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_vehicle_rubber.fxc",
+          "to": "update/common/shaders/win32_30/gta_vehicle_rubber.fxc",
+          "sha256": "f79ef7d8d92b1d627f8c37f86e093638b399d3db76036516f51c04a0d5017f45"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_vehicle_shuts.fxc",
+          "to": "update/common/shaders/win32_30/gta_vehicle_shuts.fxc",
+          "sha256": "7f334435cffd9435b076742f9fad00ea10b7c3f596ecae865f8046b082efbf29"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_vehicle_tire.fxc",
+          "to": "update/common/shaders/win32_30/gta_vehicle_tire.fxc",
+          "sha256": "b59810b1c1b623ffa9f1c4340d1c8a5c8cb0b868e7ea8a6c6719b0f63728bac1"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_vehicle_vehglass.fxc",
+          "to": "update/common/shaders/win32_30/gta_vehicle_vehglass.fxc",
+          "sha256": "e2c7256dd6b526f20fd1df6db049c7667ad5472aef158c76ef07ed9d3719c312"
+        },
+        {
+          "from": "update/common/shaders/win32_30/gta_wire.fxc",
+          "to": "update/common/shaders/win32_30/gta_wire.fxc",
+          "sha256": "4c55d8a6e4254ee0a761c494c4e76e7d291d9a4f8f02f7c3dc52fe9c337dba1a"
+        },
+        {
+          "from": "update/common/shaders/win32_30/mirror.fxc",
+          "to": "update/common/shaders/win32_30/mirror.fxc",
+          "sha256": "80e5db58652e55768214c657699291974c454890b750268ef2e9a3e581e6f7bf"
+        },
+        {
+          "from": "update/common/shaders/win32_30/rage_atmoscatt_clouds.fxc",
+          "to": "update/common/shaders/win32_30/rage_atmoscatt_clouds.fxc",
+          "sha256": "728171221ce00adea92523d73cf8447e3aa982ec97a7ec96133a88036ee99208"
+        },
+        {
+          "from": "update/common/shaders/win32_30/rage_billboard_nobump.fxc",
+          "to": "update/common/shaders/win32_30/rage_billboard_nobump.fxc",
+          "sha256": "895847ff1bc5e631cf1dc389b2f04d36c6a1c4ed3d05d29ca990a509744ec6ba"
+        },
+        {
+          "from": "update/common/shaders/win32_30/rage_bink.fxc",
+          "to": "update/common/shaders/win32_30/rage_bink.fxc",
+          "sha256": "9ea560f5003678f8d34e7ae0478599ef1e786d41c21dfcd9bafa63948a1fa384"
+        },
+        {
+          "from": "update/common/shaders/win32_30/rage_default.fxc",
+          "to": "update/common/shaders/win32_30/rage_default.fxc",
+          "sha256": "bffa9713796373ce8a9720ce4b35a75fa87c41ea32937dea621c8a0384e7b72c"
+        },
+        {
+          "from": "update/common/shaders/win32_30/rage_fastmipmap.fxc",
+          "to": "update/common/shaders/win32_30/rage_fastmipmap.fxc",
+          "sha256": "f02d502daf6cc477169b4e5c4c0893b21053e94ca241d3dd86d8e5df1b3e5763"
+        },
+        {
+          "from": "update/common/shaders/win32_30/rage_im.fxc",
+          "to": "update/common/shaders/win32_30/rage_im.fxc",
+          "sha256": "66f54c4919504288b1ef19681a8b0915a80f195bc6e3fbc73b900d8d50cd4158"
+        },
+        {
+          "from": "update/common/shaders/win32_30/rage_perlinnoise.fxc",
+          "to": "update/common/shaders/win32_30/rage_perlinnoise.fxc",
+          "sha256": "235a9e17d7cf524627a657781a0ca01e42610ac9c6e1d62a8435759e96795e6d"
+        },
+        {
+          "from": "update/common/shaders/win32_30/rage_postfx.fxc",
+          "to": "update/common/shaders/win32_30/rage_postfx.fxc",
+          "sha256": "741eec36a8d1f84fe278457f4d1ea520ac718baef858b997a47f6ba81f03f5a1"
+        },
+        {
+          "from": "update/common/shaders/win32_30/rmptfx_collision.fxc",
+          "to": "update/common/shaders/win32_30/rmptfx_collision.fxc",
+          "sha256": "547bed4949adc804678553ba2ed736199b423a6fe270b46ad9578ffd1d3150de"
+        },
+        {
+          "from": "update/common/shaders/win32_30/rmptfx_default.fxc",
+          "to": "update/common/shaders/win32_30/rmptfx_default.fxc",
+          "sha256": "915b8336b383feb70968b3d6d3e0ba362fda6bc38b2b6387d0bce14fa0531544"
+        },
+        {
+          "from": "update/common/shaders/win32_30/rmptfx_litsprite.fxc",
+          "to": "update/common/shaders/win32_30/rmptfx_litsprite.fxc",
+          "sha256": "8babc1b9aeb108c8d0b3eeb04f0a8431715ff246333827f972edbb7029a5f3df"
+        },
+        {
+          "from": "update/common/shaders/win32_30/shadowSmartBlit.fxc",
+          "to": "update/common/shaders/win32_30/shadowSmartBlit.fxc",
+          "sha256": "7f97beca5cc9205f8b344e586c8fd11c2316f434ce20a0daea6f5a087c6fe8e2"
+        },
+        {
+          "from": "update/common/shaders/win32_30/shadowZ.fxc",
+          "to": "update/common/shaders/win32_30/shadowZ.fxc",
+          "sha256": "f984e540d74eb6458cac6bb2eb8a785fe678c31aa7bb3215f3ca6642bde2410f"
+        },
+        {
+          "from": "update/common/shaders/win32_30/shadowZDir.fxc",
+          "to": "update/common/shaders/win32_30/shadowZDir.fxc",
+          "sha256": "8e9c3efdf0f42f8166537ed76592a567c9a7342fb1df4c544fc20df8cd409025"
+        },
+        {
+          "from": "update/common/shaders/win32_30/water.fxc",
+          "to": "update/common/shaders/win32_30/water.fxc",
+          "sha256": "40c2c1a3583eaf27d348352edb06f86ee81cf2f83f52ea424ebaf56e8160258d"
+        },
+        {
+          "from": "update/common/shaders/win32_30/waterTex.fxc",
+          "to": "update/common/shaders/win32_30/waterTex.fxc",
+          "sha256": "50cc74fafb42894e627ed8278f27b2417f4ebfafc89f5646b505c909327393e3"
+        },
+        {
+          "from": "update/common/text/americanFF.gxt",
+          "to": "update/common/text/americanFF.gxt",
+          "sha256": "ce3a3085ff0e9761acbcf589463d3e323fbf068c132d1af532e54aa5e894c617"
+        },
+        {
+          "from": "update/common/text/frenchFF.gxt",
+          "to": "update/common/text/frenchFF.gxt",
+          "sha256": "9c0e2453df83608734d4bf926a599a2bd797486bb93f985dd5c9c03020c32b50"
+        },
+        {
+          "from": "update/common/text/germanFF.gxt",
+          "to": "update/common/text/germanFF.gxt",
+          "sha256": "6ddbe0cf5345dce8e08486859a9421a267f34688fb78ea48bbff6cb4c89e88ae"
+        },
+        {
+          "from": "update/common/text/italianFF.gxt",
+          "to": "update/common/text/italianFF.gxt",
+          "sha256": "64f160d0fe1e372e708c075fe3fe43ed717143f5409ec3519de7b4cd3892d816"
+        },
+        {
+          "from": "update/common/text/japaneseFF.gxt",
+          "to": "update/common/text/japaneseFF.gxt",
+          "sha256": "bf61a8b4ee4e433877c72c973bcd820a750bd3e917631d9c2af596509e4898df"
+        },
+        {
+          "from": "update/common/text/russianFF.gxt",
+          "to": "update/common/text/russianFF.gxt",
+          "sha256": "852395f741d2ccb664a9293e4745b9c00bb8058b5d1f3ce59330841e70d953f9"
+        },
+        {
+          "from": "update/common/text/spanishFF.gxt",
+          "to": "update/common/text/spanishFF.gxt",
+          "sha256": "27390050573cc3300c7add1d88dfca9ee27db07ceb5906ef81f40ac8626f7f7d"
+        },
+        {
+          "from": "update/GTAIV.EFLC.FusionFix/GTAIV.EFLC.FusionFix.img",
+          "to": "update/GTAIV.EFLC.FusionFix/GTAIV.EFLC.FusionFix.img",
+          "sha256": "45b2414e1ee6cf93912a76b71cb3a21207ee60fc2005a5e1c3ba8d9b5965e496"
+        },
+        {
+          "from": "update/GTAIV.EFLC.FusionFix/IV/GTAIV.FusionFix.img",
+          "to": "update/GTAIV.EFLC.FusionFix/IV/GTAIV.FusionFix.img",
+          "sha256": "31e9dfee046a6d2d1e64715237c89cd961b759b3e240ca36e16b4ac215849832"
+        },
+        {
+          "from": "update/GTAIV.EFLC.FusionFix/TBOGT/TBOGT.FusionFix.img",
+          "to": "update/GTAIV.EFLC.FusionFix/TBOGT/TBOGT.FusionFix.img",
+          "sha256": "21c7022c363406f38e910884f116d4224fb434308ea66fe3fda1611467ecf089"
+        },
+        {
+          "from": "update/GTAIV.EFLC.FusionFix/TLAD/TLAD.FusionFix.img",
+          "to": "update/GTAIV.EFLC.FusionFix/TLAD/TLAD.FusionFix.img",
+          "sha256": "f13ad08eb33570fa01c3d06e4bde1ad1ae8a8d16c045e474449944ef9a44ced4"
+        },
+        {
+          "from": "update/pc/data/effects/gtarainemitter.xml",
+          "to": "update/pc/data/effects/gtarainemitter.xml",
+          "sha256": "821c89170b79dbd4250e5676dc3375e01612c6086d86acd0215cf6faeaf7bf28"
+        },
+        {
+          "from": "update/pc/data/effects/gta_core.wpfl",
+          "to": "update/pc/data/effects/gta_core.wpfl",
+          "sha256": "d8d534052b7e982761dc2035dadd2ca60fdadb5baa289abf39ed514601a6e4be"
+        },
+        {
+          "from": "update/pc/data/halloween.dat",
+          "to": "update/pc/data/halloween.dat",
+          "sha256": "eebcc8155c6632da6e27ec15394855358a7aa5774cf2b1feaf1c82aa8142cb03"
+        },
+        {
+          "from": "update/pc/data/halloweenext.dat",
+          "to": "update/pc/data/halloweenext.dat",
+          "sha256": "8dc1912b5877c4b409e20047e02cb7d798faa48707837704513ef84dd1cb858f"
+        },
+        {
+          "from": "update/pc/data/snow.dat",
+          "to": "update/pc/data/snow.dat",
+          "sha256": "d610e7090dbfb1b69026a7fe11f263479dfca25c4aae3985639e05d174bd8e95"
+        },
+        {
+          "from": "update/pc/data/snowext.dat",
+          "to": "update/pc/data/snowext.dat",
+          "sha256": "e704925b02630a60e09aace1743d2c582c348acbd2f2b3c2db39661c8c3fc47c"
+        },
+        {
+          "from": "update/pc/data/timecyc.dat",
+          "to": "update/pc/data/timecyc.dat",
+          "sha256": "6b9467647f73a047289b7707470f784ab6bd908a07f09b58f1407a32e819c635"
+        },
+        {
+          "from": "update/pc/data/timecycext.dat",
+          "to": "update/pc/data/timecycext.dat",
+          "sha256": "8b515b2bdf4269e1b65d4b8c82d43ca6bde88971439d4816a2587e15913a121f"
+        },
+        {
+          "from": "update/pc/data/timecyclemodifiersext.dat",
+          "to": "update/pc/data/timecyclemodifiersext.dat",
+          "sha256": "9ed79fd5c7dc5d61e02707950c27af4b9f21c5e4c1f592b6573cb2914046fde6"
+        },
+        {
+          "from": "update/pc/textures/buttons_360.wtd",
+          "to": "update/pc/textures/buttons_360.wtd",
+          "sha256": "0985bbf70d7bc94ac93c52f8f3bcc0da628dbc1504f0a4d6fef6db71dd21e1f5"
+        },
+        {
+          "from": "update/pc/textures/coronas.wtd",
+          "to": "update/pc/textures/coronas.wtd",
+          "sha256": "bae0bb5c859b52209dfb7d88a349289a81f5e54114c735088f0aabe039766a17"
+        },
+        {
+          "from": "update/pc/textures/fx_rain.wtd",
+          "to": "update/pc/textures/fx_rain.wtd",
+          "sha256": "36b2de23ba2540699982f0b6e37b3989f1d7eddc31120b8d6a2f892295ef7359"
+        },
+        {
+          "from": "update/pc/textures/lights_occluders.wtd",
+          "to": "update/pc/textures/lights_occluders.wtd",
+          "sha256": "162084590b59aa2c21fd083924c2de40077eefd1e54eb6288e59b1031c4d7aed"
+        },
+        {
+          "from": "update/pc/textures/stipple.wtd",
+          "to": "update/pc/textures/stipple.wtd",
+          "sha256": "c40f954fd3dac48a37ce6cb9156488f27511fe37c01bb2f792c64e12ed2ffba9"
+        },
+        {
+          "from": "update/pc/textures/title_no_site.wtd",
+          "to": "update/pc/textures/title_no_site.wtd",
+          "sha256": "8051f1c993fdf82919e8fff62e6800aa3645d0858811f85d6c47859660faa365"
+        },
+        {
+          "from": "update/pc/textures/title_no_site_e1.wtd",
+          "to": "update/pc/textures/title_no_site_e1.wtd",
+          "sha256": "2de290bbc72a5ae42b2b4ee78178f516ff5fe74183565e6bc950a026bb8e4cfd"
+        },
+        {
+          "from": "update/pc/textures/title_no_site_e2.wtd",
+          "to": "update/pc/textures/title_no_site_e2.wtd",
+          "sha256": "4e5dfa8a4744af4a95c782d0d6414f4fa306967d50fe1fd863a603ea601eaf41"
+        },
+        {
+          "from": "update/TBoGT/common/data/frontend_menus.xml",
+          "to": "update/TBoGT/common/data/frontend_menus.xml",
+          "sha256": "35cc683df8decafc6f70eb8b3b13ba5453289030518b35879b448042d4436442"
+        },
+        {
+          "from": "update/TBoGT/common/data/visualsettings.dat",
+          "to": "update/TBoGT/common/data/visualsettings.dat",
+          "sha256": "712a69a426a45993d7e1c3353a4ad7b7b3fc302d6e27e6a2e444ac8ae83b42d8"
+        },
+        {
+          "from": "update/TBoGT/pc/data/timecyc.dat",
+          "to": "update/TBoGT/pc/data/timecyc.dat",
+          "sha256": "5000a98f5dc4362b615bad4fc35636609f7d99cac10159d3dc85fcdb56289937"
+        },
+        {
+          "from": "update/TBoGT/pc/data/timecycext.dat",
+          "to": "update/TBoGT/pc/data/timecycext.dat",
+          "sha256": "8b515b2bdf4269e1b65d4b8c82d43ca6bde88971439d4816a2587e15913a121f"
+        },
+        {
+          "from": "update/TBoGT/pc/textures/dancing.wtd",
+          "to": "update/TBoGT/pc/textures/dancing.wtd",
+          "sha256": "717cec1135674099d82a8f4792bdd20674d012a65acf90924746f910bf66c1c9"
+        },
+        {
+          "from": "update/TLAD/common/data/frontend_menus.xml",
+          "to": "update/TLAD/common/data/frontend_menus.xml",
+          "sha256": "372133092c28d1fe4bb4eeae275cfbd45e55778eb6a30de79821737d2846f614"
+        },
+        {
+          "from": "update/TLAD/common/data/frontend_pc.dat",
+          "to": "update/TLAD/common/data/frontend_pc.dat",
+          "sha256": "b6c7fa7f31c8a04eb6aa355d278036035f44f2d429a44b3acb306729313cda99"
+        },
+        {
+          "from": "update/TLAD/pc/data/effects/gta_ep1.wpfl",
+          "to": "update/TLAD/pc/data/effects/gta_ep1.wpfl",
+          "sha256": "690b53f7f833a533747e1bd124941c1c28edc4e22ce4021088e61d176cc8b381"
+        },
+        {
+          "from": "update/TLAD/pc/data/timecyc.dat",
+          "to": "update/TLAD/pc/data/timecyc.dat",
+          "sha256": "52c0eab8c0043eb1c08ef82f73eabdfdf701eba23a8433649bc234d25420ea65"
+        },
+        {
+          "from": "update/TLAD/pc/data/timecycext.dat",
+          "to": "update/TLAD/pc/data/timecycext.dat",
+          "sha256": "8b515b2bdf4269e1b65d4b8c82d43ca6bde88971439d4816a2587e15913a121f"
+        },
+        {
+          "from": "update/update.txt",
+          "to": "update/update.txt",
+          "sha256": "6518ef3cc0b0b5a35617100814167c0dda877161607c45870505925a5a1ebee8"
+        },
+        {
+          "from": "vulkan.dll",
+          "to": "vulkan.dll",
+          "sha256": "00bc142e98ddad1e334a4d88fa630038e092b0758b3d79e295172b181a4c772d"
+        }
+      ],
+      "notes": "Download GTAIV.EFLC.FusionFix.zip (not the installers). Every other mod here needs it."
+    },
+    {
+      "id": "ivlimitraiser",
+      "name": "IVLimitRaiser",
+      "version": "1.0.0",
+      "description": "Raises the vehicle model limit to 615 and standard handling lines to 640. Also turns on FusionFix's extended limits and a bigger vehicle budget. For big add-on car packs.",
+      "author": "VEXA",
+      "credit": "Made by VEXA.",
+      "license": "MIT",
+      "category": "Fixes",
+      "game_versions": [
+        "1.2.0.59"
+      ],
+      "requires": [
+        "fusionfix"
+      ],
+      "order": 30,
+      "source": {
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/gta4-ivlimitraiser-1.0.0/gta4-ivlimitraiser-1.0.0.zip",
+        "sha256": "bfcf8410a8436648750b412e1d7f2697a4cca0196382e4a741268f35ebef12a8",
+        "size": 81735
+      },
+      "files": [
+        {
+          "to": "IVLimitRaiser.asi",
+          "sha256": "ffba61a57108920f75ceb9d6bae9f36bd536b678a84b160cae17e8801996a00e"
+        },
+        {
+          "to": "IVLimitRaiser.ini",
+          "sha256": "a23e8894553d46739183026826a3e86118a0633dcd295fd2f248b27726f78402"
+        }
+      ],
+      "steps": [
+        {
+          "type": "ini",
+          "file": "plugins/GTAIV.EFLC.FusionFix.ini",
+          "section": "BudgetedIV",
+          "key": "VehicleBudget",
+          "value": "260000000"
+        },
+        {
+          "type": "ini",
+          "file": "plugins/GTAIV.EFLC.FusionFix.ini",
+          "section": "BudgetedIV",
+          "key": "ExtendedLimits",
+          "value": "1"
+        }
+      ],
+      "notes": "Only does something with add-on car packs. Writes IVLimitRaiser.log next to the exe. Tested on 1.2.0.59 only."
+    },
+    {
+      "id": "real-handling",
+      "name": "Real car handling",
+      "version": "1.0.0",
+      "description": "Every stock road vehicle gets the real top speed, 0-100 time and braking of the car it is based on, plus matching grip, gears and stiffer suspension. IV, TLAD and TBoGT.",
+      "author": "VEXA",
+      "credit": "Tuned by VEXA from the stock Rockstar handling lines.",
+      "license": "MIT",
+      "category": "Gameplay",
+      "game_versions": [
+        "1.2.0.59"
+      ],
+      "requires": [
+        "fusionfix"
+      ],
+      "order": 40,
+      "source": {
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/gta4-real-handling-1.0.0/gta4-real-handling-1.0.0.zip",
+        "sha256": "10c4636985df2cf88dd94219dee17f897623ed6c1f8aaf495b5169733a9fb98d",
+        "size": 17664
+      },
+      "files": [
+        {
+          "to": "update/TBoGT/common/data/handling.dat",
+          "sha256": "ad240be63e90874d61b9e8062b2c650136234df294879927284c3cacbdc2fa07"
+        },
+        {
+          "to": "update/TLAD/common/data/handling.dat",
+          "sha256": "1e13e94150535ac3b11e6ac6bdda138bcd5c63fa78f7385331d93cce50718610"
+        },
+        {
+          "to": "update/common/data/handling.dat",
+          "sha256": "91dbdbd3fef1fe26a294307907ee820411dc14e4849a90081a77144688fa1b89"
+        }
+      ],
+      "notes": "Fast cars are really fast now (Infernus = Murcielago, Adder = Veyron). Uninstall puts the stock handling back."
+    }
+  ],
+  "packs": [
+    {
+      "id": "full",
+      "name": "VEXA GTA IV pack",
+      "description": "FusionFix, IVLimitRaiser and real car handling, in the right order.",
+      "mods": [
+        "fusionfix",
+        "ivlimitraiser",
+        "real-handling"
+      ]
+    }
+  ]
+}

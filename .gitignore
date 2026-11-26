@@ -1,0 +1,4 @@
+dist/
+external/
+*/TESTED.md
+__pycache__/
