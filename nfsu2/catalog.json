@@ -8900,15 +8900,6 @@
         "cockpit",
         "nosrefill"
       ]
-    },
-    {
-      "id": "hd-vinyls",
-      "name": "HD Vinyls (all parts, ~19 GB)",
-      "description": "Every upscaled car livery: the texture loader plus all the vinyl parts.",
-      "mods": [
-        "asi-loader",
-        "hd-textures-loader"
-      ]
     }
   ]
 }
