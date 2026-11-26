@@ -2,3 +2,7 @@ dist/
 external/
 */TESTED.md
 __pycache__/
+# third-party mods: big binaries, shipped only as release zips
+gta4/mods/fusionfix/files/
+nfsu2/mods/cockpit/files/
+nfsu2/mods/nosrefill/files/

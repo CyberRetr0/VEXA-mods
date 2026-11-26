@@ -36,9 +36,10 @@ def path_ok(p, what):
         err(f"{what}: bad path {p!r} (relative, forward slashes, no ..)")
 
 
-def scan_leaks(path):
+def scan_leaks(path, binary=False):
     data = open(path, "rb").read()
-    for rx in LEAKS:
+    # third-party binaries carry their own authors' contacts: only the path pattern and the packer's name count there
+    for rx in LEAKS[:1] if binary else LEAKS:
         m = rx.search(data)
         if m:
             err(f"possible personal data in {path}: {m.group(0)[:60]!r}")
@@ -85,7 +86,7 @@ def check(game):
                 full = os.path.join(base, f.get("to", ""))
                 if os.path.isfile(full):
                     if sha(full) != f.get("sha256"): err(f"{i}: {f.get('to')} changed since pack")
-                    if full.lower().endswith((".ini", ".txt", ".cfg", ".xml", ".json", ".asi", ".dll", ".lua", ".dat")): scan_leaks(full)
+                    if full.lower().endswith((".ini", ".txt", ".cfg", ".xml", ".json", ".asi", ".dll", ".lua", ".dat")): scan_leaks(full, full.lower().endswith((".asi", ".dll")))
         elif src.get("type") == "external":
             for k in ("page", "file_name", "sha256"):
                 if not src.get(k): err(f"{i}: external source.{k} missing")

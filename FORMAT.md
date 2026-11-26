@@ -12,11 +12,12 @@ Hosting:
 
 1. **Never ship game files.** Ship only files the mod adds or changes. A changed game file, such as a patched `handling.dat`, ships only when it is the mod's own work. If a mod needs a whole replaced game archive, ship a patch step instead, or don't ship it.
 2. **Credit every author.** `author`, `credit` and `license` are required.
-3. **Third-party mods whose license does not allow re-upload are never bundled.** They use `source.type = "external"`:
-   - VEXA sends the user to the author's own download page.
-   - The user downloads the file there.
-   - VEXA checks it against `sha256` and installs it using the manifest's file map.
-   - When in doubt, treat a mod as external. Bundle only mods we made, or mods whose license clearly allows redistribution. Name the license in `license`.
+3. **Bundle every mod, third-party ones too, and credit their authors in full.** VEXA is a free, easier way to get free mods: nobody is sent to another site to download.
+   - `credit` names the author and where they share their work (their Discord, GitHub, site). `homepage` links there, and `notes` tells people to support the author there.
+   - Keep the author's own readme and license files: ship them next to the mod's files, renamed so they don't clash (e.g. `scripts/Cockpit-README.txt`).
+   - Open-source mods (MIT, GPL…) ship with their full license text. For GPL, `homepage` points to the source code.
+   - If an author asks for their mod to be taken down, remove it at once.
+   - `source.type = "external"` still works in VEXA (it opens a page and picks up the download) but is not used.
 4. **No personal data.** No user names, no `C:\Users\...` paths, no emails, nothing in zips or JSON. `tools/check.py` scans for this.
 5. **Paths:**
    - Paths are relative to the game root, with forward slashes.
@@ -39,6 +40,8 @@ VEXA-mods/
   tools/pack.py               builds dist/<game>-<mod>-<version>.zip and fills in sha256/size
   tools/check.py              validates catalogs, scans for leaks, dry-runs install on a copy
 ```
+
+Big third-party mods (FusionFix, Cockpit, NosRefill) keep their `files/` folder out of git (see `.gitignore`): their release zip is the only public copy. To rebuild one, unpack the author's archive into `<game>/mods/<id>/files/` first.
 
 `tools/pack.py <game>` zips each bundled mod's `files/` folder. In the zip, the files sit under `files/`. The script then writes `source.url`, `sha256` and `size` back into `catalog.json`. Run it, then `tools/check.py <game>`.
 
@@ -205,5 +208,5 @@ VEXA Data\Mods\cache\…                        downloaded zips (removed after i
 1. `python tools/pack.py <game>` has run, and the catalog has url/sha256/size for every bundled mod.
 2. `python tools/check.py <game>` passes: schema, ids, paths, requires/conflicts, no leaks, no game files.
 3. `python tools/check.py <game> --test "<copy of the game>"` passes: it installs and uninstalls every mod and the full pack on the copy, then compares the folder with the original.
-4. Every third-party mod has a license that allows bundling, or is `external`.
+4. Every third-party mod is credited in full (author, where they share it) and ships with its own readme/license files.
 5. Write `<game>/TESTED.md`: game version tested, which mods, pack tested in game (yes/no), known issues.
