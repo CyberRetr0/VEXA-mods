@@ -1522,6 +1522,288 @@
         "sha256": "e687161725b79c66af9ff146f9fa73fb45c408f2c963291b2135254ee18f9919",
         "size": 345003148
       }
+    },
+    {
+      "id": "warcaco",
+      "name": "Warcaco Graphics Mod",
+      "version": "1.1",
+      "description": "Retextures Liberty City: sharper roads, buildings and Brooklyn map textures, plus vehicle and player textures. IV map only.",
+      "author": "Warcaco",
+      "credit": "Made by Warcaco. His readme ships as Warcaco-README.txt.",
+      "license": "freeware, no license stated",
+      "category": "Graphics",
+      "game_versions": [
+        "1.2.0.59"
+      ],
+      "requires": [
+        "fusionfix"
+      ],
+      "order": 63,
+      "files": [
+        {
+          "to": "Warcaco-README.txt",
+          "sha256": "1b0358466af2067061ecddcd5cac9c4c16deee4ac2c8260f1b99ef0765450594"
+        },
+        {
+          "to": "update/pc/data/cdimages/gtxd.img",
+          "sha256": "91f3f9fdca5e3b903f35707316fa5ca9ce38f130c19f9bf7e37749ece3c1b8a6"
+        },
+        {
+          "to": "update/pc/data/maps/east/brook_n2.img",
+          "sha256": "88a89655dca6c32809e6abd54b8f8be30c8f027c2626aa30d0deae002303d6ff"
+        },
+        {
+          "to": "update/pc/data/maps/east/brook_s.img",
+          "sha256": "e52088be43b8d69ca6cd3f51a726ecbba8034cc3f8f6b0808e81c69e9b2317d7"
+        },
+        {
+          "to": "update/pc/data/maps/east/brook_s2.img",
+          "sha256": "99ec51a94137056f476106b719bccd220f3a7041fe2ea26be0f5cc8031ff36a6"
+        },
+        {
+          "to": "update/pc/data/maps/east/brook_s3.img",
+          "sha256": "ddede77586165e813b5e285264f596de3e71194bb61883aebafd2b8e5f55d125"
+        },
+        {
+          "to": "update/pc/models/cdimages/playerped.rpf",
+          "sha256": "c81df8cbe5085ccfb96bf6a6a993f14cc43f1c2c8679d9a2072018b7143913ad"
+        },
+        {
+          "to": "update/pc/models/cdimages/vehicles.img",
+          "sha256": "f0e45cb988c309f7c4cbb92c9ee426c532788c47fe77f5cd1f9d0578030aafe9"
+        }
+      ],
+      "notes": "Needs FusionFix (its update folder loads this mod). Its brook_n.img and weapons.img are left out because they are the same as the game's own files. The readme's ENB is not included.",
+      "source": {
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/gta4-warcaco-1.1/gta4-warcaco-1.1.zip",
+        "sha256": "49aee79d93b1ef705df096612540e3abaee2e01ee52529b3a3582cd4636e4df7",
+        "size": 836083939
+      }
+    },
+    {
+      "id": "map-fixes",
+      "name": "Map placement fixes",
+      "version": "1.0.0",
+      "description": "Fixed map placement and item definition files for IV, TLAD and TBoGT (Brooklyn, Bronx, Queens, Manhattan, Jersey, interiors), plus traffic scenarios and street events.",
+      "author": "unknown",
+      "credit": "Author unknown: these files were in our build without their original archive. If you made them, ask and we credit you or take them down.",
+      "license": "unknown, takedown on request",
+      "category": "Fixes",
+      "game_versions": [
+        "1.2.0.59"
+      ],
+      "requires": [
+        "fusionfix"
+      ],
+      "order": 64,
+      "files": [
+        {
+          "to": "update/TBoGT/pc/data/maps/east/bronx_e2.wpl",
+          "sha256": "ab416664662648039a0ed0d463bf16f82eb695541188168eb6a79b8d5dc0a01f"
+        },
+        {
+          "to": "update/TBoGT/pc/data/maps/east/brook_s2.wpl",
+          "sha256": "714a9c4c88dfbbb781bc643bcb101e06dc6a746565a565dff1bf5450b1080f67"
+        },
+        {
+          "to": "update/TBoGT/pc/data/maps/east/queens_m.wpl",
+          "sha256": "7604b15c086233cf3a88b4a664194fb196912b8ff9c6d19801da1733f7ebdfca"
+        },
+        {
+          "to": "update/TBoGT/pc/data/maps/east/queens_w2.wpl",
+          "sha256": "47050616e8e8c883c72fe2aa727b860695438a47cd4eae8bf8684da99a806628"
+        },
+        {
+          "to": "update/TBoGT/pc/data/maps/interiors/e2_int_3.ide",
+          "sha256": "834a44113f916b7ceb94209e69a26c470ccea1a16fdc46a18b1dbea92e9339b1"
+        },
+        {
+          "to": "update/TBoGT/pc/data/maps/interiors/e2_int_7.ide",
+          "sha256": "e0b7aee3a5f4edb46f2c2d02f41a42d0aabab98a74f1f38d93f507369cd1afd7"
+        },
+        {
+          "to": "update/TBoGT/pc/data/maps/manhat/manhat06.wpl",
+          "sha256": "71e02d740110c975690353df3c44d5f86c8e6186799b88f63bdf90b7e9c8d6c3"
+        },
+        {
+          "to": "update/TBoGT/pc/data/maps/manhat/manhat08.wpl",
+          "sha256": "24337f10b4d74b26215cb055da4b7bb67a8a635366566acb7d7a7e3bd30ee7ac"
+        },
+        {
+          "to": "update/TBoGT/pc/data/maps/manhat/manhat12.wpl",
+          "sha256": "2fe59fa1337aa331cd1c59983a51a486cb9326525b2703a7838db4650ff21a36"
+        },
+        {
+          "to": "update/TLAD/pc/data/maps/east/bronx_e2.ide",
+          "sha256": "e1b9a4d376dd90e24f46c4643c27ed548f1be3d360076e9316be66bb5920f2f6"
+        },
+        {
+          "to": "update/TLAD/pc/data/maps/east/bronx_e2.wpl",
+          "sha256": "bcb547a8323cf19f3aa5c82045745c580150b148e96c8e7bcdaa44b3ba2792f6"
+        },
+        {
+          "to": "update/TLAD/pc/data/maps/east/queens_w2.ide",
+          "sha256": "67d6e311242fe2bb8d80d75a196f15a6534d24f66607f1b8b58709c8b8488b6f"
+        },
+        {
+          "to": "update/TLAD/pc/data/maps/east/queens_w2.wpl",
+          "sha256": "0c192341b21887ab6e26429a4127c8a9b9f925e45da45518008d90650416a49d"
+        },
+        {
+          "to": "update/TLAD/pc/data/maps/manhat/manhat06.wpl",
+          "sha256": "4f83cfbdb7fcea13f638b0db2674d48ce4c745033435dac9eaec0e4c84356b04"
+        },
+        {
+          "to": "update/TLAD/pc/data/maps/manhat/manhat08.wpl",
+          "sha256": "6b948c1ddfd3c41ace48a6f969ae11d53b3794d0b0ffd96f49605883db05ab1d"
+        },
+        {
+          "to": "update/TLAD/pc/data/maps/manhat/manhat12.wpl",
+          "sha256": "4e5906fdd7b1e3fc2bd4647a811e236b83f9ea988393e908346c6634e31e387a"
+        },
+        {
+          "to": "update/common/data/ShockingEvents.dat",
+          "sha256": "c45505451f9bc1684530d826dc62286d8d7df8a6971c22f1b507507ee71de66f"
+        },
+        {
+          "to": "update/common/data/maps/scenarios.ipl",
+          "sha256": "4f4f918346642e45a9bab605dc88deb99ba8efb55642c9fc286b4b9eee6f9923"
+        },
+        {
+          "to": "update/pc/data/maps/east/bronx_e2.ide",
+          "sha256": "9376b9aea2b542db8058d156f435baf37343d0f463da8f2b5a56fc1764767ecc"
+        },
+        {
+          "to": "update/pc/data/maps/east/bronx_e2.wpl",
+          "sha256": "b004b37db4aaf81bb08b87e2ae9f3ab9110d9b2ff86a80bfea1318fb5628134b"
+        },
+        {
+          "to": "update/pc/data/maps/east/brook_n.ide",
+          "sha256": "f3522f81de1f47882620d5a066b6fba2836209eb78509aa239955dc8eea7049a"
+        },
+        {
+          "to": "update/pc/data/maps/east/brook_s2.wpl",
+          "sha256": "e69260812e86573564107920bf91d1645ffb9b3721785af55cc3ba48f96f0b65"
+        },
+        {
+          "to": "update/pc/data/maps/east/brook_s3.ide",
+          "sha256": "68050f7a9a7dc7818fb37e901a7ecae3d27616482f92c57bd4b65e0d77133a78"
+        },
+        {
+          "to": "update/pc/data/maps/east/brook_s3.wpl",
+          "sha256": "f4a88b06de28d794ab5cddeff7d27ff67a395a751217d5954b2377c88727d584"
+        },
+        {
+          "to": "update/pc/data/maps/east/queens_e.ide",
+          "sha256": "c3fe576601b53a627c592bcb25a8d203dc7d683c9444d762b06b49020885133a"
+        },
+        {
+          "to": "update/pc/data/maps/east/queens_w.wpl",
+          "sha256": "370b6dd69ccf5e553e6d66c6f8ff65c78cc9dda1f7ca5e0fa3f1cdb153b8e3ba"
+        },
+        {
+          "to": "update/pc/data/maps/east/queens_w2.ide",
+          "sha256": "d5ac21efc3be16f4bce9b26c38fddd3b041f8349f1ad76da2a91ebc2f13ec392"
+        },
+        {
+          "to": "update/pc/data/maps/east/queens_w2.wpl",
+          "sha256": "c1b03a2dc625fec928c02c6f489c6c01fc925355105d7cf97cdd8886eee06166"
+        },
+        {
+          "to": "update/pc/data/maps/interiors/generic/bars_1.ide",
+          "sha256": "7f6b3a2e763183d2480ce1f5dc43f407694e423d801b6ac7ce81813024a2014a"
+        },
+        {
+          "to": "update/pc/data/maps/interiors/generic/brownstones.ide",
+          "sha256": "3a17fc9a0b0654f86ca71799841cc38baa5cecf4d3517bf9df5b37c74ddbd4aa"
+        },
+        {
+          "to": "update/pc/data/maps/interiors/generic/indust_1.ide",
+          "sha256": "d2664977a431949f2794ad231ed86bb2e5661c12cd448084651ad3606f1baa30"
+        },
+        {
+          "to": "update/pc/data/maps/interiors/mission/level_1.ide",
+          "sha256": "dadfc4d12a6ba1444d5dc8f7d093ebebafea334c760349957482f1b024286b28"
+        },
+        {
+          "to": "update/pc/data/maps/jersey/nj_04e.ide",
+          "sha256": "ae70e9a6be67ff10ee274f2fc71e8f79b874f85106aba15f2d2cee06a088745c"
+        },
+        {
+          "to": "update/pc/data/maps/manhat/manhat04.ide",
+          "sha256": "a023587e1eff9f55e07d2a32c7c8a54b2f48cf1f440fc08a5fe8ac78912e4205"
+        },
+        {
+          "to": "update/pc/data/maps/manhat/manhat05.ide",
+          "sha256": "3a2490d2d81756c46970763af539426b6606231f4715dde0b94fd99731a7f1ca"
+        },
+        {
+          "to": "update/pc/data/maps/manhat/manhat06.wpl",
+          "sha256": "164e4b5f796949c1504765e243eedb6b640acaf2cf58bc1caf4768e6f43d7580"
+        },
+        {
+          "to": "update/pc/data/maps/manhat/manhat08.wpl",
+          "sha256": "c6af17584b2a7dbfd56167f4cfd9e55134f787149c2c8b98a2331b425fe73b9b"
+        },
+        {
+          "to": "update/pc/data/maps/manhat/manhat12.wpl",
+          "sha256": "779f27ab12c9e107c0ad738fcb04aadf6ef1a73f3d05c8118d3dcd3806627cc8"
+        },
+        {
+          "to": "update/pc/data/maps/props/roadside/fences.ide",
+          "sha256": "e3e36a46a7bcc4b9adce5271bdb1e6509c0ebcbbfe062ff980e8b4b9599ab7eb"
+        }
+      ],
+      "notes": "Needs FusionFix (its update folder loads this mod). Author unknown: these files were in our build without their original archive. If you made them, ask and we credit you or take them down.",
+      "source": {
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/gta4-map-fixes-1.0.0/gta4-map-fixes-1.0.0.zip",
+        "sha256": "eb7d05a57402616ec7124c57fb9536b2d595c447dea8a3d5cba142d70cae3271",
+        "size": 912413
+      }
+    },
+    {
+      "id": "misc-fixes",
+      "name": "Sky, binocular and episode player fixes",
+      "version": "1.0.0",
+      "description": "Higher quality sky dome and binocular textures, and updated player models for TLAD and TBoGT.",
+      "author": "unknown",
+      "credit": "Author unknown: these files were in our build without their original archive. If you made them, ask and we credit you or take them down.",
+      "license": "unknown, takedown on request",
+      "category": "Graphics",
+      "game_versions": [
+        "1.2.0.59"
+      ],
+      "requires": [
+        "fusionfix"
+      ],
+      "order": 65,
+      "files": [
+        {
+          "to": "update/TBoGT/pc/models/cdimages/playerped.rpf",
+          "sha256": "7a5e942d52b2822fbe8688c0e5efc470215b6aa936e1bef492ffa7a8cf012855"
+        },
+        {
+          "to": "update/TLAD/pc/models/cdimages/playerped.rpf",
+          "sha256": "38108bae9916b8dc5aabd0d60ebd07055c8998257d0da68e2fe5527e47f480e5"
+        },
+        {
+          "to": "update/pc/textures/binoculars.wtd",
+          "sha256": "48a88bd20070587ea9a4578ee097b720ef20bd55f22c6c66f03c4e5764727e00"
+        },
+        {
+          "to": "update/pc/textures/skydome.wtd",
+          "sha256": "157a7ef629f6bc3d650e588ac332b2c69b1426bd320227dfdd7f14118906f9b2"
+        }
+      ],
+      "notes": "Needs FusionFix (its update folder loads this mod). Author unknown: these files were in our build without their original archive. If you made them, ask and we credit you or take them down.",
+      "source": {
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/gta4-misc-fixes-1.0.0/gta4-misc-fixes-1.0.0.zip",
+        "sha256": "51e6c47f030f0ab5fbb0c224aed8f9a91684a888646a7f642bc0f8088ce7dec1",
+        "size": 11319978
+      }
     }
   ],
   "packs": [
@@ -1541,6 +1823,9 @@
         "ash-hires-vehicles",
         "ash-hires-misc",
         "various-fixes",
+        "warcaco",
+        "map-fixes",
+        "misc-fixes",
         "addon-cars",
         "realcars"
       ]
