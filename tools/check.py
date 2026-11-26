@@ -41,6 +41,9 @@ def scan_leaks(path, binary=False):
     # third-party binaries carry their own authors' contacts: only the path pattern and the packer's name count there
     for rx in LEAKS[:1] if binary else LEAKS:
         m = rx.search(data)
+        # a build path inside a third-party binary (its author's PDB path) is not the packer's data
+        if m and binary and b".pdb" in data[m.start():m.start() + 300].lower():
+            m = None
         if m:
             err(f"possible personal data in {path}: {m.group(0)[:60]!r}")
     low = data.lower()

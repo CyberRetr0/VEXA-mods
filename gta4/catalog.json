@@ -752,17 +752,797 @@
         }
       ],
       "notes": "Fast cars are really fast now (Infernus = Murcielago, Adder = Veyron). Uninstall puts the stock handling back."
+    },
+    {
+      "id": "scripthook",
+      "name": "C++ Script Hook",
+      "version": "0.5.1",
+      "description": "Aru's GTA IV C++ Script Hook. Lets script plugins such as Liberty's Legacy, IVDrive and .NET Script Hook run.",
+      "author": "Aru",
+      "credit": "Made by Aru, shared on GTAForums (C++ Script Hook topic).",
+      "license": "freeware, no license stated",
+      "homepage": "https://gtaforums.com/topic/390582-c-script-hook/",
+      "category": "Fixes",
+      "game_versions": [
+        "1.2.0.59"
+      ],
+      "requires": [
+        "fusionfix"
+      ],
+      "order": 15,
+      "files": [
+        {
+          "to": "ScriptHook.dll",
+          "sha256": "2b10866a374b52f8550f7d0e416b3550f9b58f9dc839f62c938197fe9f56fa8e"
+        }
+      ],
+      "notes": "On the Complete Edition it also needs the Complete Edition hook fix (install that too). Support Aru on GTAForums.",
+      "source": {
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/gta4-scripthook-0.5.1/gta4-scripthook-0.5.1.zip",
+        "sha256": "6755681e3295a501d241994d0045fd3015b8f89b268c0c65d876475e945b98c5",
+        "size": 172029
+      }
+    },
+    {
+      "id": "complete-edition-hook",
+      "name": "Complete Edition hook fix",
+      "version": "0.4",
+      "description": "Runtime fix that makes Aru's C++ Script Hook work on GTA IV The Complete Edition (1.2.0.x).",
+      "author": "LMS",
+      "credit": "Made by LMS, shared on LCPDFR.com as \"Compatibility Patch for GTA IV: Complete Edition\".",
+      "license": "freeware, no license stated",
+      "homepage": "https://www.lcpdfr.com/downloads/gta4mods/g17media/26726-hook-fixes-for-complete-edition/",
+      "category": "Fixes",
+      "game_versions": [
+        "1.2.0.59"
+      ],
+      "requires": [
+        "fusionfix",
+        "scripthook"
+      ],
+      "order": 16,
+      "files": [
+        {
+          "to": "aCompleteEditionHook.asi",
+          "sha256": "d2d2a2f1d6beaf06dad5999085aa59fbe8f7380ef73f27f1553386a84f9430da"
+        }
+      ],
+      "notes": "The C++ Script Hook is still needed. Support LMS on LCPDFR.com.",
+      "source": {
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/gta4-complete-edition-hook-0.4/gta4-complete-edition-hook-0.4.zip",
+        "sha256": "b81161b9510348dbd46b293709fb71897367cd5acaf9efbe62a78bbf1a08a3bb",
+        "size": 10111
+      }
+    },
+    {
+      "id": "scripthookdotnet",
+      "name": ".NET Script Hook",
+      "version": "1.7.1.7b",
+      "description": "HazardX's .NET Script Hook: runs .NET (C#/VB) scripts from the scripts folder. Includes the developer samples.",
+      "author": "HazardX",
+      "credit": "Made by HazardX (Hazard), based on Aru's C++ Script Hook. Readme: ScriptHookDotNet.readme.txt.",
+      "license": "freeware, no license stated",
+      "homepage": "https://gtaforums.com/topic/390582-c-script-hook/",
+      "category": "Fixes",
+      "game_versions": [
+        "1.2.0.59"
+      ],
+      "requires": [
+        "complete-edition-hook"
+      ],
+      "order": 17,
+      "files": [
+        {
+          "to": "ScriptHookDotNet.asi",
+          "sha256": "e4115196f4b1cd5dfc259ffcf8b970db0491093efd73968f3d6368911ceb5fbe"
+        },
+        {
+          "to": "ScriptHookDotNet.readme.txt",
+          "sha256": "68f47bdba19ddbc6ebed942091127f1f74129c7cf719c39c3ffe0b9e4cca4947"
+        },
+        {
+          "to": "scripts/_PUT .NET SCRIPTS HERE",
+          "sha256": "f370a88b124e936a864159e29e6d069225a8398cfacd3a2c50eb89fe8b20f998"
+        },
+        {
+          "to": "scripts/for Developers/PlainScripts/InvincibilityScript.cs",
+          "sha256": "8c69fb7baac9fe6e4b2b55d02fbefefa45fd29fe2ac4a02857fdf9d10ddf4114"
+        },
+        {
+          "to": "scripts/for Developers/PlainScripts/InvincibilityScript.vb",
+          "sha256": "08deffbedff32264600023d8d49815ac92949df4287772b31bbd4c22af39fa2a"
+        },
+        {
+          "to": "scripts/for Developers/PlainScripts/PositionScript.cs",
+          "sha256": "44af410126a935aa9273f2dd3aa2a6b3564896350f34d890e542d5bac79b4967"
+        },
+        {
+          "to": "scripts/for Developers/PlainScripts/PositionScript.vb",
+          "sha256": "dd7a86b86bca6ed3771bef03d9cb4036f60ca82c77461921f12b9256e6f5a876"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptCS/Properties/AssemblyInfo.cs",
+          "sha256": "55866367b09b571d29b816a2d839a89911e19bc9349bb820470c12148fce5d89"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptCS/Resources/rpm_gauge.png",
+          "sha256": "138656901a720034d361d4e247a381a9a033a60aebe710a55e863f2d19b9f383"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptCS/Resources/rpm_needle.png",
+          "sha256": "3d250c3934b85fe5adeb83fa10aeb0899407d0fd1e85747b472d52e89d74e3a2"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptCS/Scripts/AnyTaxiScript.cs",
+          "sha256": "7632acfd82bd973b4fd8bf87c88fcd76283d44c170ed00ff78b6168539e4a5fc"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptCS/Scripts/BodyguardScript.cs",
+          "sha256": "4a1aeb8599e11806fc907581138efd8e7c845509e8e320862b1fc29f5da1bcdf"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptCS/Scripts/ConfigurableTeleportScript.cs",
+          "sha256": "ae70910e6e3f4263340dff3d79abcb4e385294dec86202fb0653748841b70c42"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptCS/Scripts/ScriptCommunicationExample.cs",
+          "sha256": "2d7af6a929e23a58db1d61fd6e9dc9b25bf8a20cf0fc49a2e3257b035429260c"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptCS/Scripts/TestScripts.cs",
+          "sha256": "06e3f6830514ca9126825a5401eb41efbc987d8ac2350a57094a698d269c463b"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptCS/Scripts/TextureDrawingExample.cs",
+          "sha256": "97545b6c4ede1dce73cd46ed5c5c6890f138173a11351167565a19a7f115c394"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptCS/Scripts/WindowExample.cs",
+          "sha256": "09989ade9b6f788d43b4b964be6c61619d75dcdbdc8cae1f0eb127c39b802857"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptCS/TestScriptCS.csproj",
+          "sha256": "2eba407566b7aac4c79dd2ca22b0ad431414593f41faea18e76736ea7e1e9193"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptCS/TestScriptCS.sln",
+          "sha256": "65155862c119290241461aab8b8a099fd250fa42b7ec4e6fe9ba73d0e36dd2ae"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptCS/bin/_postbuild.bat",
+          "sha256": "09c94423f25e3cf4d3f41a5cd62353457b821e2f6b4a64e4bca7674e1db8e5a1"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptVB/My Project/Application.Designer.vb",
+          "sha256": "d9cc3f31a36bb7c324ae656a815f6a9b3a99294ab0173a00534024ddf9d328dc"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptVB/My Project/Application.myapp",
+          "sha256": "76cc1f6d4aadf6efbc2c62c21ed4cb987d55b7036d4380851aada1e05d48dee8"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptVB/My Project/AssemblyInfo.vb",
+          "sha256": "405e1f0526fb30e2de51e522a8158fc0b3ad77dfe2a2febbc217a79445b117bd"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptVB/My Project/Resources.Designer.vb",
+          "sha256": "770f2f75ea42fea3f0f2f456ed0dc7522bcecaba9defaa446f88a908daa47988"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptVB/My Project/Resources.resx",
+          "sha256": "66b5ebd1b0fc73f041ba669ce2184f6f471d5e3524efa34ca31233e9f5395262"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptVB/My Project/Settings.Designer.vb",
+          "sha256": "58d4a65e6746ddb164cb6c7fe8bb1a3bc513f4614d682536f42e1e38251b7f5c"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptVB/My Project/Settings.settings",
+          "sha256": "aee1c3cda12a474a7a8ead292418eb734cde3c4a74a4977e0bb0ed160613a1eb"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptVB/Resources/rpm_gauge.png",
+          "sha256": "138656901a720034d361d4e247a381a9a033a60aebe710a55e863f2d19b9f383"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptVB/Resources/rpm_needle.png",
+          "sha256": "3d250c3934b85fe5adeb83fa10aeb0899407d0fd1e85747b472d52e89d74e3a2"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptVB/Scripts/AnyTaxiScript.vb",
+          "sha256": "42ac172a5e011b6bef12a0cb34fc14a09d44abfb03c57a1a4739cb1fd4a8e2ad"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptVB/Scripts/BodyguardScript.vb",
+          "sha256": "29d342d733516a64988f13bbcddd7b03cecc11bf3b7603e1bf19945aa4eeaca0"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptVB/Scripts/ConfigurableTeleportScript.vb",
+          "sha256": "57e35198a5a40d5da26d6ef6e6910e73556563d524ee88b1ed91422f69cc64ba"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptVB/Scripts/ScriptCommunicationExample.vb",
+          "sha256": "ab282a0bc2be26869599affdc79a6bf48f79071781b6e3137a3fcc29ab25375f"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptVB/Scripts/TestScripts.vb",
+          "sha256": "5a27c5d3ff4107b26df7ffa7f040ed900c2ff0636e3f0b914e9751ab3f1c2d63"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptVB/Scripts/TextureDrawingExample.vb",
+          "sha256": "0cb378e49f2a7cd6c2739752aa4219779955aae9b6d67ea4f6846e7e2b4c71c7"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptVB/Scripts/WindowExample.vb",
+          "sha256": "b83ad929ccc87c379f8fe0bde029dd5e107508eb504787d5bdf88bf10d96b8e6"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptVB/TestScriptVB.sln",
+          "sha256": "ed60d2ba04479d8d36d8e8f312e6f1243defd7dd53eb451d5a8c95a54e132df1"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptVB/TestScriptVB.vbproj",
+          "sha256": "5e5980bef77ef12dc0a9760d7faf38995baa04ed24b3e08adf94ef50a2c4c27c"
+        },
+        {
+          "to": "scripts/for Developers/TestScriptVB/bin/_postbuild.bat",
+          "sha256": "f05567944f06938665c53008ac4afe27c83a16c2956ce1aeba87d37c18e6e299"
+        },
+        {
+          "to": "scripts/for Developers/bin/ScriptHookDotNet.dll",
+          "sha256": "e4115196f4b1cd5dfc259ffcf8b970db0491093efd73968f3d6368911ceb5fbe"
+        },
+        {
+          "to": "scripts/for Developers/bin/ScriptHookDotNet.xml",
+          "sha256": "4f7be1a486389137e06d7cec74ebf8300a5f1e1623be98a1c2af43f3e841c241"
+        }
+      ],
+      "notes": "In our build .NET scripts do not run while FusionFix uses DXVK (Vulkan). Put .NET scripts in the scripts folder.",
+      "source": {
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/gta4-scripthookdotnet-1.7.1.7b/gta4-scripthookdotnet-1.7.1.7b.zip",
+        "sha256": "d3769ac6e1ad41e4ba1d9580288dab58e89121d9bb9544c213c6d7634a551cb0",
+        "size": 542170
+      }
+    },
+    {
+      "id": "libertys-legacy",
+      "name": "Liberty's Legacy trainer",
+      "version": "2026-03-04",
+      "description": "Big in-game trainer: player, vehicles (spawn any car, add-on cars too), weapons, world, time, weather, cameras, outfits. Opens with F11.",
+      "author": "Konstantinos Tourtsakis (const96b)",
+      "credit": "Made by Konstantinos Tourtsakis (const96b). Shared on GTAForums, Nexus Mods (gta4/mods/100) and Patreon; links at linktr.ee/const96b.",
+      "license": "freeware, no license stated",
+      "homepage": "https://gtaforums.com/topic/973091-gta-iv-12043-libertys-legacy-trainer/",
+      "category": "Gameplay",
+      "game_versions": [
+        "1.2.0.59"
+      ],
+      "requires": [
+        "complete-edition-hook"
+      ],
+      "order": 50,
+      "files": [
+        {
+          "to": "Liberty's Legacy.asi",
+          "sha256": "d6653b5d5af031670b15ee4d61967ac215604ed4d0bd13db331b599c5d328733"
+        },
+        {
+          "to": "Liberty's Legacy/Cameras/Statue of Liberty.ini",
+          "sha256": "bf7f3e9136617183ea11415646c624914686ebb0a806a74f8fdea697b84c26db"
+        },
+        {
+          "to": "Liberty's Legacy/Hotkeys.ini",
+          "sha256": "84c18b7f167d99a4f5e8a18ec0e603f2e28c53af2bf1b177c6a080647bface59"
+        },
+        {
+          "to": "Liberty's Legacy/Liberty's Legacy.ini",
+          "sha256": "c71d4c6e6d685859146a9e50f03ba620b240ccb3566bbf5586d3c834f874a749"
+        },
+        {
+          "to": "Liberty's Legacy/Lists/Read Me.txt",
+          "sha256": "50436b102b4329b58f78a59917e4a7cfffc6b91971b0657e6d79fa62bf924c46"
+        },
+        {
+          "to": "Liberty's Legacy/Lists/addon_ped_models.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "to": "Liberty's Legacy/Lists/addon_vehicle_models.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "to": "Liberty's Legacy/Outfits/Black Suit(Niko).ini",
+          "sha256": "cf55548c3f31db16b80d5345b058190c727bd4fd3ecc564e9f8c197e43299665"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/AB's Native Trainer.ini",
+          "sha256": "e18367ba455af8c686d5f82b2562a78abb6656bf8133e5911d7cfc7a54eb15f7"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/Black & White.ini",
+          "sha256": "130c87f320ad25679cd4b73826c89396be737701bf779958ba1e3730590cfc9e"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/Blue.ini",
+          "sha256": "786c38969709e9a354b1543f2535c9a22574fd2306c33fec0be98b69ab0ae530"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/Brown.ini",
+          "sha256": "47cc92fe4b363377b41bc683cf7dedc834e51dd3bf7c3118e1cfe1e13567090d"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/Cyan.ini",
+          "sha256": "ecd654404ed1f7d253982b398f2e859153e9bfe87f0c574cd4832205bb34be0f"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/GitHub.ini",
+          "sha256": "9a1c46336587dae7e06ef486a12c5398a668d2060dc408fd566603c00a2dc980"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/Grand Theft Auto IV (Default).ini",
+          "sha256": "2d8e1d73414052a5350b25ebfc6b8a5e12d01bac7026bf0823847405de3f2857"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/Green Goblin.ini",
+          "sha256": "e2b1d834d701428c15e326cfad8a344e1acf431ed1bb23246adb2360d7283ff7"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/LCPD Theme.ini",
+          "sha256": "11aea620e0b97a151e3022e6544259bbd4e9e25fbcb74e652e5ec94dd2340589"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/Lexicon.ini",
+          "sha256": "2bae17be5fb268a1f370ee35f1976f29ac7c70d01d57d5983a39df11b98cf81e"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/Lime.ini",
+          "sha256": "21cdb34843fb11da7221a2bc941b0fcb93cc5ce2a51ffcf274b666a59c7ad12f"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/Marvel's Spider-Man.ini",
+          "sha256": "3f615bf737bca7c6c707c089fae00841d5e6b6353503d7d57cf059a01d6bd766"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/Menyoo.ini",
+          "sha256": "ef79bc1079b033e0c0d639c7d6eb1564a1d3ae32192f306dd4c0690966beec91"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/No Background.ini",
+          "sha256": "d38a73b2d4e290628ba0767aedf0e31eec0439bc3b75c57e983eb2ba8306e7df"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/Orange.ini",
+          "sha256": "f1713aa62c3889ba317019510998ce9561d9ad4765545d76f29170797d75b431"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/Pink.ini",
+          "sha256": "61455b300f09247ad667f721bd9c966e2fa52acece6917f152a8d5d9985b8254"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/Purge.ini",
+          "sha256": "56d5bbd02500ea7c0f7b652e418ea51eae2910a3e322d97e5628dc511801d83d"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/Purple.ini",
+          "sha256": "3cd5efd0670d7547751ff6884165324466224fb2140c4c50dc7716ffe37bde98"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/Red.ini",
+          "sha256": "845a4295b3b31a3fdae09ddc7c02b15fd98aa49ed3a1fd8270e8d38ff1383421"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/Serendipity.ini",
+          "sha256": "ff35260a59e149fcab5f01801b284fd0c158395b464d66ad12bc47efe35f7b37"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/Spider-Man.ini",
+          "sha256": "05985e1cd5535c38523d465d93de6fc72036ebf855d1c255e04194e9941b9a3b"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/The Ballad of Gay Tony.ini",
+          "sha256": "77874944f3a6550a20500ef2f789700011c6bfe422adb459070d361b6c0bf750"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/The Lost and Damned.ini",
+          "sha256": "70db484660bc2c36f2dc8174ce298441ca267ffab3dc28b67a1d2186f2319ec6"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/Twitter.ini",
+          "sha256": "098658cd748eca2dae4738323b3f1dd551123e10df458ecc3d63a66f0afb6e2d"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/Windows 10 Settings.ini",
+          "sha256": "60ab4c39a0bcbf7ef203d00bed0057f20dc71376fe1b2fb0d53d608fc7c02a45"
+        },
+        {
+          "to": "Liberty's Legacy/Themes/Yellow.ini",
+          "sha256": "75625dd5ec01d144b1b1062b01079f9bfc03853debaecc1d4bf25759e144a037"
+        },
+        {
+          "to": "Liberty's Legacy/updates_check.ini",
+          "sha256": "d5b0fbb03e252e512493ee78197f312568183efe6e3249d0c75dfac9752ef3df"
+        }
+      ],
+      "notes": "F11 opens the trainer (change it in Liberty's Legacy/Liberty's Legacy.ini). Support the author on Patreon or Nexus Mods.",
+      "source": {
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/gta4-libertys-legacy-2026-03-04/gta4-libertys-legacy-2026-03-04.zip",
+        "sha256": "5199c99c81df77ea9f3f8d358a17321c79cde46fb86bb7d63eb571cb688db315",
+        "size": 587438
+      }
+    },
+    {
+      "id": "ivdrive",
+      "name": "IVDrive downforce",
+      "version": "1.0.0",
+      "description": "Adds speed-based downforce to the player's car and bike (GTA IV handling has none), so fast cars stay planted at top speed.",
+      "author": "VEXA",
+      "credit": "Made by VEXA.",
+      "license": "MIT",
+      "category": "Gameplay",
+      "game_versions": [
+        "1.2.0.59"
+      ],
+      "requires": [
+        "complete-edition-hook"
+      ],
+      "order": 45,
+      "files": [
+        {
+          "to": "IVDrive.asi",
+          "sha256": "a22cf4930bc7e830453c35bfa9501b7ac42cd290e77d7a544d340a2233344060"
+        },
+        {
+          "to": "IVDrive.ini",
+          "sha256": "888d523815b957fed34ba7027d73d1005b5a338cb8518978c85fbcfad6976503"
+        }
+      ],
+      "notes": "Tune it in IVDrive.ini (Car, Bike, BikeBase). Writes IVDrive.log next to the exe. Best with Real car handling.",
+      "source": {
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/gta4-ivdrive-1.0.0/gta4-ivdrive-1.0.0.zip",
+        "sha256": "49739af92c355addfef6ba8f481caab70f32c9157ae4f6999760b0a30d781d73",
+        "size": 83182
+      }
+    },
+    {
+      "id": "ash-hires-vehicles",
+      "name": "Higher Resolution Vehicle Pack",
+      "version": "2.4",
+      "description": "Higher resolution textures for all vehicles, from Max Payne 3, GTA V and original sources, for IV, TLAD and TBoGT.",
+      "author": "Ash_735",
+      "credit": "Made by Ash_735, shared on Nexus Mods (gta4/mods/282) and the GTAForums workshop topic.",
+      "license": "freeware, no license stated",
+      "homepage": "https://www.nexusmods.com/gta4/mods/282",
+      "category": "Graphics",
+      "game_versions": [
+        "1.2.0.59"
+      ],
+      "requires": [
+        "fusionfix"
+      ],
+      "order": 60,
+      "files": [
+        {
+          "to": "update/Ash_HiRes_VehiclesPack/IV_Vehicle_Pack.img",
+          "sha256": "f25b4b299ae2c9060060070fdffd864a2bced3730f607240824d438b83400f52"
+        },
+        {
+          "to": "update/Ash_HiRes_VehiclesPack/TBOGT/IV_TBOGT_Vehicle_Pack.img",
+          "sha256": "5397b4cbc589bf58a18b5f760f26b7f01104fd0743bd365ea5413daef0c8455c"
+        },
+        {
+          "to": "update/Ash_HiRes_VehiclesPack/TLAD/IV_TLAD_Vehicle_Pack.img",
+          "sha256": "914b08ed494c90a2064c57f4346a05b9c0803d70f4e4d3fb26c1c71c7cd4e092"
+        }
+      ],
+      "notes": "Needs FusionFix (its update folder loads this mod). Support Ash_735 on Nexus Mods.",
+      "source": {
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/gta4-ash-hires-vehicles-2.4/gta4-ash-hires-vehicles-2.4.zip",
+        "sha256": "dd8b595638e4739b1d1e59017d19dad5faa3ee6cbffa795175d63e71ba1462df",
+        "size": 145719001
+      }
+    },
+    {
+      "id": "ash-hires-misc",
+      "name": "Higher Resolution Miscellaneous Pack",
+      "version": "3.1",
+      "description": "Higher resolution textures for minor props, signs, items and weapons, for IV, TLAD and TBoGT.",
+      "author": "Ash_735",
+      "credit": "Made by Ash_735, shared on Nexus Mods (gta4/mods/357) and the GTAForums workshop topic.",
+      "license": "freeware, no license stated",
+      "homepage": "https://www.nexusmods.com/gta4/mods/357",
+      "category": "Graphics",
+      "game_versions": [
+        "1.2.0.59"
+      ],
+      "requires": [
+        "fusionfix"
+      ],
+      "order": 61,
+      "files": [
+        {
+          "to": "update/Ash_HiRes_Misc/Ash_HiRes_Misc_IV.img",
+          "sha256": "75231bce6c51b61bb895652b58d6c29ea017268141b8c41def5198b41695e39f"
+        },
+        {
+          "to": "update/Ash_HiRes_Misc/TBOGT/Ash_HiRes_Misc_TBOGT.img",
+          "sha256": "499358261f1864ed22aeb47b34c66880e4aa15b625c5dfa8b87cac997566486b"
+        },
+        {
+          "to": "update/Ash_HiRes_Misc/TLAD/Ash_HiRes_Misc_TLAD.img",
+          "sha256": "26b4e80b4e99b6df841a887d5d1f40306361cde31100c78fdd56235a503d13f2"
+        },
+        {
+          "to": "update/Ash_HiRes_Misc/weapons_HQspec -deleteifyouhaveweaponmods.img",
+          "sha256": "6544c534b3a58d4cf70d979b3120e096d6885c8abc5ec6d9b2f22a9970ddd84b"
+        }
+      ],
+      "notes": "Needs FusionFix (its update folder loads this mod). The weapons_HQspec file should be deleted if you use other weapon mods. Support Ash_735 on Nexus Mods.",
+      "source": {
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/gta4-ash-hires-misc-3.1/gta4-ash-hires-misc-3.1.zip",
+        "sha256": "c08fdb09ea1633114834b8ac9044c447f777096cefaf590ba1d3d955ebc7c247",
+        "size": 331785314
+      }
+    },
+    {
+      "id": "various-fixes",
+      "name": "Various Fixes",
+      "version": "2.4",
+      "description": "A large collection of map fixes: broken map textures, missing and misplaced objects, for IV, TLAD and TBoGT.",
+      "author": "Attramet and others",
+      "credit": "Made by Attramet and other contributors, shared on GTAForums (Various Fixes topic).",
+      "license": "freeware, no license stated",
+      "homepage": "https://gtaforums.com/topic/975211-various-fixes/",
+      "category": "Fixes",
+      "game_versions": [
+        "1.2.0.59"
+      ],
+      "requires": [
+        "fusionfix"
+      ],
+      "order": 62,
+      "files": [
+        {
+          "to": "update/Various Fixes/CTWBillboards.img",
+          "sha256": "aac72af4e91960ebfb52411aa3d4a76c5d66e0be9ab2ddfa77c0aae8105c374e"
+        },
+        {
+          "to": "update/Various Fixes/IV/IVWPL.img",
+          "sha256": "bc762f14e6522f45132afd3c021d9d72008aed5cbade2b3d3519bd34e9c33574"
+        },
+        {
+          "to": "update/Various Fixes/RusFix.img",
+          "sha256": "984b1b982a6d05bee986d32570e7f7e318d7604f958d3b33308dd333be67b908"
+        },
+        {
+          "to": "update/Various Fixes/TBoGT/TBoGTWPL.img",
+          "sha256": "e4108fe24e74ef199b1460f48a4f6fded3d54695a93fde35add3b9883bb5d9fe"
+        },
+        {
+          "to": "update/Various Fixes/TBoGT/VariousFixesTBoGT.img",
+          "sha256": "3ae97c6fd729e6e8cdf1d28a2f6b95c2032ba056b499bd160771852e6ba84858"
+        },
+        {
+          "to": "update/Various Fixes/TLAD/TLADWPL.img",
+          "sha256": "e6d114835928ed5b26233c5c4452b44ba9cceada9c517ebfe7d0fc7e30e8f07a"
+        },
+        {
+          "to": "update/Various Fixes/TLAD/VariousFixesTLAD.img",
+          "sha256": "ad89fc287be56b904bc7a79c857b369305ede8274c149bd4e79ba4d42832bccd"
+        },
+        {
+          "to": "update/Various Fixes/VariousFixesIV.img",
+          "sha256": "0c78ae3da697619065683bce9f9c2874c31fd5ef53870ef5082741dc988bdcc1"
+        }
+      ],
+      "notes": "Needs FusionFix (its update folder loads this mod). Includes the CTWBillboards and RusFix images that were in the same folder. Changelog on the GTAForums topic.",
+      "source": {
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/gta4-various-fixes-2.4/gta4-various-fixes-2.4.zip",
+        "sha256": "8893be8d1a2c00153254f50f6c97f9dfedb8271368af33eddc997110f548af60",
+        "size": 1723159553
+      }
+    },
+    {
+      "id": "addon-cars",
+      "name": "Over 200 Add-On Vehicles in Traffic",
+      "version": "2.3.72",
+      "description": "Adds about 200 new cars that drive in traffic and park around the city, with their own handling and colours. Works in IV, TLAD and TBoGT.",
+      "author": "Feoby",
+      "credit": "Cars and pack by Feoby (Nexus Mods gta4/mods/702). TLAD/TBoGT support and the trainer car list made by VEXA.",
+      "license": "freeware, no license stated",
+      "homepage": "https://www.nexusmods.com/gta4/mods/702",
+      "category": "Cars",
+      "game_versions": [
+        "1.2.0.59"
+      ],
+      "requires": [
+        "fusionfix",
+        "ivlimitraiser"
+      ],
+      "order": 70,
+      "files": [
+        {
+          "to": "update/Liberty's Legacy/Lists/addon_vehicle_models.txt",
+          "sha256": "85e40852b53910eb506c926f57aab15ce169302b7eee6e31d32c276eeaacf339"
+        },
+        {
+          "to": "update/TBoGT/common/data/cargrp.dat",
+          "sha256": "2b92b1078145baff31f19c3a257404b67a4137d3100782623a0eee9d3be0fa69"
+        },
+        {
+          "to": "update/TBoGT/content.dat",
+          "sha256": "4481e9fceacdd6afecb229815d9f5da62683284341d91f11876c836696f92af2"
+        },
+        {
+          "to": "update/TLAD/common/data/cargrp.dat",
+          "sha256": "05f1e4279dccf3b30ee4d128082e077aca8e371f42ec28c4ace510b4ea66302d"
+        },
+        {
+          "to": "update/TLAD/content.dat",
+          "sha256": "5ac7d0fe4a637a266ce5144944814765bc0746130398ab6de9d133d640eadc91"
+        },
+        {
+          "to": "update/common/data/added_vehicles.ide",
+          "sha256": "28fd2257706a29b0ac945cfbc11f4e7caf0aea56eee406abc4b4c6a613677ad0"
+        },
+        {
+          "to": "update/common/data/added_vehicles_both.ide",
+          "sha256": "7e26d8d230bd4d383dd27f99e37adbe514f9b3d7bdbd8506245350ad98274f40"
+        },
+        {
+          "to": "update/common/data/added_vehicles_handling.dat",
+          "sha256": "98c0b4e2f35c26d1cfeb090f3652f7124ef9941cbb85967338b7d4bec14565e6"
+        },
+        {
+          "to": "update/common/data/added_vehicles_tbogt.ide",
+          "sha256": "1e5c95102e5b97233f3a7b7c241f9c2ac6f9e4d9067df6b8b1ede4f4800cbe04"
+        },
+        {
+          "to": "update/common/data/added_vehicles_tlad.ide",
+          "sha256": "0befae731f0198c7f231f1a584b09bf255b48c36ed32c7c75bf213f3f59f8fae"
+        },
+        {
+          "to": "update/common/data/carcols.dat",
+          "sha256": "3018095976ce0ea701071b47b1b3e52b3ed16399298b2950930fb197292f8a9b"
+        },
+        {
+          "to": "update/common/data/cargrp.dat",
+          "sha256": "c5c5d4e42655a0471c53a0d2b0318431ea92adb3e8c36efb90937f9624eef0d4"
+        },
+        {
+          "to": "update/common/data/default.dat",
+          "sha256": "fd053c2a6fb6a6773c0542dc76895446ddfc47cc77c7f6a33a0bb5ff950ed281"
+        },
+        {
+          "to": "update/common/data/gta.dat",
+          "sha256": "0ba6ec1992334151f541e25713d807869b9a9be3ac62d948a207ba45c065cdba"
+        },
+        {
+          "to": "update/common/data/images.txt",
+          "sha256": "f648e9b216994c143864c5f8dba171fbe0320cd1074a8a67402135f08fbd83a9"
+        },
+        {
+          "to": "update/common/data/vehOff.csv",
+          "sha256": "4c49398e9d0345fb5f3d57ea33019ec2929c73b3784c1a7409c691c295bfe4e7"
+        },
+        {
+          "to": "update/pc/models/cdimages/added_vehicles.img",
+          "sha256": "b0b1474b8364a94e99809cb956a458e198c63785780c23a345927ce8362c2d83"
+        }
+      ],
+      "notes": "Feoby's pack only supports IV; our fix splits the car lists so TLAD and TBoGT load too. Keep cargrp lines short or the game crashes at load. Support Feoby on Nexus Mods.",
+      "source": {
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/gta4-addon-cars-2.3.72/gta4-addon-cars-2.3.72.zip",
+        "sha256": "1435ba2b06b19671f7976a93078b0e8ba2d172a68eecbcdd83667c34f52298fa",
+        "size": 184144186
+      }
+    },
+    {
+      "id": "realcars",
+      "name": "Realistic Car Mod Pack",
+      "version": "1.0.0",
+      "description": "About 100 real licensed cars (BMW, Mercedes, Porsche, Ferrari and more) added as new cars in traffic, with their real names.",
+      "author": "various car authors, pack by ogiogi93",
+      "credit": "Car models by their original authors, pack shared by ogiogi93 on LibertyCity (file 202690). Converted to add-on cars by VEXA.",
+      "license": "freeware, no license stated",
+      "homepage": "https://libertycity.net/files/gta-4/202690-realistic-car-mod-pack.html",
+      "category": "Cars",
+      "game_versions": [
+        "1.2.0.59"
+      ],
+      "requires": [
+        "addon-cars"
+      ],
+      "overrides": [
+        "addon-cars"
+      ],
+      "order": 75,
+      "files": [
+        {
+          "to": "update/Liberty's Legacy/Lists/addon_vehicle_models.txt",
+          "sha256": "00b5b8f98fc1a74f6433ff41fb9b92504ae3d23b8a70a295e443afe7f8f3b7d0"
+        },
+        {
+          "to": "update/TBoGT/common/data/cargrp.dat",
+          "sha256": "242bb56302dbcb660fe24f507ad265897fe14039217cf9da9f2a5cbccdd3f168"
+        },
+        {
+          "to": "update/TLAD/common/data/cargrp.dat",
+          "sha256": "a27fd6f8bee4923c5b4936d1a591022a0fa79d0b4cfcc0720a0ca009b57b13cf"
+        },
+        {
+          "to": "update/common/data/carcols.dat",
+          "sha256": "5f0a1bd3806e34884483cd85964abd38fbd44e3f0c1ea85914d75b8e47c2709c"
+        },
+        {
+          "to": "update/common/data/cargrp.dat",
+          "sha256": "3cf10fb68571872308f3c781ed20fd6ba9272e7de6cd224ab0cbe59b7d0f3d07"
+        },
+        {
+          "to": "update/common/data/default.dat",
+          "sha256": "bbebb8f20209efb08bfceaeb3f9b3cf9f2b2bcc0b5798a7aac8b580b44ed8db6"
+        },
+        {
+          "to": "update/common/data/gta.dat",
+          "sha256": "aef1ef4812978611fd062613b77a5a5acb52de6bde95e2f01a76fb3b36e6a554"
+        },
+        {
+          "to": "update/common/data/images.txt",
+          "sha256": "59ea9a2ee83cd8fd52e62530afbc0e0497fe400ce9321aa6795fd23e39746be2"
+        },
+        {
+          "to": "update/common/data/realcars.ide",
+          "sha256": "11a08fb9ec4c7210e1e0c4341ff319cdc31419711788b86172cedb22ba3532d3"
+        },
+        {
+          "to": "update/common/data/realcars_handling.dat",
+          "sha256": "1727a71225f97028bdd4f73ea0eee14959f2d51b08a4ea2a3301fca4e9ef012b"
+        },
+        {
+          "to": "update/common/data/vehOff.csv",
+          "sha256": "f46812dd1e66d800ae0709b98589c6e44a0a408ae1de13f9abf4b4c20ed46d09"
+        },
+        {
+          "to": "update/pc/models/cdimages/realcars.img",
+          "sha256": "5ee69dc415dc677b82909b51591f21e08e872ed095207cf71023e9eb384abb48"
+        }
+      ],
+      "notes": "Installs on top of the add-on cars pack and adds its cars to the shared car lists. Support the pack on LibertyCity.",
+      "source": {
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/gta4-realcars-1.0.0/gta4-realcars-1.0.0.zip",
+        "sha256": "e687161725b79c66af9ff146f9fa73fb45c408f2c963291b2135254ee18f9919",
+        "size": 345003148
+      }
     }
   ],
   "packs": [
     {
       "id": "full",
       "name": "VEXA GTA IV pack",
-      "description": "FusionFix, IVLimitRaiser and real car handling, in the right order.",
+      "description": "Every mod of the VEXA GTA IV build, in the right order.",
       "mods": [
         "fusionfix",
+        "scripthook",
+        "complete-edition-hook",
+        "scripthookdotnet",
         "ivlimitraiser",
-        "real-handling"
+        "real-handling",
+        "ivdrive",
+        "libertys-legacy",
+        "ash-hires-vehicles",
+        "ash-hires-misc",
+        "various-fixes",
+        "addon-cars",
+        "realcars"
       ]
     }
   ]

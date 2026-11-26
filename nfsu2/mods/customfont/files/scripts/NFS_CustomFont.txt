@@ -1,0 +1,8 @@
+# Font Scale definition file
+# Format: FontName = ScaleFactor, example: FONT_MW_BODY = 0.20834
+# Inlined are calculated ratios in points (source / destination)
+# Valid comment chars are (within quotes): '#' ';' '/' '['
+
+CONDUITMDITC_TT21I = 0.27778       # 20 / 72
+CONDUITMDITC_TT14I = 0.194445      # 14 / 72
+FONT_CONDUITMDITCTT38BI = 0.333334 # 24 / 72
