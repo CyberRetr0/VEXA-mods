@@ -3252,9 +3252,9 @@
       "order": 16,
       "source": {
         "type": "bundled",
-        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/nfsu2-hd-textures-loader-2.0/nfsu2-hd-textures-loader-2.0.zip",
-        "sha256": "2305c2572d42eb984d3565a3ae5895b4017aa489cefd1200928f6b4a9ff0c70a",
-        "size": 83236
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/nfsu2-hd-textures-loader-3.0/nfsu2-hd-textures-loader-3.0.zip",
+        "sha256": "b9c77e7d6988a18f0cadab13c2436ac41a43dddd4ac77e47cf912f968006a0be",
+        "size": 104819
       },
       "files": [
         {
@@ -8851,7 +8851,10 @@
       "overrides": [],
       "order": 41,
       "source": {
-        "type": "bundled"
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/nfsu2-hd-vinyls-01-1.0/nfsu2-hd-vinyls-01-1.0.zip",
+        "sha256": "4f0ae0cf0c039a755fd66a5729393f9723df09c9e2a5a7dcc3c889607066dc2e",
+        "size": 1562756361
       },
       "files": [
         {
@@ -28489,7 +28492,10 @@
       "overrides": [],
       "order": 42,
       "source": {
-        "type": "bundled"
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/nfsu2-hd-vinyls-02-1.0/nfsu2-hd-vinyls-02-1.0.zip",
+        "sha256": "5d3a09f633379871a0282ebecbf62f1e549f734e12bdd88844a3e1bc558b8603",
+        "size": 1563374876
       },
       "files": [
         {
@@ -49471,7 +49477,10 @@
       "overrides": [],
       "order": 43,
       "source": {
-        "type": "bundled"
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/nfsu2-hd-vinyls-03-1.0/nfsu2-hd-vinyls-03-1.0.zip",
+        "sha256": "2a8737699c2158f1a8ae5b0a657044979c854cf736165092be4babeadd601b17",
+        "size": 1565587616
       },
       "files": [
         {
@@ -70213,7 +70222,10 @@
       "overrides": [],
       "order": 44,
       "source": {
-        "type": "bundled"
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/nfsu2-hd-vinyls-04-1.0/nfsu2-hd-vinyls-04-1.0.zip",
+        "sha256": "602e9155b3d51503aeb071d8cdab2de7a0dd8b69c79bab64d25dd27c73755fb7",
+        "size": 1569420247
       },
       "files": [
         {
@@ -88883,7 +88895,10 @@
       "overrides": [],
       "order": 45,
       "source": {
-        "type": "bundled"
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/nfsu2-hd-vinyls-05-1.0/nfsu2-hd-vinyls-05-1.0.zip",
+        "sha256": "46c6853fd7b279a7992fd5ad4fa2d60bef1793401c623cb37a0a6ea1eaf8bd93",
+        "size": 1559870006
       },
       "files": [
         {
@@ -110493,7 +110508,10 @@
       "overrides": [],
       "order": 46,
       "source": {
-        "type": "bundled"
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/nfsu2-hd-vinyls-06-1.0/nfsu2-hd-vinyls-06-1.0.zip",
+        "sha256": "360cc27336b0e22f3be54bbd6abc4a3ede7eb2cb11a9ea96932c360f2f28b748",
+        "size": 1564887513
       },
       "files": [
         {
@@ -129351,7 +129369,10 @@
       "overrides": [],
       "order": 47,
       "source": {
-        "type": "bundled"
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/nfsu2-hd-vinyls-07-1.0/nfsu2-hd-vinyls-07-1.0.zip",
+        "sha256": "8b2253078b9ed4fc1ee4583cafe926cd7c1f44314989cc79ff82c7aa1def3ac6",
+        "size": 1563650117
       },
       "files": [
         {
@@ -149521,7 +149542,10 @@
       "overrides": [],
       "order": 48,
       "source": {
-        "type": "bundled"
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/nfsu2-hd-vinyls-08-1.0/nfsu2-hd-vinyls-08-1.0.zip",
+        "sha256": "55ad063dd4b1b9cf999f114795503ca3fb061494ba28a487945c5fed726e90b9",
+        "size": 1561718369
       },
       "files": [
         {
@@ -168315,7 +168339,10 @@
       "overrides": [],
       "order": 49,
       "source": {
-        "type": "bundled"
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/nfsu2-hd-vinyls-09-1.0/nfsu2-hd-vinyls-09-1.0.zip",
+        "sha256": "7af05437d91417e07d987f8af9c5c70de0c926f106d63247d4c877d506cfdef2",
+        "size": 1570017993
       },
       "files": [
         {
@@ -187481,7 +187508,10 @@
       "overrides": [],
       "order": 50,
       "source": {
-        "type": "bundled"
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/nfsu2-hd-vinyls-10-1.0/nfsu2-hd-vinyls-10-1.0.zip",
+        "sha256": "e421720da97152b63625b618ee93c80e3d5ad68a0c8badf717d326652dc931c0",
+        "size": 1563510450
       },
       "files": [
         {
@@ -205999,7 +206029,10 @@
       "overrides": [],
       "order": 51,
       "source": {
-        "type": "bundled"
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/nfsu2-hd-vinyls-11-1.0/nfsu2-hd-vinyls-11-1.0.zip",
+        "sha256": "bd34c354cc2d7d1cdedd791db18c5d2f821ff7edd1ac6a198faa2adccde2b26c",
+        "size": 1565678925
       },
       "files": [
         {
@@ -224761,7 +224794,10 @@
       "overrides": [],
       "order": 52,
       "source": {
-        "type": "bundled"
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/nfsu2-hd-vinyls-12-1.0/nfsu2-hd-vinyls-12-1.0.zip",
+        "sha256": "900ec4f31d233e61548f29ea218f7b14444d4b617bf4e6372c03b18698ceddcf",
+        "size": 1563945066
       },
       "files": [
         {
@@ -246123,7 +246159,10 @@
       "overrides": [],
       "order": 53,
       "source": {
-        "type": "bundled"
+        "type": "bundled",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/nfsu2-hd-vinyls-13-1.0/nfsu2-hd-vinyls-13-1.0.zip",
+        "sha256": "0c0ac6b9c096372d97523df06fcf3adf28586cb4851720ff7b9260ec6c9d4e53",
+        "size": 443920901
       },
       "files": [
         {
