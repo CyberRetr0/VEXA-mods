@@ -10,7 +10,7 @@ Hosting:
 
 ## Rules (read first)
 
-1. **Never ship game files.** Ship only files the mod adds or changes. A changed game file, such as a patched `handling.dat`, ships only when it is the mod's own work. If a mod needs a whole replaced game archive, ship a patch step instead, or don't ship it.
+1. **Ship the mod as people use it.** Include every file the mod adds or changes, including replaced game archives (e.g. Unlimiter's `GlobalB.lzc`). Never include untouched stock game files: a mod holds only what differs from the game.
 2. **Credit every author.** `author`, `credit` and `license` are required.
 3. **Bundle every mod, third-party ones too, and credit their authors in full.** VEXA is a free, easier way to get free mods: nobody is sent to another site to download.
    - `credit` names the author and where they share their work (their Discord, GitHub, site). `homepage` links there, and `notes` tells people to support the author there.
@@ -206,7 +206,7 @@ VEXA Data\Mods\cache\…                        downloaded zips (removed after i
 ## Checklist before handing a game's catalog to the VEXA session
 
 1. `python tools/pack.py <game>` has run, and the catalog has url/sha256/size for every bundled mod.
-2. `python tools/check.py <game>` passes: schema, ids, paths, requires/conflicts, no leaks, no game files.
+2. `python tools/check.py <game>` passes: schema, ids, paths, requires/conflicts, no leaks.
 3. `python tools/check.py <game> --test "<copy of the game>"` passes: it installs and uninstalls every mod and the full pack on the copy, then compares the folder with the original.
 4. Every third-party mod is credited in full (author, where they share it) and ships with its own readme/license files.
 5. Write `<game>/TESTED.md`: game version tested, which mods, pack tested in game (yes/no), known issues.
