@@ -157,6 +157,7 @@ Careful: a mod that replaces the exe (a crack, a 4GB patch, a downgrader) change
 | `files` | yes | Every file the mod puts in the game root, with its sha256. |
 | `steps` | no | Extra changes (below), all undone on uninstall. |
 | `notes` | no | Extra text. |
+| `online` | no | `false`: not safe online. Shown as "Single player only" on the mod card (VEXA 1.9.88). |
 
 ### source
 
@@ -186,6 +187,42 @@ On uninstall:
 - `{ "type": "rename", "from", "to" }`: rename a game-root file. Undone on uninstall.
 
 Nothing else. If a mod needs something that isn't here, ask the VEXA session to add a step type. Don't work around it.
+
+## Store page (`store`, VEXA 1.9.88)
+
+The Mods page shows a grid of games; each opens a store page with the game's pitch, an **Install recommended** button and the tabs Overview, Mods, Trainer, Settings, Changelog and Known issues. Everything comes from an optional `store` object in `catalog.json`. Every field is optional: without one, the page falls back to the cover art and the mods' own names, categories and versions.
+
+```json
+"store": {
+  "pitch": "One or two sentences on what the setup gives you.",
+  "recommended": "full",
+  "approved": false,
+  "compat": { "online": "mixed", "coop": "Works in co-op (everyone needs the same mods)", "fps_cost": "Low (about 5%)" },
+  "tested_on": "Core i5-14600K, RTX 5080, 3440x1440",
+  "whats_new": { "Graphics": ["New lighting"], "Gameplay": ["Better handling"], "Fixes": ["Frame pacing"] },
+  "test": { "date": "2026-12-02", "fps_avg": 144, "fps_low": 118, "resolution": "3440x1440", "settings": "Recommended", "notes": "Two hours, no crashes." },
+  "media": [ { "type": "image", "url": "https://…/shot1.jpg" }, { "type": "youtube", "url": "https://youtu.be/…" } ],
+  "changelog": [ { "version": "2026-12-02", "date": "2 Dec 2026", "items": ["FusionFix 3.1 added"] } ],
+  "known_issues": [ "Plain text", { "text": "The menu flickers once", "fix": "Harmless, it stops after the first start." } ]
+}
+```
+
+| Field | Meaning |
+|---|---|
+| `pitch` | Shown under the game's name. |
+| `recommended` | Pack id the **Install recommended** button installs. Missing: the `full` pack, else every mod that fits the version (same as "All mods"). When it is all in, the button turns into Play. |
+| `approved` | `true` shows the **Phant0m Approved** badge (grid card, store page) and the test record panel. Only set it when the user has approved the finished game. |
+| `compat.online` | `"safe"` (Online-safe), `"sp"` (Single player only), `"mixed"` (has an Online-safe mode in Game settings). Missing: VEXA shows "Online-safe mode" when any mod has `online: false`. |
+| `compat.coop` | `true`, `false` or a short text. |
+| `compat.fps_cost` | Short text. |
+| `tested_on` | The PC the setup was tested on (hardware only). |
+| `whats_new` | Group → list of lines. Groups are shown as Graphics, Gameplay, World, Vehicles, Audio, Fixes, then any others. Missing: the mods, grouped by `category`. |
+| `test` | The test record shown in the approval panel: `date`, `fps_avg`, `fps_low`, `resolution`, `settings`, `notes`. |
+| `media` | `https` images, or `youtube` links (shown as a thumbnail that opens the video). No media until the user approves the game: the page then uses the cover art. |
+| `changelog` | Newest first. Missing: the current version of every mod. |
+| `known_issues` | Text, or `{ text, fix }`. |
+
+The Trainer tab warns that trainers are single player only. When the game's Game settings has a `mode` option set to the choice `"online"`, VEXA does not start the trainer with the game and the tab says so. So name the online mode's choice `online`.
 
 ## Packs
 

@@ -1,7 +1,23 @@
 {
   "format": 1,
   "games": [
-    { "id": "gta4", "name": "Grand Theft Auto IV", "catalog": "gta4/catalog.json", "settings": "gta4/settings.json" },
-    { "id": "nfsu2", "name": "Need for Speed: Underground 2", "catalog": "nfsu2/catalog.json" }
+    {
+      "id": "gta4",
+      "name": "Grand Theft Auto IV",
+      "catalog": "gta4/catalog.json",
+      "settings": "gta4/settings.json"
+    },
+    {
+      "id": "nfsu2",
+      "name": "Need for Speed: Underground 2",
+      "catalog": "nfsu2/catalog.json",
+      "settings": "nfsu2/settings.json"
+    },
+    {
+      "id": "fh6",
+      "name": "Forza Horizon 6",
+      "catalog": "",
+      "settings": "fh6/settings.json"
+    }
   ]
 }

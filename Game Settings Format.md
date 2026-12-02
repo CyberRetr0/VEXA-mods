@@ -86,14 +86,23 @@ Every bind has `t` (its type). Without a `map`, the value is written as text: `t
 
 | t | fields | does |
 |---|---|---|
-| `ini` | `file`, `key`, `section` (optional), `spaced` (`true` writes `Key = value`, else `key=value`) | reads and writes `key` inside `[section]`. A missing key is added at the top of its section; a missing section is added at the end. Text after `;` or `#` on the value line is ignored when reading. |
+| `ini` | `file`, `key`, `section` (optional), `spaced` (`true` writes `Key = value`, else `key=value`) | reads and writes `key` inside `[section]`. A missing key is added at the top of its section; a missing section is added at the end. A comment after the value (`;`, `#`, or `//` after a space) is ignored when reading and kept when writing (`//` needs VEXA 1.9.88). |
 | `args` | `file`, `args` (e.g. `["-width", "-height"]`), `sep` (splits the value: `"x"` turns `3440x1440` into the two args), `drop` (flags to remove, e.g. `["-windowed"]`) | command-line files like GTA IV's `commandline.txt`. Other arguments stay. The file is created if missing. |
 | `json` | `file`, `key` (dot path: `"graphics.sharpen"`), `type` (`bool`, `number` or `string`; optional) | sets one value; the file is written back pretty-printed |
 | `xml` | `file`, `tag`, `attr` (optional) | `attr` set: `<tag attr="value">`. Without it: `<tag>value</tag>`. The first such tag in the file. |
 | `move` | `on`, `off` (file or folder paths) | a mod switch: the file sits at `on` when the mod is on, at `off` when it is off. VEXA moves it. Example: `plugins/DLSS-IV.asi` ↔ `_disabled/DLSS-IV.asi`. |
 | `rename` | `path`, `suffix` (default `.off`) | a mod switch: `scripts/Mod.asi` ↔ `scripts/Mod.asi.off` |
+| `copy` | `to`, `from` (value → source file, e.g. `{ "true": "_vexa/bike sounds/new.soundize", "false": "_vexa/bike sounds/stock.soundize" }`) | swaps a file that must stay at the same path in every state: the chosen value's file is copied over `to`. Reading compares `to` byte for byte with each source; the matching value is shown. Ship every source file next to the game (e.g. in a `_vexa` folder). Needs VEXA 1.9.88. |
+| `launch` | same as `args` (`args`, `sep`, `drop`), no `file` | the game's own launch arguments in VEXA (Game → Settings → Arguments), for games that read options from the command line. Needs VEXA 1.9.88. |
+| `launch` with `flags` | `flags` (every flag this option controls, e.g. `["-fullscreen", "-windowed", "-noborder"]`), `map` (value → the flags to add, e.g. `"Borderless": "-windowed -noborder"`) | removes every flag in `flags`, then adds the mapped ones. Without a `map` it is a switch: on adds all `flags`, off removes them. Other arguments stay. Needs VEXA 1.9.88. |
+| `cvar` | `file`, `key` | Source engine cfg files (`autoexec.cfg`, `config.cfg`): reads `key "value"` or `key value` (the last line counts, as in the game), writes `key "value"`. A missing line is added at the end; a missing file is created. Needs VEXA 1.9.88. |
+| `keyvalues` | `file`, `key` | KeyValues files like Source's `video.txt`: `"key"		"value"`. A missing key is added before the closing `}`. Needs VEXA 1.9.88. |
 
 `file` may end in a `*` pattern (`"CARS/*/COCKPIT.ini"` is not allowed, but `"SCRIPTS/Cockpit/*.ini"` is): every matching file is written, and the first one is read. Use it for a setting that sits in many files.
+
+When a move empties a folder (the `off` folder after a mod goes back on), VEXA removes the empty folders (1.9.88).
+
+The same option can write one setting to two files (e.g. `plugins/` and `update/plugins/` copies of an ini): give it one bind per file. When reading, the first bind counts, so put the copy the game uses first.
 
 A switch that needs several files moved (a mod with an .asi and a folder) gets one bind per file.
 
@@ -125,11 +134,15 @@ A mode sets a group of other options at once (Online-safe vs Full single player)
 
 When the panel opens, the mode shows the choice whose options all match the files, or **Custom** when none does. Picking a mode changes those options on screen; Save writes them.
 
+Name the online choice `online`: while a game's mode is `online`, VEXA does not start its trainer (VEXA 1.9.88).
+
 ## A full example (GTA IV)
 
 `gta4/settings.json` in this repo is the reference. It has a command-line resolution and refresh rate, a window mode written to two FusionFix keys, DLSS-IV as a mod switch that also sets FusionFix's anti-aliasing, DLSS-IV options that are greyed out while it is off, and frame generation that switches the window to Borderless.
 
 ## Checklist before publishing a game's settings
+
+Each game's own chat tests its file, in VEXA and in the game, and then tells the VEXA chat "tested, publish it". The VEXA chat only publishes files reported tested and fixes VEXA bugs the game chats report; it does not test game files.
 
 1. Every path exists in a real install (or is optional and shows "Not installed").
 2. Test on a **copy** of the game: open the tab, check every value shown matches the files, change each option, Save, and check the files (only the right lines changed, line endings kept).

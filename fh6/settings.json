@@ -1,0 +1,117 @@
+{
+  "format": 1,
+  "game": "fh6",
+  "name": "Forza Horizon 6",
+  "match": { "files": ["forzahorizon6.exe"] },
+  "process": ["forzahorizon6.exe"],
+  "note": "Changes apply the next time the game starts. Always on (shared, merged files): RevoluSound, Ultrawide Fix, Atmosphere Max, Backfire Flames, Tire Overhaul, Quick Menus, Quick Cinematics.",
+  "hotkeys": [
+    { "keys": "End", "does": "Open the ReShade menu" },
+    { "keys": "F7", "does": "ReShade: Hyper-Realistic look" },
+    { "keys": "F8", "does": "ReShade: Photoreal look (during the intro video F8 skips the intro)" }
+  ],
+  "groups": [
+    {
+      "title": "Mode",
+      "options": [
+        { "id": "play_mode", "label": "Mode", "kind": "mode",
+          "help": "Online-safe keeps playing with friends working. Full single player adds physics and traffic mods.",
+          "choices": [["online", "Online-safe"], ["full", "Full single player"]],
+          "sets": {
+            "online": { "brake_heat": false, "more_traffic": false, "taxi": false, "jp_traffic": false },
+            "full":   { "brake_heat": true,  "more_traffic": true,  "taxi": true,  "jp_traffic": true }
+          } }
+      ]
+    },
+    {
+      "title": "Look",
+      "options": [
+        { "id": "reshade", "label": "ReShade look", "kind": "preset", "default": "photoreal",
+          "help": "Hyper-Realistic is made for RTX 4090/5080 class cards (about 25% fewer FPS than Photoreal)",
+          "choices": [["off", "Off"], ["photoreal", "Photoreal"], ["hyper", "Hyper-Realistic"]],
+          "binds": [
+            { "t": "rename", "path": "dxgi.dll", "map": { "off": "off", "photoreal": "on", "hyper": "on" } },
+            { "t": "ini", "file": "ReShade.ini", "section": "GENERAL", "key": "PresetPath", "map": { "off": ".\\_FH6Reshade.ini", "photoreal": ".\\_FH6Reshade.ini", "hyper": ".\\Hyper Realistic.ini" } }
+          ] },
+        { "id": "reshade_menu_key", "label": "ReShade menu key", "kind": "select", "default": "35,0,0,0",
+          "choices": [["35,0,0,0", "End"], ["36,0,0,0", "Home"], ["45,0,0,0", "Insert"]],
+          "binds": [ { "t": "ini", "file": "ReShade.ini", "section": "INPUT", "key": "KeyOverlay" } ] },
+        { "id": "reshade_perf", "label": "ReShade performance mode", "kind": "toggle", "default": false,
+          "help": "Slightly faster; effect settings can't be changed in the ReShade menu while on",
+          "binds": [ { "t": "ini", "file": "ReShade.ini", "section": "GENERAL", "key": "PerformanceMode" } ] },
+        { "id": "lights", "label": "Headlights and tail lights overhaul", "kind": "mod", "default": true,
+          "binds": [ { "t": "move", "on": "mediapc/Cars/_library/DefaultLightControllers.xml", "off": "Mods (off)/mediapc/Cars/_library/DefaultLightControllers.xml" } ] },
+        { "id": "smoke", "label": "Translucent tyre smoke", "kind": "mod", "default": true,
+          "binds": [ { "t": "move", "on": "mediapc/Particles/Textures/smoke", "off": "Mods (off)/mediapc/Particles/Textures/smoke" } ] },
+        { "id": "jdm_wheels", "label": "JDM wheel pack", "kind": "mod", "default": true, "help": "Replaces 8 stock rims; friends online see the stock rims",
+          "binds": [
+            { "t": "move", "on": "mediapc/Cars/_library/scene/wheels", "off": "Mods (off)/mediapc/Cars/_library/scene/wheels" },
+            { "t": "move", "on": "mediapc/UI/textures/data_bound/Upgrade_Parts/Tire_Rims/Licensed_Rims", "off": "Mods (off)/mediapc/UI/textures/data_bound/Upgrade_Parts/Tire_Rims/Licensed_Rims" }
+          ] }
+      ]
+    },
+    {
+      "title": "Sound",
+      "options": [
+        { "id": "turbo", "label": "Better turbo spools", "kind": "mod", "default": true, "help": "Off = the game's stock turbo sound",
+          "binds": [ { "t": "move", "on": "mediapc/Audio/EngineSynth/Turbo_Turbine_SportsCar_Tbo.xml", "off": "Mods (off)/mediapc/Audio/EngineSynth/Turbo_Turbine_SportsCar_Tbo.xml" } ] },
+        { "id": "dsg", "label": "DSG shift farts (VW/Audi)", "kind": "mod", "default": true,
+          "binds": [ { "t": "move", "on": "mediapc/Audio/FMODBanks/GearCrack_DSG.assets.bank", "off": "Mods (off)/mediapc/Audio/FMODBanks/GearCrack_DSG.assets.bank" } ] }
+      ]
+    },
+    {
+      "title": "Camera and controls",
+      "options": [
+        { "id": "camera", "label": "Immersive camera", "kind": "mod", "default": true, "help": "G-force push, corner lean, speed shake",
+          "binds": [ { "t": "move", "on": "mediapc/Camera", "off": "Mods (off)/mediapc/Camera" } ] },
+        { "id": "ps_icons", "label": "PlayStation button icons", "kind": "mod", "default": true, "help": "For DualSense / DualShock players",
+          "binds": [
+            { "t": "move", "on": "mediapc/UI/textures/data_bound/ControllerIcons.zip", "off": "Mods (off)/mediapc/UI/textures/data_bound/ControllerIcons.zip" },
+            { "t": "move", "on": "mediapc/UI/textures/HiRes/Data_Bound/ControllerIcons.zip", "off": "Mods (off)/mediapc/UI/textures/HiRes/Data_Bound/ControllerIcons.zip" }
+          ] }
+      ]
+    },
+    {
+      "title": "Startup",
+      "options": [
+        { "id": "fast_startup", "label": "Fast startup (skip intro videos)", "kind": "mod", "default": true,
+          "binds": [
+            { "t": "move", "on": "version.dll", "off": "Mods (off)/version.dll" },
+            { "t": "move", "on": "fastboot.ini", "off": "Mods (off)/fastboot.ini" }
+          ] },
+        { "id": "auto_enter", "label": "Auto-press Enter after the intro", "kind": "toggle", "default": false, "needs": "fast_startup",
+          "binds": [ { "t": "ini", "file": "fastboot.ini", "section": "fastboot", "key": "enter_spammer", "spaced": true } ] }
+      ]
+    },
+    {
+      "title": "Single player only",
+      "options": [
+        { "id": "brake_heat", "label": "Brake heat and fade", "kind": "mod", "default": false, "online": false,
+          "binds": [ { "t": "move", "on": "mediapc/Physics/PhysicsSettings.ini", "off": "Solo Only Mods (off)/mediapc/Physics/PhysicsSettings.ini" } ] },
+        { "id": "more_traffic", "label": "Even more traffic", "kind": "mod", "default": false, "online": false,
+          "binds": [ { "t": "move", "on": "mediapc/OpenWorld/Brio/AIDensities", "off": "Solo Only Mods (off)/mediapc/OpenWorld/Brio/AIDensities" } ] },
+        { "id": "taxi", "label": "Taxi overhaul", "kind": "mod", "default": false, "online": false,
+          "binds": [ { "t": "move", "on": "mediapc/Cars/TOY_CrownTaxi_Traffic_05.zip", "off": "Solo Only Mods (off)/mediapc/Cars/TOY_CrownTaxi_Traffic_05.zip" } ] },
+        { "id": "jp_traffic", "label": "Realistic traffic cars of Japan", "kind": "mod", "default": false, "online": false,
+          "binds": [
+            { "t": "move", "on": "mediapc/Cars/HON_Acty_Traffic_94.zip", "off": "Solo Only Mods (off)/mediapc/Cars/HON_Acty_Traffic_94.zip" },
+            { "t": "move", "on": "mediapc/Cars/HON_e_Traffic_22.zip", "off": "Solo Only Mods (off)/mediapc/Cars/HON_e_Traffic_22.zip" },
+            { "t": "move", "on": "mediapc/Cars/JEE_Wrangler_Traffic_12.zip", "off": "Solo Only Mods (off)/mediapc/Cars/JEE_Wrangler_Traffic_12.zip" },
+            { "t": "move", "on": "mediapc/Cars/MAZ_Mazdaspeed3_Traffic_10.zip", "off": "Solo Only Mods (off)/mediapc/Cars/MAZ_Mazdaspeed3_Traffic_10.zip" },
+            { "t": "move", "on": "mediapc/Cars/MER_G65AMG_Traffic_13.zip", "off": "Solo Only Mods (off)/mediapc/Cars/MER_G65AMG_Traffic_13.zip" },
+            { "t": "move", "on": "mediapc/Cars/MIT_GalantVR4_Traffic_92.zip", "off": "Solo Only Mods (off)/mediapc/Cars/MIT_GalantVR4_Traffic_92.zip" },
+            { "t": "move", "on": "mediapc/Cars/MIT_Pajero_Traffic_95.zip", "off": "Solo Only Mods (off)/mediapc/Cars/MIT_Pajero_Traffic_95.zip" },
+            { "t": "move", "on": "mediapc/Cars/NIS_Stagea_Traffic_97.zip", "off": "Solo Only Mods (off)/mediapc/Cars/NIS_Stagea_Traffic_97.zip" },
+            { "t": "move", "on": "mediapc/Cars/SUB_LegacyB4GT_Traffic_05.zip", "off": "Solo Only Mods (off)/mediapc/Cars/SUB_LegacyB4GT_Traffic_05.zip" },
+            { "t": "move", "on": "mediapc/Cars/SUB_WRX_Traffic_22.zip", "off": "Solo Only Mods (off)/mediapc/Cars/SUB_WRX_Traffic_22.zip" }
+          ] }
+      ]
+    }
+  ],
+  "recommended": {
+    "reshade": "photoreal", "reshade_menu_key": "35,0,0,0", "reshade_perf": false,
+    "lights": true, "smoke": true, "jdm_wheels": true, "turbo": true, "dsg": true, "camera": true, "ps_icons": true,
+    "fast_startup": true, "auto_enter": false,
+    "brake_heat": false, "more_traffic": false, "taxi": false, "jp_traffic": false
+  }
+}

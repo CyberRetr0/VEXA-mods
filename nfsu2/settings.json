@@ -1,0 +1,1178 @@
+{
+  "format": 1,
+  "game": "nfsu2",
+  "name": "NFSU2",
+  "match": {
+    "files": [
+      "SPEED2.EXE"
+    ]
+  },
+  "process": [
+    "SPEED2.EXE"
+  ],
+  "note": "Changes apply the next time the game starts. VEXA changes only the option lines in the mods' ini files and renames the mods' files (.off).",
+  "hotkeys": [
+    {
+      "keys": "C",
+      "does": "Camera: press until you are inside the car (Cockpit)"
+    },
+    {
+      "keys": "F5",
+      "does": "Cockpit options"
+    },
+    {
+      "keys": "F8",
+      "does": "Co-op menu (races, jump to friend)"
+    },
+    {
+      "keys": "G",
+      "does": "Group sprint: invite everyone"
+    },
+    {
+      "keys": "J",
+      "does": "Jump to your friend"
+    },
+    {
+      "keys": "N",
+      "does": "Minimap zoom"
+    },
+    {
+      "keys": "F6",
+      "does": "Trainer: autopilot on or off"
+    },
+    {
+      "keys": "F7",
+      "does": "Trainer: unlimited nitrous on or off"
+    }
+  ],
+  "groups": [
+    {
+      "title": "Mode",
+      "options": [
+        {
+          "id": "play_mode",
+          "label": "Mode",
+          "kind": "mode",
+          "default": "full",
+          "help": "Online-safe turns off NosRefill. The add-on cars (Unlimiter, Bayview) cannot be switched here yet, so both players need the same car list.",
+          "choices": [
+            [
+              "full",
+              "Full single player"
+            ],
+            [
+              "online",
+              "Online-safe"
+            ]
+          ],
+          "sets": {
+            "full": {
+              "nosrefill": true
+            },
+            "online": {
+              "nosrefill": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "Mods on or off",
+      "options": [
+        {
+          "id": "coop",
+          "label": "Co-op free roam",
+          "kind": "mod",
+          "default": true,
+          "help": "Drive with friends over LAN or a VPN. Both players need it on.",
+          "binds": [
+            {
+              "t": "rename",
+              "path": "scripts/NFSU2FreeRoam.asi"
+            }
+          ]
+        },
+        {
+          "id": "cockpit",
+          "label": "Cockpit (first person)",
+          "kind": "mod",
+          "default": true,
+          "binds": [
+            {
+              "t": "rename",
+              "path": "scripts/Cockpit.asi"
+            }
+          ]
+        },
+        {
+          "id": "minimap",
+          "label": "Minimap",
+          "kind": "mod",
+          "default": true,
+          "binds": [
+            {
+              "t": "rename",
+              "path": "scripts/FRSMiniMap.asi"
+            }
+          ]
+        },
+        {
+          "id": "nosrefill",
+          "label": "NosRefill (nitrous refills)",
+          "kind": "mod",
+          "default": true,
+          "online": false,
+          "binds": [
+            {
+              "t": "rename",
+              "path": "scripts/NosRefill.asi"
+            }
+          ]
+        },
+        {
+          "id": "hdtex",
+          "label": "HD textures",
+          "kind": "mod",
+          "default": true,
+          "help": "Needed for the HD texture packs, rims and vinyls.",
+          "binds": [
+            {
+              "t": "rename",
+              "path": "scripts/NFSU2HDTextures.asi"
+            }
+          ]
+        },
+        {
+          "id": "anticull",
+          "label": "Longer draw distance (AntiCull)",
+          "kind": "mod",
+          "default": true,
+          "binds": [
+            {
+              "t": "rename",
+              "path": "scripts/NFSU2AntiCull.asi"
+            }
+          ]
+        },
+        {
+          "id": "reshade",
+          "label": "ReShade look (SMAA and sharpening)",
+          "kind": "mod",
+          "default": true,
+          "binds": [
+            {
+              "t": "rename",
+              "path": "d3d9.dll"
+            }
+          ]
+        },
+        {
+          "id": "widescreen",
+          "label": "Widescreen Fix",
+          "kind": "mod",
+          "default": true,
+          "help": "Turn off only on a 4:3 screen.",
+          "binds": [
+            {
+              "t": "rename",
+              "path": "scripts/NFSUnderground2.WidescreenFix.asi"
+            }
+          ]
+        },
+        {
+          "id": "controller",
+          "label": "Controller support",
+          "kind": "mod",
+          "default": true,
+          "binds": [
+            {
+              "t": "rename",
+              "path": "scripts/NFSU_XtendedInput.asi"
+            }
+          ]
+        },
+        {
+          "id": "fixes",
+          "label": "NFSU2 Fixes",
+          "kind": "mod",
+          "default": true,
+          "binds": [
+            {
+              "t": "rename",
+              "path": "scripts/NFSU2Fixes.asi"
+            }
+          ]
+        },
+        {
+          "id": "trainer",
+          "label": "Trainer (F6 autopilot, F7 unlimited nitrous)",
+          "kind": "mod",
+          "default": false,
+          "help": "Single player only.",
+          "online": false,
+          "binds": [
+            {
+              "t": "rename",
+              "path": "scripts/NFSU2TestDrive.asi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Co-op",
+      "options": [
+        {
+          "id": "coop_name",
+          "label": "Your name",
+          "kind": "text",
+          "default": "",
+          "needs": "coop",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NFSU2FreeRoam.ini",
+              "key": "Name",
+              "section": "FreeRoam",
+              "spaced": true
+            }
+          ]
+        },
+        {
+          "id": "coop_peers",
+          "label": "Friend address (Peers)",
+          "kind": "text",
+          "default": "",
+          "help": "Their Radmin or LAN address",
+          "needs": "coop",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NFSU2FreeRoam.ini",
+              "key": "Peers",
+              "section": "FreeRoam",
+              "spaced": true
+            }
+          ]
+        },
+        {
+          "id": "coop_port",
+          "label": "Port",
+          "kind": "number",
+          "default": 47210,
+          "needs": "coop",
+          "min": 1024,
+          "max": 65535,
+          "step": 1,
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NFSU2FreeRoam.ini",
+              "key": "Port",
+              "section": "FreeRoam",
+              "spaced": true
+            }
+          ]
+        },
+        {
+          "id": "coop_disc",
+          "label": "Find friends automatically",
+          "kind": "toggle",
+          "default": true,
+          "needs": "coop",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NFSU2FreeRoam.ini",
+              "key": "Discovery",
+              "section": "FreeRoam",
+              "spaced": true
+            }
+          ]
+        },
+        {
+          "id": "coop_room",
+          "label": "Room name",
+          "kind": "text",
+          "default": "",
+          "needs": "coop",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NFSU2FreeRoam.ini",
+              "key": "Room",
+              "section": "FreeRoam",
+              "spaced": true
+            }
+          ]
+        },
+        {
+          "id": "coop_collide",
+          "label": "Cars bump each other",
+          "kind": "toggle",
+          "default": true,
+          "needs": "coop",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NFSU2FreeRoam.ini",
+              "key": "Collide",
+              "section": "FreeRoam",
+              "spaced": true
+            }
+          ]
+        },
+        {
+          "id": "coop_maxp",
+          "label": "Max players",
+          "kind": "number",
+          "default": 33,
+          "needs": "coop",
+          "min": 2,
+          "max": 33,
+          "step": 1,
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NFSU2FreeRoam.ini",
+              "key": "MaxPlayers",
+              "section": "FreeRoam",
+              "spaced": true
+            }
+          ]
+        },
+        {
+          "id": "coop_maxc",
+          "label": "Max cars shown",
+          "kind": "number",
+          "default": 5,
+          "needs": "coop",
+          "min": 1,
+          "max": 16,
+          "step": 1,
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NFSU2FreeRoam.ini",
+              "key": "MaxCars",
+              "section": "FreeRoam",
+              "spaced": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Display",
+      "options": [
+        {
+          "id": "skipintro",
+          "label": "Skip intro movies",
+          "kind": "toggle",
+          "default": true,
+          "needs": "widescreen",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NFSUnderground2.WidescreenFix.ini",
+              "key": "SkipIntro",
+              "section": "MISC",
+              "spaced": true
+            }
+          ]
+        },
+        {
+          "id": "windowed",
+          "label": "Window mode",
+          "kind": "select",
+          "default": "4",
+          "needs": "widescreen",
+          "choices": [
+            [
+              "0",
+              "Fullscreen"
+            ],
+            [
+              "1",
+              "Borderless"
+            ],
+            [
+              "2",
+              "Window"
+            ],
+            [
+              "3",
+              "Resizable window"
+            ],
+            [
+              "4",
+              "Borderless fullscreen"
+            ]
+          ],
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NFSUnderground2.WidescreenFix.ini",
+              "key": "WindowedMode",
+              "section": "MISC",
+              "spaced": true
+            }
+          ]
+        },
+        {
+          "id": "hudaspect",
+          "label": "HUD aspect ratio",
+          "kind": "select",
+          "default": "Auto",
+          "needs": "widescreen",
+          "choices": [
+            [
+              "Auto",
+              "Auto"
+            ],
+            [
+              "16:9",
+              "16:9"
+            ],
+            [
+              "21:9",
+              "21:9"
+            ]
+          ],
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NFSUnderground2.WidescreenFix.ini",
+              "key": "HudAspectRatioConstraint",
+              "section": "MAIN",
+              "spaced": true
+            }
+          ]
+        },
+        {
+          "id": "feScale",
+          "label": "Menu and HUD size",
+          "kind": "slider",
+          "default": 1.0,
+          "needs": "widescreen",
+          "min": 0.5,
+          "max": 1.5,
+          "step": 0.01,
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NFSUnderground2.WidescreenFix.ini",
+              "key": "FEScale",
+              "section": "MAIN",
+              "spaced": true
+            }
+          ]
+        },
+        {
+          "id": "fps",
+          "label": "FPS limit (-1 = screen rate, 0 = none)",
+          "kind": "number",
+          "default": -1,
+          "needs": "widescreen",
+          "min": -1,
+          "max": 500,
+          "step": 1,
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NFSUnderground2.WidescreenFix.ini",
+              "key": "FPSLimit",
+              "section": "MISC",
+              "spaced": true
+            }
+          ]
+        },
+        {
+          "id": "gamma",
+          "label": "Console gamma",
+          "kind": "toggle",
+          "default": true,
+          "needs": "widescreen",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NFSUnderground2.WidescreenFix.ini",
+              "key": "ConsoleGamma",
+              "section": "GRAPHICS",
+              "spaced": true
+            }
+          ]
+        },
+        {
+          "id": "rain",
+          "label": "Rain droplet size",
+          "kind": "slider",
+          "default": 0.5,
+          "needs": "widescreen",
+          "min": 0.1,
+          "max": 2,
+          "step": 0.1,
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NFSUnderground2.WidescreenFix.ini",
+              "key": "RainDropletsScale",
+              "section": "MISC",
+              "spaced": true
+            }
+          ]
+        },
+        {
+          "id": "vinyl",
+          "label": "HD vinyl size",
+          "kind": "select",
+          "default": "2048",
+          "needs": "hdtex",
+          "choices": [
+            [
+              "0",
+              "Stock"
+            ],
+            [
+              "1024",
+              "1024 px"
+            ],
+            [
+              "2048",
+              "2048 px"
+            ]
+          ],
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NFSU2HDTextures.ini",
+              "key": "VinylSize",
+              "section": "MAIN",
+              "spaced": true
+            }
+          ]
+        },
+        {
+          "id": "vinylsharp",
+          "label": "Vinyl edge sharpness",
+          "kind": "slider",
+          "default": 20,
+          "needs": "hdtex",
+          "min": 10,
+          "max": 40,
+          "step": 1,
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NFSU2HDTextures.ini",
+              "key": "VinylEdgeSharpen",
+              "section": "MAIN",
+              "spaced": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cockpit",
+      "options": [
+        {
+          "id": "ck_fov",
+          "label": "Field of view (x the car field of view)",
+          "kind": "slider",
+          "default": 1.08,
+          "needs": "cockpit",
+          "min": 0.8,
+          "max": 1.4,
+          "step": 0.01,
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/Cockpit.ini",
+              "key": "FovScale",
+              "section": "Cockpit"
+            }
+          ]
+        },
+        {
+          "id": "ck_driver",
+          "label": "Show the driver",
+          "kind": "toggle",
+          "default": true,
+          "needs": "cockpit",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/Cockpit.ini",
+              "key": "ShowDriver",
+              "section": "Cockpit"
+            }
+          ]
+        },
+        {
+          "id": "ck_wheel",
+          "label": "Show the steering wheel",
+          "kind": "toggle",
+          "default": true,
+          "needs": "cockpit",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/Cockpit.ini",
+              "key": "ShowWheel",
+              "section": "Cockpit"
+            }
+          ]
+        },
+        {
+          "id": "ck_gear",
+          "label": "Gearbox",
+          "kind": "select",
+          "default": "car",
+          "needs": "cockpit",
+          "choices": [
+            [
+              "car",
+              "As each car is"
+            ],
+            [
+              "manual",
+              "All manual"
+            ],
+            [
+              "automatic",
+              "All automatic"
+            ]
+          ],
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/Cockpit.ini",
+              "key": "Transmission",
+              "section": "Cockpit"
+            }
+          ]
+        },
+        {
+          "id": "ck_mirror",
+          "label": "Working mirrors",
+          "kind": "toggle",
+          "default": true,
+          "needs": "cockpit",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/Cockpit.ini",
+              "key": "Mirror",
+              "section": "Mirrors"
+            }
+          ]
+        },
+        {
+          "id": "ck_mirrorq",
+          "label": "Mirror quality",
+          "kind": "select",
+          "default": "medium",
+          "needs": "cockpit",
+          "choices": [
+            [
+              "lowest",
+              "Lowest"
+            ],
+            [
+              "low",
+              "Low"
+            ],
+            [
+              "medium",
+              "Medium"
+            ],
+            [
+              "high",
+              "High"
+            ]
+          ],
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/Cockpit.ini",
+              "key": "MirrorQuality",
+              "section": "Mirrors"
+            }
+          ]
+        },
+        {
+          "id": "ck_mouse",
+          "label": "Mouse look",
+          "kind": "toggle",
+          "default": true,
+          "needs": "cockpit",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/Cockpit.ini",
+              "key": "MouseLook",
+              "section": "Head"
+            }
+          ]
+        },
+        {
+          "id": "ck_zoom",
+          "label": "Zoom with right mouse button",
+          "kind": "toggle",
+          "default": true,
+          "needs": "cockpit",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/Cockpit.ini",
+              "key": "Zoom",
+              "section": "Head"
+            }
+          ]
+        },
+        {
+          "id": "ck_gps",
+          "label": "GPS screen in the dash",
+          "kind": "toggle",
+          "default": true,
+          "needs": "cockpit",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/Cockpit.ini",
+              "key": "Gps",
+              "section": "Screens"
+            }
+          ]
+        },
+        {
+          "id": "ck_units",
+          "label": "Speed units",
+          "kind": "select",
+          "default": "kmh",
+          "needs": "cockpit",
+          "choices": [
+            [
+              "kmh",
+              "km/h"
+            ],
+            [
+              "mph",
+              "mph"
+            ]
+          ],
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/Cockpit.ini",
+              "key": "SpeedUnits",
+              "section": "Screens"
+            }
+          ]
+        },
+        {
+          "id": "ck_rain",
+          "label": "Rain on the glass",
+          "kind": "toggle",
+          "default": true,
+          "needs": "cockpit",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/Cockpit.ini",
+              "key": "Glass",
+              "section": "Rain"
+            }
+          ]
+        },
+        {
+          "id": "ck_wiper",
+          "label": "Wipers",
+          "kind": "toggle",
+          "default": true,
+          "needs": "cockpit",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/Cockpit.ini",
+              "key": "Wiper",
+              "section": "Rain"
+            }
+          ]
+        },
+        {
+          "id": "ck_filter",
+          "label": "Muffled interior sound",
+          "kind": "toggle",
+          "default": true,
+          "needs": "cockpit",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/Cockpit.ini",
+              "key": "InteriorFilter",
+              "section": "Sound"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Minimap",
+      "options": [
+        {
+          "id": "mm_theme",
+          "label": "Map style",
+          "kind": "select",
+          "default": "original",
+          "needs": "minimap",
+          "choices": [
+            [
+              "original",
+              "Original"
+            ],
+            [
+              "google",
+              "Google Maps"
+            ],
+            [
+              "googledark",
+              "Google Maps Dark"
+            ],
+            [
+              "waze",
+              "Waze"
+            ]
+          ],
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/FRSMiniMap.ini",
+              "key": "Theme",
+              "section": "Minimap"
+            }
+          ]
+        },
+        {
+          "id": "mm_clean",
+          "label": "Clean map (roads only)",
+          "kind": "toggle",
+          "default": false,
+          "needs": "minimap",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/FRSMiniMap.ini",
+              "key": "Clean",
+              "section": "Minimap"
+            }
+          ]
+        },
+        {
+          "id": "mm_shape",
+          "label": "Shape",
+          "kind": "select",
+          "default": "round",
+          "needs": "minimap",
+          "choices": [
+            [
+              "round",
+              "Round"
+            ],
+            [
+              "rect",
+              "Rectangle"
+            ]
+          ],
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/FRSMiniMap.ini",
+              "key": "Shape",
+              "section": "Minimap"
+            }
+          ]
+        },
+        {
+          "id": "mm_size",
+          "label": "Size (%)",
+          "kind": "slider",
+          "default": 100,
+          "needs": "minimap",
+          "min": 50,
+          "max": 200,
+          "step": 5,
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/FRSMiniMap.ini",
+              "key": "Size",
+              "section": "Minimap"
+            }
+          ]
+        },
+        {
+          "id": "mm_edge",
+          "label": "Edge",
+          "kind": "select",
+          "default": "fade",
+          "needs": "minimap",
+          "choices": [
+            [
+              "fade",
+              "Fading"
+            ],
+            [
+              "solid",
+              "Solid"
+            ]
+          ],
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/FRSMiniMap.ini",
+              "key": "Edge",
+              "section": "Minimap"
+            }
+          ]
+        },
+        {
+          "id": "mm_turn",
+          "label": "Map turns with",
+          "kind": "select",
+          "default": "camera",
+          "needs": "minimap",
+          "choices": [
+            [
+              "camera",
+              "The camera"
+            ],
+            [
+              "car",
+              "The car"
+            ],
+            [
+              "north",
+              "Fixed north"
+            ]
+          ],
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/FRSMiniMap.ini",
+              "key": "Turn",
+              "section": "Minimap"
+            }
+          ]
+        },
+        {
+          "id": "mm_zoom",
+          "label": "Zoom out with speed",
+          "kind": "toggle",
+          "default": true,
+          "needs": "minimap",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/FRSMiniMap.ini",
+              "key": "DynamicZoom",
+              "section": "Minimap"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Controller",
+      "options": [
+        {
+          "id": "xi_curve",
+          "label": "Steering curve (higher = finer near centre)",
+          "kind": "slider",
+          "default": 1.4,
+          "needs": "controller",
+          "min": 1.0,
+          "max": 2.5,
+          "step": 0.1,
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NFSU_XtendedInput.ini",
+              "key": "SteeringCurve",
+              "section": "Modern"
+            }
+          ]
+        },
+        {
+          "id": "xi_dz",
+          "label": "Stick deadzone",
+          "kind": "slider",
+          "default": 0.08,
+          "needs": "controller",
+          "min": 0,
+          "max": 0.3,
+          "step": 0.01,
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NFSU_XtendedInput.ini",
+              "key": "StickDeadzone",
+              "section": "Modern"
+            }
+          ]
+        },
+        {
+          "id": "xi_tdz",
+          "label": "Trigger deadzone",
+          "kind": "slider",
+          "default": 0.04,
+          "needs": "controller",
+          "min": 0,
+          "max": 0.3,
+          "step": 0.01,
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NFSU_XtendedInput.ini",
+              "key": "TriggerDeadzone",
+              "section": "Modern"
+            }
+          ]
+        },
+        {
+          "id": "xi_thr",
+          "label": "Throttle curve",
+          "kind": "slider",
+          "default": 1.0,
+          "needs": "controller",
+          "min": 0.5,
+          "max": 2.0,
+          "step": 0.1,
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NFSU_XtendedInput.ini",
+              "key": "ThrottleCurve",
+              "section": "Modern"
+            }
+          ]
+        },
+        {
+          "id": "xi_brk",
+          "label": "Brake curve",
+          "kind": "slider",
+          "default": 1.0,
+          "needs": "controller",
+          "min": 0.5,
+          "max": 2.0,
+          "step": 0.1,
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NFSU_XtendedInput.ini",
+              "key": "BrakeCurve",
+              "section": "Modern"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Gameplay and effects",
+      "options": [
+        {
+          "id": "nr_player",
+          "label": "Nitrous refills for you",
+          "kind": "toggle",
+          "default": true,
+          "needs": "nosrefill",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NosRefill.ini",
+              "key": "Player",
+              "section": "NosRefill"
+            }
+          ]
+        },
+        {
+          "id": "nr_ai",
+          "label": "Nitrous refills for AI racers",
+          "kind": "toggle",
+          "default": true,
+          "needs": "nosrefill",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NosRefill.ini",
+              "key": "AIRacers",
+              "section": "NosRefill"
+            }
+          ]
+        },
+        {
+          "id": "fx_tire",
+          "label": "Tire sparks",
+          "kind": "toggle",
+          "default": true,
+          "needs": "fixes",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NFSU2Fixes.ini",
+              "key": "TireSparks",
+              "section": "Fixes",
+              "spaced": true
+            }
+          ]
+        },
+        {
+          "id": "fx_bottom",
+          "label": "Bottom-out sparks",
+          "kind": "toggle",
+          "default": false,
+          "needs": "fixes",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NFSU2Fixes.ini",
+              "key": "BottomOutSparks",
+              "section": "Fixes",
+              "spaced": true
+            }
+          ]
+        },
+        {
+          "id": "fx_flare",
+          "label": "Centre brake light flare",
+          "kind": "toggle",
+          "default": true,
+          "needs": "fixes",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "scripts/NFSU2Fixes.ini",
+              "key": "CentreBrakeFlare",
+              "section": "Fixes",
+              "spaced": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "recommended": {
+    "play_mode": "full",
+    "reshade": true,
+    "hdtex": true,
+    "widescreen": true,
+    "anticull": true,
+    "cockpit": true,
+    "minimap": true,
+    "controller": true,
+    "fixes": true,
+    "coop": true,
+    "vinyl": "2048"
+  }
+}

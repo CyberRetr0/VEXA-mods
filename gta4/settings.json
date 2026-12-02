@@ -2,55 +2,532 @@
   "format": 1,
   "game": "gta4",
   "name": "GTA IV",
-  "match": { "files": ["GTAIV.exe", "plugins/GTAIV.EFLC.FusionFix.cfg"] },
-  "process": ["GTAIV.exe"],
-  "note": "Changes apply the next time the game starts. VEXA changes only these options in commandline.txt and the FusionFix and DLSS-IV settings files.",
-  "hotkeys": [],
+  "match": {
+    "files": [
+      "GTAIV.exe",
+      "plugins/GTAIV.EFLC.FusionFix.cfg"
+    ]
+  },
+  "process": [
+    "GTAIV.exe"
+  ],
+  "note": "Changes apply the next time the game starts. VEXA changes only these options and moves switched-off mods to the _disabled folder.",
+  "hotkeys": [
+    {
+      "keys": "F11",
+      "does": "Open or close the Liberty's Legacy trainer"
+    },
+    {
+      "keys": "Up / Down, Enter, Backspace",
+      "does": "Move, pick, go back in the trainer menu"
+    }
+  ],
   "groups": [
     {
       "title": "Display",
       "options": [
-        { "id": "res", "label": "Resolution", "kind": "resolution", "default": "1920x1080", "pattern": "^\\d{3,5}x\\d{3,5}$",
-          "binds": [ { "t": "args", "file": "commandline.txt", "args": ["-width", "-height"], "sep": "x", "drop": ["-windowed"] } ] },
-        { "id": "hz", "label": "Refresh rate", "kind": "refresh", "default": "60", "pattern": "^\\d{2,3}$",
-          "binds": [ { "t": "args", "file": "commandline.txt", "args": ["-refreshrate"], "drop": ["-windowed"] } ] },
-        { "id": "mode", "label": "Window mode", "kind": "select", "default": "Fullscreen",
-          "choices": [["Fullscreen", "Fullscreen"], ["Borderless", "Borderless window"], ["Windowed", "Window"]],
+        {
+          "id": "res",
+          "label": "Resolution",
+          "kind": "resolution",
+          "default": "1920x1080",
+          "pattern": "^\\d{3,5}x\\d{3,5}$",
           "binds": [
-            { "t": "ini", "file": "plugins/GTAIV.EFLC.FusionFix.cfg", "section": "MAIN", "key": "Windowed", "spaced": true, "map": { "Fullscreen": "0", "Borderless": "1", "Windowed": "1" } },
-            { "t": "ini", "file": "plugins/GTAIV.EFLC.FusionFix.cfg", "section": "MAIN", "key": "BorderlessWindowed", "spaced": true, "map": { "Fullscreen": "1", "Borderless": "1", "Windowed": "0" } }
-          ] }
+            {
+              "t": "args",
+              "file": "commandline.txt",
+              "args": [
+                "-width",
+                "-height"
+              ],
+              "sep": "x",
+              "drop": [
+                "-windowed"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hz",
+          "label": "Refresh rate",
+          "kind": "refresh",
+          "default": "60",
+          "pattern": "^\\d{2,3}$",
+          "binds": [
+            {
+              "t": "args",
+              "file": "commandline.txt",
+              "args": [
+                "-refreshrate"
+              ],
+              "drop": [
+                "-windowed"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mode",
+          "label": "Window mode",
+          "kind": "select",
+          "default": "Fullscreen",
+          "choices": [
+            [
+              "Fullscreen",
+              "Fullscreen"
+            ],
+            [
+              "Borderless",
+              "Borderless window"
+            ],
+            [
+              "Windowed",
+              "Window"
+            ]
+          ],
+          "binds": [
+            {
+              "t": "ini",
+              "file": "plugins/GTAIV.EFLC.FusionFix.cfg",
+              "section": "MAIN",
+              "key": "Windowed",
+              "spaced": true,
+              "map": {
+                "Fullscreen": "0",
+                "Borderless": "1",
+                "Windowed": "1"
+              }
+            },
+            {
+              "t": "ini",
+              "file": "plugins/GTAIV.EFLC.FusionFix.cfg",
+              "section": "MAIN",
+              "key": "BorderlessWindowed",
+              "spaced": true,
+              "map": {
+                "Fullscreen": "1",
+                "Borderless": "1",
+                "Windowed": "0"
+              }
+            }
+          ]
+        }
       ]
     },
     {
       "title": "DLSS-IV upscaling",
       "options": [
-        { "id": "dlss", "label": "DLSS-IV", "kind": "mod", "default": false, "help": "Upscaling and anti-aliasing by DLSS, FSR or XeSS",
+        {
+          "id": "dlss",
+          "label": "DLSS-IV",
+          "kind": "mod",
+          "default": false,
+          "help": "Upscaling and anti-aliasing by DLSS, FSR or XeSS",
           "binds": [
-            { "t": "move", "on": "plugins/DLSS-IV.asi", "off": "_disabled/DLSS-IV.asi" },
-            { "t": "ini", "file": "plugins/GTAIV.EFLC.FusionFix.cfg", "section": "MISC", "key": "Antialiasing", "spaced": true, "map": { "true": "0", "false": "7" }, "write_only": true }
-          ] },
-        { "id": "upscaler", "label": "Upscaler", "kind": "select", "default": "-1", "needs": "dlss",
-          "choices": [["-1", "Auto (DLSS on NVIDIA)"], ["0", "DLSS"], ["1", "FSR"], ["2", "XeSS"]],
-          "binds": [ { "t": "ini", "file": "plugins/DLSS-IV.cfg", "key": "upscaler" } ] },
-        { "id": "quality", "label": "Quality", "kind": "select", "default": "1", "needs": "dlss",
-          "choices": [["0", "DLAA (native, sharpest)"], ["1", "Quality (67%)"], ["2", "Balanced (58%)"], ["3", "Performance (50%)"], ["4", "Ultra Performance (33%)"]],
-          "binds": [ { "t": "ini", "file": "plugins/DLSS-IV.cfg", "key": "quality" } ] },
-        { "id": "sharpness", "label": "Sharpening", "kind": "slider", "default": 0, "min": 0, "max": 1, "step": 0.05, "needs": "dlss",
-          "binds": [ { "t": "ini", "file": "plugins/DLSS-IV.cfg", "key": "sharpness" } ] },
-        { "id": "fg", "label": "Frame generation", "kind": "toggle", "default": false, "needs": "dlss", "help": "Needs Borderless window", "sets": { "mode": "Borderless" },
-          "binds": [ { "t": "ini", "file": "plugins/DLSS-IV.cfg", "key": "fg" } ] },
-        { "id": "hdr", "label": "HDR", "kind": "toggle", "default": false, "needs": "dlss", "help": "Needs Borderless window and Windows HDR on", "sets": { "mode": "Borderless" },
-          "binds": [ { "t": "ini", "file": "plugins/DLSS-IV.cfg", "key": "hdr" } ] }
+            {
+              "t": "move",
+              "on": "plugins/DLSS-IV.asi",
+              "off": "_disabled/DLSS-IV.asi"
+            },
+            {
+              "t": "ini",
+              "file": "plugins/GTAIV.EFLC.FusionFix.cfg",
+              "section": "MISC",
+              "key": "Antialiasing",
+              "spaced": true,
+              "map": {
+                "true": "0",
+                "false": "7"
+              },
+              "write_only": true
+            }
+          ]
+        },
+        {
+          "id": "upscaler",
+          "label": "Upscaler",
+          "kind": "select",
+          "default": "-1",
+          "needs": "dlss",
+          "choices": [
+            [
+              "-1",
+              "Auto (DLSS on NVIDIA)"
+            ],
+            [
+              "0",
+              "DLSS"
+            ],
+            [
+              "1",
+              "FSR"
+            ],
+            [
+              "2",
+              "XeSS"
+            ]
+          ],
+          "binds": [
+            {
+              "t": "ini",
+              "file": "plugins/DLSS-IV.cfg",
+              "key": "upscaler"
+            }
+          ]
+        },
+        {
+          "id": "quality",
+          "label": "Quality",
+          "kind": "select",
+          "default": "1",
+          "needs": "dlss",
+          "choices": [
+            [
+              "0",
+              "DLAA (native, sharpest)"
+            ],
+            [
+              "1",
+              "Quality (67%)"
+            ],
+            [
+              "2",
+              "Balanced (58%)"
+            ],
+            [
+              "3",
+              "Performance (50%)"
+            ],
+            [
+              "4",
+              "Ultra Performance (33%)"
+            ]
+          ],
+          "binds": [
+            {
+              "t": "ini",
+              "file": "plugins/DLSS-IV.cfg",
+              "key": "quality"
+            }
+          ]
+        },
+        {
+          "id": "sharpness",
+          "label": "Sharpening",
+          "kind": "slider",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "step": 0.05,
+          "needs": "dlss",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "plugins/DLSS-IV.cfg",
+              "key": "sharpness"
+            }
+          ]
+        },
+        {
+          "id": "fg",
+          "label": "Frame generation",
+          "kind": "toggle",
+          "default": false,
+          "needs": "dlss",
+          "help": "Needs Borderless window",
+          "sets": {
+            "mode": "Borderless"
+          },
+          "binds": [
+            {
+              "t": "ini",
+              "file": "plugins/DLSS-IV.cfg",
+              "key": "fg"
+            }
+          ]
+        },
+        {
+          "id": "hdr",
+          "label": "HDR",
+          "kind": "toggle",
+          "default": false,
+          "needs": "dlss",
+          "help": "Needs Borderless window and Windows HDR on",
+          "sets": {
+            "mode": "Borderless"
+          },
+          "binds": [
+            {
+              "t": "ini",
+              "file": "plugins/DLSS-IV.cfg",
+              "key": "hdr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Shadows",
+      "options": [
+        {
+          "id": "hires_shadows",
+          "label": "High resolution shadows",
+          "kind": "toggle",
+          "default": false,
+          "help": "Doubles the shadow map size: sharper shadows, costs GPU",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "update/plugins/GTAIV.EFLC.FusionFix.ini",
+              "section": "SHADOWS",
+              "key": "HighResolutionShadows",
+              "spaced": true
+            },
+            {
+              "t": "ini",
+              "file": "plugins/GTAIV.EFLC.FusionFix.ini",
+              "section": "SHADOWS",
+              "key": "HighResolutionShadows",
+              "spaced": true
+            }
+          ]
+        },
+        {
+          "id": "shadow_filter",
+          "label": "Shadow blur quality",
+          "kind": "select",
+          "default": "0",
+          "choices": [
+            [
+              "0",
+              "Follows the shadow setting"
+            ],
+            [
+              "1",
+              "Always low"
+            ],
+            [
+              "2",
+              "Always high"
+            ]
+          ],
+          "binds": [
+            {
+              "t": "ini",
+              "file": "update/plugins/GTAIV.EFLC.FusionFix.ini",
+              "section": "SHADOWS",
+              "key": "ForceShadowFilter",
+              "spaced": true
+            },
+            {
+              "t": "ini",
+              "file": "plugins/GTAIV.EFLC.FusionFix.ini",
+              "section": "SHADOWS",
+              "key": "ForceShadowFilter",
+              "spaced": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mods",
+      "options": [
+        {
+          "id": "trainer",
+          "label": "Liberty's Legacy trainer",
+          "kind": "mod",
+          "default": true,
+          "online": false,
+          "help": "Menu for teleports, car spawns, weather and more. F11 opens it",
+          "binds": [
+            {
+              "t": "move",
+              "on": "Liberty's Legacy.asi",
+              "off": "_disabled/Liberty's Legacy.asi"
+            }
+          ]
+        },
+        {
+          "id": "ivdrive",
+          "label": "IVDrive downforce",
+          "kind": "mod",
+          "default": true,
+          "help": "Fast cars and bikes stay planted instead of floating",
+          "binds": [
+            {
+              "t": "move",
+              "on": "IVDrive.asi",
+              "off": "_disabled/IVDrive.asi"
+            }
+          ]
+        },
+        {
+          "id": "ash_vehicles",
+          "label": "Higher resolution vehicles",
+          "kind": "mod",
+          "default": true,
+          "help": "Sharper textures for the game's own cars",
+          "binds": [
+            {
+              "t": "move",
+              "on": "update/Ash_HiRes_VehiclesPack",
+              "off": "_disabled/update/Ash_HiRes_VehiclesPack"
+            }
+          ]
+        },
+        {
+          "id": "ash_misc",
+          "label": "Higher resolution misc textures",
+          "kind": "mod",
+          "default": true,
+          "help": "Sharper weapons and world props",
+          "binds": [
+            {
+              "t": "move",
+              "on": "update/Ash_HiRes_Misc",
+              "off": "_disabled/update/Ash_HiRes_Misc"
+            }
+          ]
+        },
+        {
+          "id": "various_fixes",
+          "label": "Various Fixes",
+          "kind": "mod",
+          "default": true,
+          "help": "Map, billboard and episode fixes",
+          "binds": [
+            {
+              "t": "move",
+              "on": "update/Various Fixes",
+              "off": "_disabled/update/Various Fixes"
+            }
+          ]
+        },
+        {
+          "id": "shdn",
+          "label": ".NET Script Hook",
+          "kind": "mod",
+          "default": true,
+          "help": "Runs .NET scripts from the scripts folder. Not needed when no scripts are installed",
+          "binds": [
+            {
+              "t": "move",
+              "on": "ScriptHookDotNet.asi",
+              "off": "_disabled/ScriptHookDotNet.asi"
+            },
+            {
+              "t": "move",
+              "on": "aCompleteEditionHook.asi",
+              "off": "_disabled/aCompleteEditionHook.asi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "IVDrive downforce",
+      "options": [
+        {
+          "id": "ivd_car",
+          "label": "Car downforce",
+          "kind": "slider",
+          "default": 0.35,
+          "min": 0,
+          "max": 1,
+          "step": 0.05,
+          "needs": "ivdrive",
+          "help": "Extra grip at 300 km/h as a share of the car's weight",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "IVDrive.ini",
+              "section": "MAIN",
+              "key": "Car"
+            }
+          ]
+        },
+        {
+          "id": "ivd_bike",
+          "label": "Bike downforce",
+          "kind": "slider",
+          "default": 0.4,
+          "min": 0,
+          "max": 1,
+          "step": 0.05,
+          "needs": "ivdrive",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "IVDrive.ini",
+              "section": "MAIN",
+              "key": "Bike"
+            }
+          ]
+        },
+        {
+          "id": "ivd_bikebase",
+          "label": "Bike base grip",
+          "kind": "slider",
+          "default": 0.35,
+          "min": 0,
+          "max": 1,
+          "step": 0.05,
+          "needs": "ivdrive",
+          "help": "Constant push for bikes from walking speed up",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "IVDrive.ini",
+              "section": "MAIN",
+              "key": "BikeBase"
+            }
+          ]
+        }
       ]
     },
     {
       "title": "Other",
       "options": [
-        { "id": "fps", "label": "FPS counter in game", "kind": "toggle", "default": false,
-          "binds": [ { "t": "ini", "file": "plugins/GTAIV.EFLC.FusionFix.cfg", "section": "FRAMELIMIT", "key": "DisplayFpsCounter", "spaced": true } ] }
+        {
+          "id": "fps",
+          "label": "FPS counter in game",
+          "kind": "toggle",
+          "default": false,
+          "binds": [
+            {
+              "t": "ini",
+              "file": "plugins/GTAIV.EFLC.FusionFix.cfg",
+              "section": "FRAMELIMIT",
+              "key": "DisplayFpsCounter",
+              "spaced": true
+            }
+          ]
+        }
       ]
     }
   ],
-  "recommended": { "res": "native", "hz": "native", "mode": "Fullscreen", "dlss": true, "upscaler": "-1", "quality": "1", "sharpness": 0, "fg": false, "hdr": false, "fps": false }
+  "recommended": {
+    "res": "native",
+    "hz": "native",
+    "mode": "Fullscreen",
+    "dlss": true,
+    "upscaler": "-1",
+    "quality": "1",
+    "sharpness": 0,
+    "fg": false,
+    "hdr": false,
+    "fps": false,
+    "trainer": true,
+    "ivdrive": true,
+    "ash_vehicles": true,
+    "ash_misc": true,
+    "various_fixes": true,
+    "shdn": true,
+    "ivd_car": 0.35,
+    "ivd_bike": 0.4,
+    "ivd_bikebase": 0.35,
+    "hires_shadows": true,
+    "shadow_filter": "2"
+  }
 }
