@@ -18,6 +18,12 @@
       "name": "Forza Horizon 6",
       "catalog": "",
       "settings": "fh6/settings.json"
+    },
+    {
+      "id": "gtasa",
+      "name": "Grand Theft Auto: San Andreas",
+      "catalog": "",
+      "settings": "gtasa/settings.json"
     }
   ]
 }
