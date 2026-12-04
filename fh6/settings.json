@@ -27,7 +27,7 @@
       "title": "Look",
       "options": [
         { "id": "reshade", "label": "ReShade look", "kind": "preset", "default": "photoreal",
-          "help": "Hyper-Realistic is made for RTX 4090/5080 class cards (about 25% fewer FPS than Photoreal)",
+          "help": "Hyper-Realistic: a mild colour grade and light sharpening, no grain, film, blur or depth effects",
           "choices": [["off", "Off"], ["photoreal", "Photoreal"], ["hyper", "Hyper-Realistic"]],
           "binds": [
             { "t": "rename", "path": "dxgi.dll", "map": { "off": "off", "photoreal": "on", "hyper": "on" } },
