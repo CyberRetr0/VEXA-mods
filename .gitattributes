@@ -1,0 +1,2 @@
+# mod files are shipped byte for byte (their sha256 is in the catalog): never convert line endings
+*/mods/** -text
