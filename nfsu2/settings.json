@@ -167,19 +167,6 @@
           ]
         },
         {
-          "id": "widescreen",
-          "label": "Widescreen Fix",
-          "kind": "mod",
-          "default": true,
-          "help": "Turn off only on a 4:3 screen.",
-          "binds": [
-            {
-              "t": "rename",
-              "path": "scripts/NFSUnderground2.WidescreenFix.asi"
-            }
-          ]
-        },
-        {
           "id": "controller",
           "label": "Controller support",
           "kind": "mod",
@@ -370,7 +357,6 @@
           "label": "Skip intro movies",
           "kind": "toggle",
           "default": true,
-          "needs": "widescreen",
           "binds": [
             {
               "t": "ini",
@@ -386,7 +372,6 @@
           "label": "Window mode",
           "kind": "select",
           "default": "4",
-          "needs": "widescreen",
           "choices": [
             [
               "0",
@@ -424,7 +409,6 @@
           "label": "HUD aspect ratio",
           "kind": "select",
           "default": "Auto",
-          "needs": "widescreen",
           "choices": [
             [
               "Auto",
@@ -454,7 +438,6 @@
           "label": "Menu and HUD size",
           "kind": "slider",
           "default": 1.0,
-          "needs": "widescreen",
           "min": 0.5,
           "max": 1.5,
           "step": 0.01,
@@ -473,7 +456,6 @@
           "label": "FPS limit (-1 = screen rate, 0 = none)",
           "kind": "number",
           "default": -1,
-          "needs": "widescreen",
           "min": -1,
           "max": 500,
           "step": 1,
@@ -492,7 +474,6 @@
           "label": "Console gamma",
           "kind": "toggle",
           "default": true,
-          "needs": "widescreen",
           "binds": [
             {
               "t": "ini",
@@ -508,7 +489,6 @@
           "label": "Rain droplet size",
           "kind": "slider",
           "default": 0.5,
-          "needs": "widescreen",
           "min": 0.1,
           "max": 2,
           "step": 0.1,
@@ -1166,7 +1146,6 @@
     "play_mode": "full",
     "reshade": true,
     "hdtex": true,
-    "widescreen": true,
     "anticull": true,
     "cockpit": true,
     "minimap": true,
