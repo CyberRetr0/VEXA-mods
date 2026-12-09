@@ -20,6 +20,12 @@
       "settings": "fh6/settings.json"
     },
     {
+      "id": "l4d2",
+      "name": "Left 4 Dead 2",
+      "catalog": "",
+      "settings": "l4d2/settings.json"
+    },
+    {
       "id": "gtasa",
       "name": "Grand Theft Auto: San Andreas",
       "catalog": "",

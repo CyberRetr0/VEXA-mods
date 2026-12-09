@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "game": "l4d2",
+  "name": "Left 4 Dead 2",
+  "match": { "files": ["left4dead2.exe", "left4dead2/gameinfo.txt"] },
+  "process": ["left4dead2.exe"],
+  "note": "Changes apply the next time the game starts from VEXA. The language option is only there on copies that use OnlineFix (bin/OnlineFix.ini).",
+  "hotkeys": [],
+  "groups": [
+    {
+      "title": "Display",
+      "options": [
+        { "id": "res", "label": "Resolution", "kind": "resolution", "default": "1920x1080", "pattern": "^\\d{3,5}x\\d{3,5}$",
+          "binds": [ { "t": "launch", "args": ["-w", "-h"], "sep": "x" } ] },
+        { "id": "window", "label": "Window mode", "kind": "select", "default": "Borderless",
+          "choices": [["Borderless", "Borderless window"], ["Fullscreen", "Fullscreen"], ["Windowed", "Window"]],
+          "binds": [ { "t": "launch", "flags": ["-windowed", "-noborder", "-fullscreen"], "map": { "Borderless": "-windowed -noborder", "Fullscreen": "-fullscreen", "Windowed": "-windowed" } } ] },
+        { "id": "vulkan", "label": "Vulkan renderer", "kind": "toggle", "default": false, "help": "Can raise FPS at high resolutions",
+          "binds": [ { "t": "launch", "flags": ["-vulkan"] } ] },
+        { "id": "fpscap", "label": "FPS limit", "kind": "number", "default": 300, "min": 0, "max": 1000, "step": 1, "help": "0 = no limit",
+          "binds": [ { "t": "cvar", "file": "left4dead2/cfg/autoexec.cfg", "key": "fps_max" } ] }
+      ]
+    },
+    {
+      "title": "Graphics",
+      "options": [
+        { "id": "viewmodel", "label": "Weapon view distance", "kind": "slider", "default": 51, "min": 50, "max": 70, "step": 1, "help": "Higher shows more of your arms and gun",
+          "binds": [ { "t": "cvar", "file": "left4dead2/cfg/autoexec.cfg", "key": "cl_viewmodelfovsurvivor" } ] }
+      ]
+    },
+    {
+      "title": "Game",
+      "options": [
+        { "id": "language", "label": "Voice and text language", "kind": "select", "default": "english",
+          "help": "Changes the survivors' voices and the game text",
+          "choices": [["english", "English"], ["russian", "Russian"], ["german", "German"], ["french", "French"], ["spanish", "Spanish"]],
+          "binds": [ { "t": "ini", "file": "bin/OnlineFix.ini", "section": "Main", "key": "Language" } ] },
+        { "id": "console", "label": "Developer console", "kind": "toggle", "default": false,
+          "binds": [ { "t": "cvar", "file": "left4dead2/cfg/autoexec.cfg", "key": "con_enable" } ] },
+        { "id": "custommodels", "label": "When hosting: let friends use their own models", "kind": "toggle", "default": false, "help": "Only affects a Local Server you host",
+          "binds": [ { "t": "cvar", "file": "left4dead2/cfg/listenserver.cfg", "key": "sv_consistency", "map": { "true": "0", "false": "1" } } ] }
+      ]
+    }
+  ],
+  "recommended": { "res": "native", "window": "Borderless", "language": "english" }
+}
