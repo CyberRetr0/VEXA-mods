@@ -9,7 +9,7 @@ import hashlib, json, os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # a VEXA dev build: set VEXA_DEV to its gamelauncher.exe (default: GameLauncher next to this repo)
-VEXA_DEV = os.environ.get("VEXA_DEV", os.path.join(ROOT, "..", "GameLauncher", "src-tauri", "target", "debug", "gamelauncher.exe"))
+VEXA_DEV = os.environ.get("VEXA_DEV", os.path.join(ROOT, "..", "GameLauncher", "src-tauri", "target", "debug", "VEXA.exe"))
 ID = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 STEP_TYPES = {"ini": {"file", "section", "key", "value"}, "delete": {"path"}, "rename": {"from", "to"}}
 LEAKS = [re.compile(rb"[A-Za-z]:\\\\?Users\\\\?(?!Public)[^\\\\/\"]+", re.I), re.compile(rb"[\w.+-]+@(gmail|outlook|hotmail|yahoo)\.com", re.I)]
@@ -43,6 +43,9 @@ def scan_leaks(path, binary=False):
         m = rx.search(data)
         # a build path inside a third-party binary (its author's PDB path) is not the packer's data
         if m and binary and b".pdb" in data[m.start():m.start() + 300].lower():
+            m = None
+        # GitHub Actions' build machine user inside a third-party binary is not anyone's personal data
+        if m and binary and m.group(0).lower().endswith(b"runneradmin"):
             m = None
         if m:
             err(f"possible personal data in {path}: {m.group(0)[:60]!r}")

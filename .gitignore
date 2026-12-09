@@ -25,3 +25,6 @@ nfsu2/mods/hd-vinyls-*/files/
 gta4/mods/warcaco/files/
 gta4/mods/map-fixes/files/
 gta4/mods/misc-fixes/files/
+
+# FH6: every mod's files ship only as release zips (built by tools/fh6_build.py from the tested install)
+fh6/mods/*/files/
