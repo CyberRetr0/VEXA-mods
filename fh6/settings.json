@@ -14,12 +14,21 @@
     {
       "title": "Mode",
       "options": [
+        { "id": "all_mods", "label": "Mods", "kind": "mod", "default": true,
+          "help": "Turn off to play the pure vanilla game (all content mods, the sound mod and ReShade off) and compare. Online play still works",
+          "binds": [
+            { "t": "move", "on": "mediapc", "off": "All Mods (off)/mediapc" },
+            { "t": "move", "on": "wevtapi.dll", "off": "All Mods (off)/wevtapi.dll" },
+            { "t": "move", "on": "zipmanifest.user.xml", "off": "All Mods (off)/zipmanifest.user.xml" },
+            { "t": "move", "on": "revolusound.fmod-banks", "off": "All Mods (off)/revolusound.fmod-banks" }
+          ] },
         { "id": "play_mode", "label": "Mode", "kind": "mode",
-          "help": "Online-safe keeps playing with friends working. Full single player adds physics and traffic mods.",
-          "choices": [["online", "Online-safe"], ["full", "Full single player"]],
+          "help": "Online-safe keeps playing with friends working. Full single player adds physics and traffic mods. Vanilla turns every mod off so you can compare with the original game.",
+          "choices": [["online", "Online-safe"], ["full", "Full single player"], ["vanilla", "Vanilla (all mods off)"]],
           "sets": {
-            "online": { "brake_heat": false, "more_traffic": false, "taxi": false, "jp_traffic": false },
-            "full":   { "brake_heat": true,  "more_traffic": true,  "taxi": true,  "jp_traffic": true }
+            "online": { "all_mods": true, "brake_heat": false, "more_traffic": false, "taxi": false, "jp_traffic": false },
+            "full":   { "all_mods": true, "brake_heat": true,  "more_traffic": true,  "taxi": true,  "jp_traffic": true },
+            "vanilla": { "all_mods": false, "reshade": "off" }
           } }
       ]
     },
@@ -39,11 +48,11 @@
         { "id": "reshade_perf", "label": "ReShade performance mode", "kind": "toggle", "default": false,
           "help": "Slightly faster; effect settings can't be changed in the ReShade menu while on",
           "binds": [ { "t": "ini", "file": "ReShade.ini", "section": "GENERAL", "key": "PerformanceMode" } ] },
-        { "id": "lights", "label": "Headlights and tail lights overhaul", "kind": "mod", "default": true,
+        { "id": "lights", "needs": "all_mods", "label": "Headlights and tail lights overhaul", "kind": "mod", "default": true,
           "binds": [ { "t": "move", "on": "mediapc/Cars/_library/DefaultLightControllers.xml", "off": "Mods (off)/mediapc/Cars/_library/DefaultLightControllers.xml" } ] },
-        { "id": "smoke", "label": "Translucent tyre smoke", "kind": "mod", "default": true,
+        { "id": "smoke", "needs": "all_mods", "label": "Translucent tyre smoke", "kind": "mod", "default": true,
           "binds": [ { "t": "move", "on": "mediapc/Particles/Textures/smoke", "off": "Mods (off)/mediapc/Particles/Textures/smoke" } ] },
-        { "id": "jdm_wheels", "label": "JDM wheel pack", "kind": "mod", "default": true, "help": "Replaces 8 stock rims; friends online see the stock rims",
+        { "id": "jdm_wheels", "needs": "all_mods", "label": "JDM wheel pack", "kind": "mod", "default": true, "help": "Replaces 8 stock rims; friends online see the stock rims",
           "binds": [
             { "t": "move", "on": "mediapc/Cars/_library/scene/wheels", "off": "Mods (off)/mediapc/Cars/_library/scene/wheels" },
             { "t": "move", "on": "mediapc/UI/textures/data_bound/Upgrade_Parts/Tire_Rims/Licensed_Rims", "off": "Mods (off)/mediapc/UI/textures/data_bound/Upgrade_Parts/Tire_Rims/Licensed_Rims" }
@@ -53,18 +62,18 @@
     {
       "title": "Sound",
       "options": [
-        { "id": "turbo", "label": "Better turbo spools", "kind": "mod", "default": true, "help": "Off = the game's stock turbo sound",
+        { "id": "turbo", "needs": "all_mods", "label": "Better turbo spools", "kind": "mod", "default": true, "help": "Off = the game's stock turbo sound",
           "binds": [ { "t": "move", "on": "mediapc/Audio/EngineSynth/Turbo_Turbine_SportsCar_Tbo.xml", "off": "Mods (off)/mediapc/Audio/EngineSynth/Turbo_Turbine_SportsCar_Tbo.xml" } ] },
-        { "id": "dsg", "label": "DSG shift farts (VW/Audi)", "kind": "mod", "default": true,
+        { "id": "dsg", "needs": "all_mods", "label": "DSG shift farts (VW/Audi)", "kind": "mod", "default": true,
           "binds": [ { "t": "move", "on": "mediapc/Audio/FMODBanks/GearCrack_DSG.assets.bank", "off": "Mods (off)/mediapc/Audio/FMODBanks/GearCrack_DSG.assets.bank" } ] }
       ]
     },
     {
       "title": "Camera and controls",
       "options": [
-        { "id": "camera", "label": "Immersive camera", "kind": "mod", "default": true, "help": "G-force push, corner lean, speed shake",
+        { "id": "camera", "needs": "all_mods", "label": "Immersive camera", "kind": "mod", "default": true, "help": "G-force push, corner lean, speed shake",
           "binds": [ { "t": "move", "on": "mediapc/Camera", "off": "Mods (off)/mediapc/Camera" } ] },
-        { "id": "ps_icons", "label": "PlayStation button icons", "kind": "mod", "default": true, "help": "For DualSense / DualShock players",
+        { "id": "ps_icons", "needs": "all_mods", "label": "PlayStation button icons", "kind": "mod", "default": true, "help": "For DualSense / DualShock players",
           "binds": [
             { "t": "move", "on": "mediapc/UI/textures/data_bound/ControllerIcons.zip", "off": "Mods (off)/mediapc/UI/textures/data_bound/ControllerIcons.zip" },
             { "t": "move", "on": "mediapc/UI/textures/HiRes/Data_Bound/ControllerIcons.zip", "off": "Mods (off)/mediapc/UI/textures/HiRes/Data_Bound/ControllerIcons.zip" }
@@ -86,13 +95,13 @@
     {
       "title": "Single player only",
       "options": [
-        { "id": "brake_heat", "label": "Brake heat and fade", "kind": "mod", "default": false, "online": false,
+        { "id": "brake_heat", "needs": "all_mods", "label": "Brake heat and fade", "kind": "mod", "default": false, "online": false,
           "binds": [ { "t": "move", "on": "mediapc/Physics/PhysicsSettings.ini", "off": "Solo Only Mods (off)/mediapc/Physics/PhysicsSettings.ini" } ] },
-        { "id": "more_traffic", "label": "Even more traffic", "kind": "mod", "default": false, "online": false,
+        { "id": "more_traffic", "needs": "all_mods", "label": "Even more traffic", "kind": "mod", "default": false, "online": false,
           "binds": [ { "t": "move", "on": "mediapc/OpenWorld/Brio/AIDensities", "off": "Solo Only Mods (off)/mediapc/OpenWorld/Brio/AIDensities" } ] },
-        { "id": "taxi", "label": "Taxi overhaul", "kind": "mod", "default": false, "online": false,
+        { "id": "taxi", "needs": "all_mods", "label": "Taxi overhaul", "kind": "mod", "default": false, "online": false,
           "binds": [ { "t": "move", "on": "mediapc/Cars/TOY_CrownTaxi_Traffic_05.zip", "off": "Solo Only Mods (off)/mediapc/Cars/TOY_CrownTaxi_Traffic_05.zip" } ] },
-        { "id": "jp_traffic", "label": "Realistic traffic cars of Japan", "kind": "mod", "default": false, "online": false,
+        { "id": "jp_traffic", "needs": "all_mods", "label": "Realistic traffic cars of Japan", "kind": "mod", "default": false, "online": false,
           "binds": [
             { "t": "move", "on": "mediapc/Cars/HON_Acty_Traffic_94.zip", "off": "Solo Only Mods (off)/mediapc/Cars/HON_Acty_Traffic_94.zip" },
             { "t": "move", "on": "mediapc/Cars/HON_e_Traffic_22.zip", "off": "Solo Only Mods (off)/mediapc/Cars/HON_e_Traffic_22.zip" },
@@ -109,7 +118,7 @@
     }
   ],
   "recommended": {
-    "reshade": "photoreal", "reshade_menu_key": "35,0,0,0", "reshade_perf": false,
+    "all_mods": true, "reshade": "photoreal", "reshade_menu_key": "35,0,0,0", "reshade_perf": false,
     "lights": true, "smoke": true, "jdm_wheels": true, "turbo": true, "dsg": true, "camera": true, "ps_icons": true,
     "fast_startup": true, "auto_enter": false,
     "brake_heat": false, "more_traffic": false, "taxi": false, "jp_traffic": false
