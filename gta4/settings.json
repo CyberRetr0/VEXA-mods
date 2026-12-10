@@ -20,6 +20,22 @@
     {
       "keys": "Up / Down, Enter, Backspace",
       "does": "Move, pick, go back in the trainer menu"
+    },
+    {
+      "keys": "V",
+      "does": "Camera views, including first person"
+    },
+    {
+      "keys": "F7",
+      "does": "First person on or off"
+    },
+    {
+      "keys": "Ctrl + F5",
+      "does": "First person settings menu"
+    },
+    {
+      "keys": "F6",
+      "does": "Dashboard dials: cockpit only, every view, off"
     }
   ],
   "groups": [
@@ -331,6 +347,125 @@
       ]
     },
     {
+      "title": "Cockpit view",
+      "options": [
+        {
+          "id": "firstperson",
+          "label": "First person camera",
+          "kind": "mod",
+          "default": true,
+          "help": "First Person Overhaul IV: the camera button (V) cycles into it, F7 jumps there",
+          "binds": [
+            {
+              "t": "move",
+              "on": "plugins/FirstPersonCutscene.asi",
+              "off": "_disabled/plugins/FirstPersonCutscene.asi"
+            }
+          ]
+        },
+        {
+          "id": "fp_start",
+          "label": "Start in first person",
+          "kind": "toggle",
+          "default": false,
+          "needs": "firstperson",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "plugins/FirstPersonCutscene.ini",
+              "section": "General",
+              "key": "StartEnabled",
+              "spaced": true
+            }
+          ]
+        },
+        {
+          "id": "fp_carfov",
+          "label": "Extra field of view in cars",
+          "kind": "slider",
+          "default": 10,
+          "min": -10,
+          "max": 30,
+          "step": 1,
+          "needs": "firstperson",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "plugins/FirstPersonCutscene.ini",
+              "section": "Car",
+              "key": "FovBoost",
+              "spaced": true
+            }
+          ]
+        },
+        {
+          "id": "dials",
+          "label": "Live dashboard dials",
+          "kind": "mod",
+          "default": true,
+          "help": "Tachometer, speedometer and gear on screen",
+          "binds": [
+            {
+              "t": "move",
+              "on": "IVDash.asi",
+              "off": "_disabled/IVDash.asi"
+            }
+          ]
+        },
+        {
+          "id": "dials_fp",
+          "label": "Dials only in first person",
+          "kind": "toggle",
+          "default": true,
+          "needs": "dials",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "IVDash.ini",
+              "section": "MAIN",
+              "key": "FirstPersonOnly",
+              "spaced": true
+            }
+          ]
+        },
+        {
+          "id": "dials_mph",
+          "label": "Miles per hour",
+          "kind": "toggle",
+          "default": false,
+          "needs": "dials",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "IVDash.ini",
+              "section": "MAIN",
+              "key": "Mph",
+              "spaced": true
+            }
+          ]
+        },
+        {
+          "id": "dials_size",
+          "label": "Dial size",
+          "kind": "slider",
+          "default": 1.0,
+          "min": 0.6,
+          "max": 1.5,
+          "step": 0.05,
+          "needs": "dials",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "IVDash.ini",
+              "section": "MAIN",
+              "key": "Size",
+              "spaced": true
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title": "Mods",
       "options": [
         {
@@ -350,10 +485,10 @@
         },
         {
           "id": "ivdrive",
-          "label": "IVDrive downforce",
+          "label": "IVDrive driving help",
           "kind": "mod",
           "default": true,
-          "help": "Fast cars and bikes stay planted instead of floating",
+          "help": "Fast cars and bikes stay planted, and your vehicle survives more crashes",
           "binds": [
             {
               "t": "move",
@@ -426,8 +561,27 @@
       ]
     },
     {
-      "title": "IVDrive downforce",
+      "title": "IVDrive driving",
       "options": [
+        {
+          "id": "ivd_tough",
+          "label": "Car toughness",
+          "kind": "slider",
+          "default": 6,
+          "min": 1,
+          "max": 20,
+          "step": 1,
+          "needs": "ivdrive",
+          "help": "How many times more crashes your vehicle survives. 1 is the game's own damage",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "IVDrive.ini",
+              "section": "MAIN",
+              "key": "Toughness"
+            }
+          ]
+        },
         {
           "id": "ivd_car",
           "label": "Car downforce",
@@ -524,10 +678,18 @@
     "ash_misc": true,
     "various_fixes": true,
     "shdn": true,
+    "ivd_tough": 6,
     "ivd_car": 0.35,
     "ivd_bike": 0.4,
     "ivd_bikebase": 0.35,
     "hires_shadows": true,
-    "shadow_filter": "2"
+    "shadow_filter": "2",
+    "firstperson": true,
+    "fp_start": false,
+    "fp_carfov": 10,
+    "dials": true,
+    "dials_fp": true,
+    "dials_mph": false,
+    "dials_size": 1.0
   }
 }

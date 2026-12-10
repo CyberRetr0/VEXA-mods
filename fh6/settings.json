@@ -73,6 +73,10 @@
       "options": [
         { "id": "camera", "needs": "all_mods", "label": "Immersive camera", "kind": "mod", "default": true, "help": "G-force push, corner lean, speed shake",
           "binds": [ { "t": "move", "on": "mediapc/Camera", "off": "Mods (off)/mediapc/Camera" } ] },
+        { "id": "camera_feel", "needs": "camera", "label": "Camera feel", "kind": "preset", "default": "normal",
+          "help": "Normal: Immersive Camera. Heavy Shake: much more shake at speed, no wider view. Extreme Feel: wider fisheye view, more shake, dark edges",
+          "choices": [["normal", "Normal"], ["shake", "Heavy Shake"], ["extreme", "Extreme Feel"]],
+          "binds": [ { "t": "copy", "to": "mediapc/Camera/CameraPhysics.xml", "from": { "normal": "Camera Variants/Normal/CameraPhysics.xml", "shake": "Camera Variants/Heavy Shake/CameraPhysics.xml", "extreme": "Camera Variants/Extreme Feel/CameraPhysics.xml" } } ] },
         { "id": "ps_icons", "needs": "all_mods", "label": "PlayStation button icons", "kind": "mod", "default": true, "help": "For DualSense / DualShock players",
           "binds": [
             { "t": "move", "on": "mediapc/UI/textures/data_bound/ControllerIcons.zip", "off": "Mods (off)/mediapc/UI/textures/data_bound/ControllerIcons.zip" },
@@ -119,7 +123,7 @@
   ],
   "recommended": {
     "all_mods": true, "reshade": "photoreal", "reshade_menu_key": "35,0,0,0", "reshade_perf": false,
-    "lights": true, "smoke": true, "jdm_wheels": true, "turbo": true, "dsg": true, "camera": true, "ps_icons": true,
+    "lights": true, "smoke": true, "jdm_wheels": true, "turbo": true, "dsg": true, "camera": true, "camera_feel": "normal", "ps_icons": true,
     "fast_startup": true, "auto_enter": false,
     "brake_heat": false, "more_traffic": false, "taxi": false, "jp_traffic": false
   }

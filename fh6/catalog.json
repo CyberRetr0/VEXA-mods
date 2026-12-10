@@ -12551,9 +12551,9 @@
     },
     {
       "id": "immersive-camera",
-      "name": "Immersive Camera Enhanced (Speed Rush)",
-      "version": "1",
-      "description": "More natural chase and cockpit cameras, tuned here for a stronger sense of speed.",
+      "name": "Immersive Camera Enhanced",
+      "version": "2",
+      "description": "More natural chase and cockpit cameras with G-force push, corner lean and speed shake. Camera feel presets in Game settings: Normal, Heavy Shake, Extreme Feel.",
       "author": "HUUSTL3R",
       "credit": "HUUSTL3R. Support them at https://www.nexusmods.com/forzahorizon6/mods/417",
       "license": "Author's own terms; bundled with full credit. Support the author on their page",
@@ -12568,14 +12568,26 @@
       "order": 15,
       "source": {
         "type": "bundled",
-        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-immersive-camera-1/fh6-immersive-camera-1.zip",
-        "sha256": "04a22c5745f0ef31fc9bdb45419906f860e0f99bc481466ee3d43aaa9a747ce2",
-        "size": 25607
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-immersive-camera-2/fh6-immersive-camera-2.zip",
+        "sha256": "bd90d1e350a962d113a6c83e989b39cb9835e51506f26904bd08760aa5b22302",
+        "size": 98512
       },
       "files": [
         {
-          "to": "mediapc/Camera/CameraPhysics.xml",
+          "to": "Camera Variants/Extreme Feel/CameraPhysics.xml",
           "sha256": "9e51ce3a515cfac8c7754562f9a41caa13753bb984a5f06672fe599ce5b7b06e"
+        },
+        {
+          "to": "Camera Variants/Heavy Shake/CameraPhysics.xml",
+          "sha256": "5b40aaeb41ecf01bf81b6eb3388c82368445d54f8aa09ff952dc9ae3de6ec81c"
+        },
+        {
+          "to": "Camera Variants/Normal/CameraPhysics.xml",
+          "sha256": "efd48b1cc6c938cc319e4a58b7d652e0e19760045f66d20a913b7b38ec3b72ef"
+        },
+        {
+          "to": "mediapc/Camera/CameraPhysics.xml",
+          "sha256": "efd48b1cc6c938cc319e4a58b7d652e0e19760045f66d20a913b7b38ec3b72ef"
         },
         {
           "to": "mediapc/Camera/CameraSettings.ini",
@@ -13943,7 +13955,7 @@
         "Ultrawide cutscenes and menus with no black bars"
       ],
       "Gameplay": [
-        "Immersive camera and a Speed Rush option that widens the view with speed",
+        "Immersive camera with Camera feel presets (Heavy Shake, Extreme Feel)",
         "Brake Heat (single player)"
       ],
       "World": [
