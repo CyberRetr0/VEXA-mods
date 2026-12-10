@@ -36,6 +36,22 @@
     {
       "keys": "F6",
       "does": "Dashboard dials: cockpit only, every view, off"
+    },
+    {
+      "keys": "Tab (hold)",
+      "does": "Weapon wheel on foot, radio wheel in a car"
+    },
+    {
+      "keys": "Right mouse",
+      "does": "Aim down sights"
+    },
+    {
+      "keys": "L",
+      "does": "Flashlight"
+    },
+    {
+      "keys": "F10",
+      "does": "Weapon wheel settings"
     }
   ],
   "groups": [
@@ -399,6 +415,70 @@
           ]
         },
         {
+          "id": "ads",
+          "label": "Aim down sights",
+          "kind": "toggle",
+          "default": true,
+          "needs": "firstperson",
+          "help": "Aiming in first person looks through the gun's own sights",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "plugins/FirstPersonCutscene.ini",
+              "section": "ADS",
+              "spaced": true,
+              "key": "Enabled"
+            }
+          ]
+        },
+        {
+          "id": "ads_zoom",
+          "label": "Aim zoom",
+          "kind": "slider",
+          "default": 12,
+          "min": 0,
+          "max": 30,
+          "step": 1,
+          "needs": "firstperson",
+          "binds": [
+            {
+              "t": "ini",
+              "file": "plugins/FirstPersonCutscene.ini",
+              "section": "ADS",
+              "spaced": true,
+              "key": "Zoom"
+            }
+          ]
+        },
+        {
+          "id": "wheel",
+          "label": "Weapon and radio wheel",
+          "kind": "mod",
+          "default": true,
+          "help": "GTA V style wheel: hold Tab. Radio wheel in cars, flashlight on L",
+          "binds": [
+            {
+              "t": "move",
+              "on": "plugins/LibertyLoadout.asi",
+              "off": "_disabled/LibertyLoadout.asi"
+            }
+          ]
+        },
+        {
+          "id": "fp_anims",
+          "label": "First person driving animations",
+          "kind": "mod",
+          "default": true,
+          "help": "Better hands on the wheel and right-handed drive-by (also changes third person)",
+          "binds": [
+            {
+              "t": "move",
+              "on": "update/pc/anim/anim.img",
+              "off": "_disabled/fp_driving_anims.img"
+            }
+          ]
+        },
+        {
           "id": "dials",
           "label": "Live dashboard dials",
           "kind": "mod",
@@ -687,6 +767,10 @@
     "firstperson": true,
     "fp_start": false,
     "fp_carfov": 10,
+    "ads": true,
+    "ads_zoom": 12,
+    "wheel": true,
+    "fp_anims": true,
     "dials": true,
     "dials_fp": true,
     "dials_mph": false,
