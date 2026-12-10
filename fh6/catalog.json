@@ -13847,7 +13847,7 @@
     {
       "id": "reshade-hyper",
       "name": "Hyper Realistic ReShade (clean)",
-      "version": "1.3-clean",
+      "version": "1.3-clean-2",
       "description": "A mild colour grade and light sharpening; no grain, film, blur or depth effects. F7 switches to it in game.",
       "author": "RockoTheVampire (preset), rebuilt clean for VEXA",
       "credit": "RockoTheVampire (preset), rebuilt clean for VEXA. Support them at https://www.nexusmods.com/forzahorizon6/mods/40",
@@ -13863,9 +13863,18 @@
       "conflicts": [],
       "overrides": [],
       "order": 115,
+      "steps": [
+        {
+          "type": "ini",
+          "file": "ReShade.ini",
+          "section": "GENERAL",
+          "key": "PresetPath",
+          "value": ".\\Hyper Realistic.ini"
+        }
+      ],
       "source": {
         "type": "bundled",
-        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-reshade-hyper-1.3-clean/fh6-reshade-hyper-1.3-clean.zip",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-reshade-hyper-1.3-clean-2/fh6-reshade-hyper-1.3-clean-2.zip",
         "sha256": "e456139d92d63ffa0cfac89b2845321a6d78e199e1253c3f4ccd740cebeadd01",
         "size": 3336
       },

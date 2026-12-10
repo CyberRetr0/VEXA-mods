@@ -35,7 +35,7 @@
     {
       "title": "Look",
       "options": [
-        { "id": "reshade", "label": "ReShade look", "kind": "preset", "default": "photoreal",
+        { "id": "reshade", "label": "ReShade look", "kind": "preset", "default": "hyper",
           "help": "Hyper-Realistic: a mild colour grade and light sharpening, no grain, film, blur or depth effects",
           "choices": [["off", "Off"], ["photoreal", "Photoreal"], ["hyper", "Hyper-Realistic"]],
           "binds": [
@@ -122,7 +122,7 @@
     }
   ],
   "recommended": {
-    "all_mods": true, "reshade": "photoreal", "reshade_menu_key": "35,0,0,0", "reshade_perf": false,
+    "all_mods": true, "reshade": "hyper", "reshade_menu_key": "35,0,0,0", "reshade_perf": false,
     "lights": true, "smoke": true, "jdm_wheels": true, "turbo": true, "dsg": true, "camera": true, "camera_feel": "normal", "ps_icons": true,
     "fast_startup": true, "auto_enter": false,
     "brake_heat": false, "more_traffic": false, "taxi": false, "jp_traffic": false
