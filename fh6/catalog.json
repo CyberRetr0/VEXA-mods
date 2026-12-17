@@ -12593,6 +12593,24 @@
           "to": "mediapc/Camera/CameraSettings.ini",
           "sha256": "de92a0dafba10c5ce974f6b702b253acde64ba9da29323452ee3ace2c86d50e2"
         }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-immersive-camera.mp4",
+          "label": "Immersive Camera off and on, flat out"
+        },
+        {
+          "type": "compare",
+          "before": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-no-camera-26.jpg",
+          "after": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-with-26.jpg",
+          "label": "Without / with Immersive Camera (all other mods on)"
+        },
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-immersive-camera-enhanced-1.jpg",
+          "label": "Picture by HUUSTL3R, from their Nexus Mods page"
+        }
       ]
     },
     {
@@ -12711,6 +12729,23 @@
           "to": "mediapc/Weather/StormEffects.xml",
           "sha256": "bb81cdcf728c4a5b149b7a5a7323afc01c6364fc6e7fdbdc414caa909b3e8407"
         }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-atmosphere-max-1.jpg",
+          "label": "Picture by MikeSaito, from their Nexus Mods page"
+        },
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-atmosphere-max-2.jpg",
+          "label": "Picture by MikeSaito, from their Nexus Mods page"
+        },
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-atmosphere-max-3.jpg",
+          "label": "Picture by MikeSaito, from their Nexus Mods page"
+        }
       ]
     },
     {
@@ -12744,6 +12779,23 @@
         {
           "to": "mediapc/Cars/_library/DefaultLightControllers.xml",
           "sha256": "4aa93b3d40b24d1922d77aef585876af378de949ba394826cb4962b8f6cb3a83"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-headlights-and-tail-lights-overhaul-1.jpg",
+          "label": "Picture by Instanity, from their Nexus Mods page"
+        },
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-headlights-and-tail-lights-overhaul-2.jpg",
+          "label": "Picture by Instanity, from their Nexus Mods page"
+        },
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-headlights-and-tail-lights-overhaul-3.jpg",
+          "label": "Picture by Instanity, from their Nexus Mods page"
         }
       ]
     },
@@ -12806,6 +12858,23 @@
         {
           "to": "mediapc/PopcornFX/particles/car/car_exhaust_fire.pkfx",
           "sha256": "c71ea294f30e66eb7f6a7a5408b5e0ade62b6c5bc82224f6868bf69a733ec9c4"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-realistic-backfire-flames-1.jpg",
+          "label": "Picture by TheBlackHand666, from their Nexus Mods page"
+        },
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-realistic-backfire-flames-2.jpg",
+          "label": "Picture by TheBlackHand666, from their Nexus Mods page"
+        },
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-realistic-backfire-flames-3.jpg",
+          "label": "Picture by TheBlackHand666, from their Nexus Mods page"
         }
       ]
     },
@@ -13013,6 +13082,23 @@
           "to": "mediapc/Cars/_library/scene/tires/tire_street_OW.zip",
           "sha256": "0965524471be750df7e25e5bfc38e6940f2b6d263dff155a135a0902df08afb1"
         }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-tire-overhaul-pack-1.jpg",
+          "label": "Picture by Sagatron918, from their Nexus Mods page"
+        },
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-tire-overhaul-pack-2.jpg",
+          "label": "Picture by Sagatron918, from their Nexus Mods page"
+        },
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-tire-overhaul-pack-3.jpg",
+          "label": "Picture by Sagatron918, from their Nexus Mods page"
+        }
       ]
     },
     {
@@ -13050,6 +13136,18 @@
         {
           "to": "mediapc/Particles/Textures/smoke/Swatches/SNOW_Wispy_Single_Distortion_Diff_47ff401d-f17c-4c00-bd53-db9e2d9db050.swatchbin",
           "sha256": "44cb13f63b728d5500f55914a3b85bd0b924b6fabb4fedc539cd073ff6eddd9c"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-translucent-tyre-smoke-1.jpg",
+          "label": "Picture by Talya1412, from their Nexus Mods page"
+        },
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-translucent-tyre-smoke-2.jpg",
+          "label": "Picture by Talya1412, from their Nexus Mods page"
         }
       ]
     },
@@ -13267,7 +13365,19 @@
         }
       ],
       "online": false,
-      "notes": "Single player only: turn it off (Game settings > Online-safe) before playing online."
+      "notes": "Single player only: turn it off (Game settings > Online-safe) before playing online.",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-more-traffic-1.jpg",
+          "label": "Picture by dgtlSLUSH (uploaded by twinflame33), from their Nexus Mods page"
+        },
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-more-traffic-2.jpg",
+          "label": "Picture by dgtlSLUSH (uploaded by twinflame33), from their Nexus Mods page"
+        }
+      ]
     },
     {
       "id": "brake-heat",
@@ -13299,7 +13409,14 @@
         }
       ],
       "online": false,
-      "notes": "Single player only: turn it off (Game settings > Online-safe) before playing online."
+      "notes": "Single player only: turn it off (Game settings > Online-safe) before playing online.",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-realistic-brake-heat-and-cooling-1.jpg",
+          "label": "Picture by TheBlackHand666, from their Nexus Mods page"
+        }
+      ]
     },
     {
       "id": "taxi-overhaul",
@@ -13335,7 +13452,24 @@
         }
       ],
       "online": false,
-      "notes": "Single player only: turn it off (Game settings > Online-safe) before playing online."
+      "notes": "Single player only: turn it off (Game settings > Online-safe) before playing online.",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-traffic-taxi-colors-overhaul-1.jpg",
+          "label": "Picture by Retr0pe, from their Nexus Mods page"
+        },
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-traffic-taxi-colors-overhaul-2.jpg",
+          "label": "Picture by Retr0pe, from their Nexus Mods page"
+        },
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-traffic-taxi-colors-overhaul-3.jpg",
+          "label": "Picture by Retr0pe, from their Nexus Mods page"
+        }
+      ]
     },
     {
       "id": "japan-traffic",
@@ -13407,7 +13541,24 @@
         }
       ],
       "online": false,
-      "notes": "Single player only: turn it off (Game settings > Online-safe) before playing online."
+      "notes": "Single player only: turn it off (Game settings > Online-safe) before playing online.",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-realistic-traffic-cars-of-japan-1.jpg",
+          "label": "Picture by Retr0pe, from their Nexus Mods page"
+        },
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-realistic-traffic-cars-of-japan-2.jpg",
+          "label": "Picture by Retr0pe, from their Nexus Mods page"
+        },
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-realistic-traffic-cars-of-japan-3.jpg",
+          "label": "Picture by Retr0pe, from their Nexus Mods page"
+        }
+      ]
     },
     {
       "id": "better-turbo",
@@ -13565,6 +13716,23 @@
           "to": "mediapc/UI/Textures/Data_Bound/Upgrade_Parts/Tire_Rims/Licensed_Rims/ADV_05RMMV2CS.swatchbin",
           "sha256": "4d146e44f77b7d9e352525a4c7ecce95cfc27d2850ce69936828af817395ecb2"
         }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-jdm-wheel-pack-1.jpg",
+          "label": "Picture by MadMERCY, from their Nexus Mods page"
+        },
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-jdm-wheel-pack-2.jpg",
+          "label": "Picture by MadMERCY, from their Nexus Mods page"
+        },
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-jdm-wheel-pack-3.jpg",
+          "label": "Picture by MadMERCY, from their Nexus Mods page"
+        }
       ]
     },
     {
@@ -13598,6 +13766,23 @@
         {
           "to": "mediapc/UI/Textures/HiRes/Data_Bound/ControllerIcons.zip",
           "sha256": "9677e50bf04276a9606956819d7760588ea7b986cfafebc70396f35630c53a61"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-playstation-controller-icons-1.jpg",
+          "label": "Picture by fxckedinside, from their Nexus Mods page"
+        },
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-playstation-controller-icons-2.jpg",
+          "label": "Picture by fxckedinside, from their Nexus Mods page"
+        },
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-playstation-controller-icons-3.jpg",
+          "label": "Picture by fxckedinside, from their Nexus Mods page"
         }
       ]
     },
@@ -13842,6 +14027,18 @@
           "to": "reshade-shaders/Textures/amoebae_fullbloom66_multilut.png",
           "sha256": "976ab27a75a5f11ff882ea7d457974c1c50b84007bcf1ec93a6f024270145dc5"
         }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-photoreal-simple-reshade-1.jpg",
+          "label": "Picture by ShutUpSitDownRelaxxx, from their Nexus Mods page"
+        },
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-photoreal-simple-reshade-2.jpg",
+          "label": "Picture by ShutUpSitDownRelaxxx, from their Nexus Mods page"
+        }
       ]
     },
     {
@@ -13886,6 +14083,23 @@
         {
           "to": "reshade-shaders/Shaders/SweetFX/LumaSharpen.fx",
           "sha256": "7b358ebbdaa7bc4c44ebf6e9d41afcb3f21ee3dde5c5f85bf40201d5c6044680"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-hyper-realistic-reshade-1.jpg",
+          "label": "Picture by RockoTheVampire (preset), rebuilt clean for VEXA, from their Nexus Mods page"
+        },
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-hyper-realistic-reshade-2.jpg",
+          "label": "Picture by RockoTheVampire (preset), rebuilt clean for VEXA, from their Nexus Mods page"
+        },
+        {
+          "type": "image",
+          "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-author-hyper-realistic-reshade-3.jpg",
+          "label": "Picture by RockoTheVampire (preset), rebuilt clean for VEXA, from their Nexus Mods page"
         }
       ]
     }
@@ -13995,6 +14209,31 @@
         "fix": "Do not install it."
       },
       "Not yet tested with a real friend session."
+    ],
+    "showcase": [
+      {
+        "type": "video",
+        "url": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-showcase.mp4",
+        "label": "The same race without and with mods"
+      },
+      {
+        "type": "compare",
+        "before": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-without-11.jpg",
+        "after": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-with-11.jpg",
+        "label": "Without mods / with mods: city"
+      },
+      {
+        "type": "compare",
+        "before": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-without-26.jpg",
+        "after": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-with-26.jpg",
+        "label": "Without mods / with mods: under the flyover"
+      },
+      {
+        "type": "compare",
+        "before": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-without-41.jpg",
+        "after": "https://github.com/CyberRetr0/VEXA-mods/releases/download/fh6-media-1/fh6-with-41.jpg",
+        "label": "Without mods / with mods: crossing"
+      }
     ]
   }
 }
